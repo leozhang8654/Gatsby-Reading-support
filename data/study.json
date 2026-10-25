@@ -1,0 +1,353 @@
+{
+  "characters": [
+    {
+      "name": "Nick Carraway",
+      "role": "叙述者 · West Egg 的新住客",
+      "description": "来自中西部，1922 年春天来到东部学习债券业务。他住在 Gatsby 隔壁，是 Daisy 的远房表亲，也是 Tom 的大学旧识。他自称愿意暂缓评判别人，但也承认自己的宽容有限。",
+      "evidence": [3, 4, 6, 14, 15]
+    },
+    {
+      "name": "Tom Buchanan",
+      "role": "Daisy 的丈夫 · Nick 的大学旧识",
+      "description": "家境极其富有，大学时是出名的美式足球运动员。Nick 觉得他强壮、傲慢而有压迫感。晚餐时他发表种族主义言论；关于他在纽约另有女人的消息，是 Jordan 告诉 Nick 的。",
+      "evidence": [15, 16, 19, 76, 78, 80, 100]
+    },
+    {
+      "name": "Daisy Buchanan",
+      "role": "Nick 的远房表亲 · Tom 的妻子",
+      "description": "住在 East Egg，有一个三岁的女儿。Nick 描写她的声音非常迷人。她谈起生下女儿时的孤独和失望，随后 Nick 又怀疑她是否完全真诚；人物感受与叙述者判断需要分开看。",
+      "evidence": [15, 33, 39, 118, 120]
+    },
+    {
+      "name": "Jordan Baker",
+      "role": "Daisy 的旧友 · 出现在体育照片中的人物",
+      "description": "与 Daisy 一起在 Louisville 度过少女时代。Nick 认出自己见过她的体育照片；她第二天要去 Westchester 参加比赛。第一章没有直接说出比赛项目，也没有交代 Nick 模糊记得的传闻内容。",
+      "evidence": [126, 128, 140]
+    },
+    {
+      "name": "Gatsby",
+      "role": "Nick 的邻居 · 第一章尚未与 Nick 正式相识",
+      "description": "住在 Nick 隔壁的大宅。章末 Nick 看见一个身影，根据姿态判断可能就是 Gatsby。那人朝黑水伸出双臂；Nick 随后看见远处一盏小绿灯，但没有上前交谈。",
+      "evidence": [14, 151, 152]
+    }
+  ],
+  "clues": [
+    {
+      "title": "叙述者的自述，也需要检查",
+      "text": "Nick 说自己倾向于暂缓判断，又承认宽容有限，并判断 Daisy 不够真诚。这些是文本事实；由此可以解读为：阅读时应区分他亲眼看到的事情与他的评价，而不必因此认定他每句话都不可信。",
+      "evidence": [3, 4, 120]
+    },
+    {
+      "title": "两个 Egg：外形相似，社会气氛不同",
+      "text": "两处半岛形状和大小相似，隔着海湾。Nick 称自己的 West Egg 较不时髦，East Egg 则很时髦。把地理上的相似与社会上的差别并读，是本章有依据的观察；先不要把后续章节的分类当作这里已说明的事实。",
+      "evidence": [13, 14, 15]
+    },
+    {
+      "title": "电话成为餐桌上的“第五位客人”",
+      "text": "Tom 接到管家传话后离席，Jordan 随后说他在纽约有另一个女人，并把电话与她联系起来。电话再次响起时，谈话中断。“第五位客人”是 Nick 对这种干扰的比喻，不是真的多了一位赴宴者。",
+      "evidence": [91, 100, 103, 108]
+    },
+    {
+      "title": "迷人的声音，与失望的内容",
+      "text": "Nick 对 Daisy 声音的描写充满吸引力，她谈女儿时却说出“美丽的小傻瓜”的悲观愿望。可以把这种反差读作漂亮社交表面下的痛苦；同时，Nick 后来对她的真诚提出疑问，因此别把他的任何单一判断当作全部真相。",
+      "evidence": [33, 118, 119, 120]
+    },
+    {
+      "title": "绿灯：先记录所见，再讨论象征",
+      "text": "文本写的是伸向黑水的双臂，以及远处一盏很小的绿灯；Nick 猜灯可能在码头尽头。动作与距离可以支持“渴望遥远之物”的解读，但第一章没有确认灯的主人，也没有解释 Gatsby 的具体愿望。",
+      "evidence": [151, 152]
+    }
+  ],
+  "shortAnswers": [
+    {
+      "question": "How are Nick’s house and Gatsby’s house different? Use at least two details.",
+      "sample": "Nick’s house is small and costs eighty dollars a month. Gatsby’s house is a huge mansion with a marble swimming pool and more than forty acres of lawn and garden. They live next to each other, but their homes suggest very different lifestyles.",
+      "explanation": "房屋大小、月租、游泳池和花园面积都是直接细节。最后一句“生活方式差别很大”是这些细节支持的解读。Nick 的房子很小，并不等于他的家庭一贫如洗。",
+      "evidence": [5, 7, 14]
+    },
+    {
+      "question": "What might Daisy mean by “a beautiful little fool”? Use one detail from her story.",
+      "sample": "Daisy may think a woman will suffer less if she is beautiful but does not understand the painful parts of life. She says Tom was away when their daughter was born, and she felt completely alone. Her words sound bitter rather than happy.",
+      "explanation": "may think 标明这是一种有依据的解读。Daisy 说自己生产后感到被抛下，又说一切都很糟，这些细节支持她在苦涩地讽刺女性处境；不是鼓励女孩愚笨的客观道理。",
+      "evidence": [118, 119]
+    },
+    {
+      "question": "At the end of Chapter 1, what does Nick see, and what does he still not know?",
+      "sample": "Nick sees a man he thinks is Gatsby. The man stretches his arms toward the dark water. Nick thinks he may be shaking. Nick also sees a tiny green light far away, perhaps at the end of a dock. He does not speak to the man, and the chapter does not explain what the light means to Gatsby.",
+      "explanation": "回答应保留 thinks、may、perhaps 这样的限定词。人影身份、颤抖与码头位置都带有 Nick 的推测；灯的具体含义不能用后文信息来补答本章。",
+      "evidence": [151, 152]
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "category": "细节理解",
+      "question": "What does Nick’s father ask him to remember before criticizing someone?",
+      "hint": "找父亲直接说出的那句话，不要把 Nick 后续的感想当作父亲原话。",
+      "options": [
+        "It is best to judge people quickly.",
+        "Other people may not have had his advantages.",
+        "He should believe every story people tell him.",
+        "He should only spend time with rich people."
+      ],
+      "answer": 1,
+      "explanation": "父亲明确提醒 Nick：不是所有人都拥有他曾有过的有利条件。这是父亲的直接忠告，不等于让他无条件相信任何人。",
+      "evidence": [1, 2]
+    },
+    {
+      "id": 2,
+      "category": "时间与地点",
+      "question": "When does Nick come East to begin his new life?",
+      "hint": "回看 Nick 解释搬迁决定的段落，留意句末的季节和年份。",
+      "options": [
+        "In the summer of 1915.",
+        "In the winter of 1920.",
+        "In the autumn of 1921.",
+        "In the spring of 1922."
+      ],
+      "answer": 3,
+      "explanation": "Nick 直接说自己在 “the spring of twenty-two” 来到东部，即 1922 年春天。1915 是他的毕业年份，不能混为一谈。",
+      "evidence": [6]
+    },
+    {
+      "id": 3,
+      "category": "细节理解",
+      "question": "What kind of business does Nick come East to learn?",
+      "hint": "把 Nick 的职业计划与他在晚餐前回答 Tom 的话对照。",
+      "options": [
+        "The bond business.",
+        "The newspaper business.",
+        "The car business.",
+        "The farming business."
+      ],
+      "answer": 0,
+      "explanation": "搬迁段落写明 Nick 想学习债券业务；他后来也向 Tom 自称 “a bond man”。这是明确的职业信息。",
+      "evidence": [6, 43, 44]
+    },
+    {
+      "id": 4,
+      "category": "细节理解",
+      "question": "How much does Nick pay to rent his own house?",
+      "hint": "先找 Nick 自己的房租，别与附近豪宅的租金混淆。",
+      "options": [
+        "Eighty dollars a year.",
+        "Eight hundred dollars a month.",
+        "Eighty dollars a month.",
+        "Twelve thousand dollars a season."
+      ],
+      "answer": 2,
+      "explanation": "Nick 的小房子每月租金是 80 美元。每季一万二或一万五千美元说的是附近的大房产，并非他自己的租金。",
+      "evidence": [7, 14]
+    },
+    {
+      "id": 5,
+      "category": "时间与地点",
+      "question": "Which description matches where Nick lives?",
+      "hint": "留意 Nick 对自己居住地的介绍，不要只按地名猜。",
+      "options": [
+        "East Egg, which he calls the less fashionable place.",
+        "West Egg, which he calls the less fashionable place.",
+        "East Egg, which he calls the more fashionable place.",
+        "West Egg, which he calls the more fashionable place."
+      ],
+      "answer": 1,
+      "explanation": "Nick 直接说自己住在 West Egg，并称它为两地中 “less fashionable” 的一处；他把海湾对岸的 East Egg 称为时髦的地方。",
+      "evidence": [14, 15]
+    },
+    {
+      "id": 6,
+      "category": "人物关系",
+      "question": "How are Nick and Daisy related?",
+      "hint": "在 Nick 首次说明晚餐之行的段落找亲属关系。",
+      "options": [
+        "They are cousins.",
+        "They are brother and sister.",
+        "They are husband and wife.",
+        "They are not related."
+      ],
+      "answer": 0,
+      "explanation": "原文准确说 Daisy 是 Nick 的 “second cousin once removed”，即较远的表／堂亲关系；因此 cousins 正确，并非兄妹。",
+      "evidence": [15]
+    },
+    {
+      "id": 7,
+      "category": "人物关系",
+      "question": "Where did Nick already know Tom from before this dinner?",
+      "hint": "区分他们认识的起点与后来短暂见面的地点。",
+      "options": [
+        "They grew up together in Louisville.",
+        "They worked together in the bond business.",
+        "They first met while renting the same house.",
+        "They knew each other in college."
+      ],
+      "answer": 3,
+      "explanation": "Nick 说自己在大学就认识 Tom，后面又说明两人属于同一个高年级社团。这些是明确关系，不是本次晚餐才认识。",
+      "evidence": [15, 21]
+    },
+    {
+      "id": 8,
+      "category": "细节理解",
+      "question": "Which sport made Tom well known during his college years?",
+      "hint": "查找 Tom 的大学经历，不要把他现在的爱好当作当年的成就。",
+      "options": [
+        "Skiing.",
+        "Boxing.",
+        "American football.",
+        "Polo."
+      ],
+      "answer": 2,
+      "explanation": "原文说 Tom 在 New Haven 打美式足球，位置是 end，并曾相当有名。同段也提到马球马匹，但那不能替代大学时期的成就。",
+      "evidence": [16]
+    },
+    {
+      "id": 9,
+      "category": "细节理解",
+      "question": "How old is Daisy’s daughter?",
+      "hint": "找 Daisy 主动提到孩子时说出的具体年龄。",
+      "options": [
+        "Three years old.",
+        "One year old.",
+        "Five years old.",
+        "Ten years old."
+      ],
+      "answer": 0,
+      "explanation": "Daisy 说女儿正在睡觉，已经三岁。这是人物直接提供的年龄；本章没有在这里告诉我们女儿的名字。",
+      "evidence": [37, 39]
+    },
+    {
+      "id": 10,
+      "category": "人物关系",
+      "question": "Why does Jordan Baker’s face seem familiar to Nick?",
+      "hint": "找到 Nick 恍然认出 Jordan 身份后的那段回忆。",
+      "options": [
+        "She used to work in his father’s office.",
+        "He has seen her in printed sports photographs.",
+        "She was a close friend of his at college.",
+        "They travelled to East Egg together."
+      ],
+      "answer": 1,
+      "explanation": "Nick 认出自己在体育生活的印刷照片里见过她。这不是说两人早已熟识。本章还提到她要参加比赛，但没有直接说出项目。",
+      "evidence": [57, 126, 127, 128]
+    },
+    {
+      "id": 11,
+      "category": "信息来源",
+      "question": "How does Nick first learn that Tom has another woman in New York?",
+      "hint": "留意这段消息是谁说出口的，以及 Nick 当时是否知情。",
+      "options": [
+        "Tom openly tells everyone at the table.",
+        "Nick sees Tom meet the woman in person.",
+        "Daisy gives Nick a letter from the woman.",
+        "Jordan tells him while Tom is away from the table."
+      ],
+      "answer": 3,
+      "explanation": "Jordan 直接告诉 Nick：Tom 在纽约有另一个女人，并评论她不该在晚餐时打电话。Nick 的最初消息来自 Jordan，而不是亲眼见到两人约会。",
+      "evidence": [91, 98, 99, 100, 101, 103]
+    },
+    {
+      "id": 12,
+      "category": "情节细节",
+      "question": "What happens when the telephone rings again during dinner?",
+      "hint": "对照电话响起前后，大家的动作和谈话有没有变化。",
+      "options": [
+        "Everyone calmly continues discussing the horses.",
+        "Nick immediately leaves the house without speaking.",
+        "The conversation stops, and Nick feels very uncomfortable.",
+        "Gatsby arrives and joins them at the table."
+      ],
+      "answer": 2,
+      "explanation": "Daisy 向 Tom 摇头后，马厩话题乃至所有话题都中断。Nick 想看众人又想避开目光，写出自己的不自在；他说想报警，并未真的报警。",
+      "evidence": [107, 108, 109]
+    },
+    {
+      "id": 13,
+      "category": "情节细节",
+      "question": "What does Nick say about the story that he is engaged to a girl back West?",
+      "hint": "把 Daisy 和 Tom 听到的传闻与 Nick 自己的说明分开。",
+      "options": [
+        "He confirms it and invites them to the wedding.",
+        "He says he is not engaged.",
+        "He says he has already married her.",
+        "He says Gatsby arranged the engagement."
+      ],
+      "answer": 1,
+      "explanation": "Nick 当面对传闻表示否认，随后明确说自己连“有点订婚”都谈不上。他不想被流言推着结婚；Daisy 听三个人说过也不能证明传闻属实。",
+      "evidence": [145, 147, 148, 149]
+    },
+    {
+      "id": 14,
+      "category": "人物关系",
+      "question": "Before the final night scene, what is Nick’s relationship with Gatsby?",
+      "hint": "区分“知道名字、住在附近”和“已经正式认识”。",
+      "options": [
+        "He knows Gatsby lives next door, but he has not met him.",
+        "Gatsby was his closest friend in college.",
+        "Gatsby works with him in the bond business.",
+        "He has already spent several evenings with Gatsby."
+      ],
+      "answer": 0,
+      "explanation": "Nick 在介绍住宅时直接说明自己不认识 Gatsby。到章末，他还在考虑借 Jordan 提过 Gatsby 这件事作自我介绍，最终没有开口。",
+      "evidence": [14, 95, 152]
+    },
+    {
+      "id": 15,
+      "category": "信息来源",
+      "question": "Which statement about the green light is supported by the end of Chapter 1?",
+      "hint": "只选最后一段真正提供的信息，保留表示不确定的词。",
+      "options": [
+        "Nick finds out exactly who owns it.",
+        "It is a large light on Tom’s car.",
+        "It is tiny and far away, perhaps at the end of a dock.",
+        "Gatsby explains its meaning directly to Nick."
+      ],
+      "answer": 2,
+      "explanation": "原文写灯很小、很远，并说它 “might have been” 在码头尽头。这是带保留的观察；灯的主人和确切含义在本章尚未说明。",
+      "evidence": [152]
+    },
+    {
+      "id": 16,
+      "category": "证据解读",
+      "question": "Which interpretation is best supported by Nick’s comments about himself and Daisy?",
+      "hint": "这是解读题；同时找 Nick 的自我描述和他对别人的一次具体评价。",
+      "options": [
+        "Nick’s words prove that he never judges anyone.",
+        "Nick avoids judging strangers but completely trusts Daisy.",
+        "Nick gives facts without any personal opinions.",
+        "Nick says he holds back judgment, but he still makes judgments."
+      ],
+      "answer": 3,
+      "explanation": "他自称暂缓判断，也承认宽容有界限，后来又判断 Daisy 的话不真诚。这支持“自我描述与实际评价之间有张力”的解读，但不能据此断言他说的一切都是假的。",
+      "evidence": [3, 4, 120]
+    },
+    {
+      "id": 17,
+      "category": "证据解读",
+      "question": "Which interpretation of Daisy’s wish for “a beautiful little fool” best fits her story?",
+      "hint": "这是解读题；把这句话放回 Daisy 描述分娩时的完整语境。",
+      "options": [
+        "She may think a woman who understands less will suffer less.",
+        "She believes her daughter will never learn to speak.",
+        "She is advising Nick to get married immediately.",
+        "She is saying that she is happy with everything in her life."
+      ],
+      "answer": 0,
+      "explanation": "Daisy 回忆自己被孤独包围、Tom 不在身边，又说一切都糟透了。因此可将这句话读成苦涩的愿望：少看清现实，也许少受伤害。这是有文本依据的解释，并非作者赞美女性愚笨。",
+      "evidence": [118, 119]
+    },
+    {
+      "id": 18,
+      "category": "证据解读",
+      "question": "Which interpretation of Gatsby’s final gesture is best supported without using later chapters?",
+      "hint": "这是解读题；根据动作、距离和黑暗提出有限解释，别补写后续情节。",
+      "options": [
+        "The scene proves that Nick understands all of Gatsby’s plans.",
+        "The scene may suggest a wish for something distant or hard to reach.",
+        "The scene shows Gatsby asking Nick to join him.",
+        "The scene explains exactly who owns the green light."
+      ],
+      "answer": 1,
+      "explanation": "向黑水伸出的双臂与遥远的小绿灯，可以支持“渴望遥远之物”的解读。may suggest 保留了解释的限度：Nick 没有与 Gatsby 交谈，本章也没揭示具体愿望。",
+      "evidence": [151, 152]
+    }
+  ]
+}

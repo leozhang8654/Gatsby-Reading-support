@@ -1,0 +1,2883 @@
+[
+  {
+    "id": 1,
+    "original": "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.",
+    "originalHtml": "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.",
+    "modern": "When I was younger and more easily hurt, my father gave me some advice. I have kept thinking about it ever since.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "叙述者先回顾父亲的建议，借此介绍自己看人、判断人的方式。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "vulnerable",
+        "meaning": "容易受伤害的"
+      },
+      {
+        "term": "turning over in my mind",
+        "meaning": "在心里反复琢磨"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "original": "“Whenever you feel like criticizing anyone,” he told me, “just remember that all the people in this world haven’t had the advantages that you’ve had.”",
+    "originalHtml": "“Whenever you feel like criticizing anyone,” he told me, “just remember that all the people in this world haven’t had the advantages that you’ve had.”",
+    "modern": "“Whenever you feel like criticizing someone,” he told me, “remember that not everyone in the world has had the advantages you have had.”",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "advantages 指成长条件、资源和机会，不只是个人能力；这句话提醒他考虑别人所处的环境。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "criticizing",
+        "meaning": "批评；指责"
+      },
+      {
+        "term": "advantages",
+        "meaning": "有利条件；优势"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "original": "He didn’t say any more, but we’ve always been unusually communicative in a reserved way, and I understood that he meant a great deal more than that. In consequence, I’m inclined to reserve all judgements, a habit that has opened up many curious natures to me and also made me the victim of not a few veteran bores. The abnormal mind is quick to detect and attach itself to this quality when it appears in a normal person, and so it came about that in college I was unjustly accused of being a politician, because I was privy to the secret griefs of wild, unknown men. Most of the confidences were unsought—frequently I have feigned sleep, preoccupation, or a hostile levity when I realized by some unmistakable sign that an intimate revelation was quivering on the horizon; for the intimate revelations of young men, or at least the terms in which they express them, are usually plagiaristic and marred by obvious suppressions. Reserving judgements is a matter of infinite hope. I am still a little afraid of missing something if I forget that, as my father snobbishly suggested, and I snobbishly repeat, a sense of the fundamental decencies is parcelled out unequally at birth.",
+    "originalHtml": "He didn’t say any more, but we’ve always been unusually communicative in a reserved way, and I understood that he meant a great deal more than that. In consequence, I’m inclined to reserve all judgements, a habit that has opened up many curious natures to me and also made me the victim of not a few veteran bores. The abnormal mind is quick to detect and attach itself to this quality when it appears in a normal person, and so it came about that in college I was unjustly accused of being a politician, because I was privy to the secret griefs of wild, unknown men. Most of the confidences were unsought—frequently I have feigned sleep, preoccupation, or a hostile levity when I realized by some unmistakable sign that an intimate revelation was quivering on the horizon; for the intimate revelations of young men, or at least the terms in which they express them, are usually plagiaristic and marred by obvious suppressions. Reserving judgements is a matter of infinite hope. I am still a little afraid of missing something if I forget that, as my father snobbishly suggested, and I snobbishly repeat, a sense of the fundamental decencies is parcelled out unequally at birth.",
+    "modern": "He said nothing more. But we have always understood each other unusually well, even though we do not openly say very much. I knew he meant much more than those few words. Because of this, I usually hold back from judging people. This habit has helped many unusual people open up to me. It has also left me listening to plenty of people who have had years of practice at being boring. People whose minds are not normal quickly notice this quality in a person with a normal mind and attach themselves to that person. That is why, in college, people unfairly accused me of being a politician: I knew the secret troubles of wild, unfamiliar men. Usually I had not asked to hear these secrets. Often, when I could clearly see that someone was about to tell me something very personal, I pretended to be asleep or busy, or made unfriendly jokes. Young men's personal stories—or at least the words they use to tell them—usually seem copied from other people. They also clearly leave important things out, which spoils the stories. Holding back judgment means keeping an endless supply of hope. I am still a little afraid I might miss something if I forget what my father suggested: people are not all born with an equally strong sense of how to behave decently. It was a snobbish idea when he said it, and it is snobbish of me to repeat it.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "可留意其中的矛盾：Nick 说自己不轻易评判别人，却也把别人称为无聊、异常或不够正派。这是分析叙述者可靠性的一条线索，并不等于此处已经证明他说谎。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "reserve all judgements",
+        "meaning": "暂不作出评判"
+      },
+      {
+        "term": "privy to",
+        "meaning": "知晓不公开的事"
+      },
+      {
+        "term": "feigned",
+        "meaning": "假装了"
+      },
+      {
+        "term": "snobbishly",
+        "meaning": "自以为高人一等地"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "original": "And, after boasting this way of my tolerance, I come to the admission that it has a limit. Conduct may be founded on the hard rock or the wet marshes, but after a certain point I don’t care what it’s founded on. When I came back from the East last autumn I felt that I wanted the world to be in uniform and at a sort of moral attention forever; I wanted no more riotous excursions with privileged glimpses into the human heart. Only Gatsby, the man who gives his name to this book, was exempt from my reaction—Gatsby, who represented everything for which I have an unaffected scorn. If personality is an unbroken series of successful gestures, then there was something gorgeous about him, some heightened sensitivity to the promises of life, as if he were related to one of those intricate machines that register earthquakes ten thousand miles away. This responsiveness had nothing to do with that flabby impressionability which is dignified under the name of the “creative temperament”—it was an extraordinary gift for hope, a romantic readiness such as I have never found in any other person and which it is not likely I shall ever find again. No—Gatsby turned out all right at the end; it is what preyed on Gatsby, what foul dust floated in the wake of his dreams that temporarily closed out my interest in the abortive sorrows and short-winded elations of men.",
+    "originalHtml": "And, after boasting this way of my tolerance, I come to the admission that it has a limit. Conduct may be founded on the hard rock or the wet marshes, but after a certain point I don’t care what it’s founded on. When I came back from the East last autumn I felt that I wanted the world to be in uniform and at a sort of moral attention forever; I wanted no more riotous excursions with privileged glimpses into the human heart. Only Gatsby, the man who gives his name to this book, was exempt from my reaction—Gatsby, who represented everything for which I have an unaffected scorn. If personality is an unbroken series of successful gestures, then there was something gorgeous about him, some heightened sensitivity to the promises of life, as if he were related to one of those intricate machines that register earthquakes ten thousand miles away. This responsiveness had nothing to do with that flabby impressionability which is dignified under the name of the “creative temperament”—it was an extraordinary gift for hope, a romantic readiness such as I have never found in any other person and which it is not likely I shall ever find again. No—Gatsby turned out all right at the end; it is what preyed on Gatsby, what foul dust floated in the wake of his dreams that temporarily closed out my interest in the abortive sorrows and short-winded elations of men.",
+    "modern": "After boasting like this about how accepting I am, I must admit that my patience has a limit. A person's behavior may rest on a firm foundation, like solid rock, or an unstable one, like a wet marsh. But past a certain point, I no longer care what explains it. When I returned from the East last autumn, I wanted the whole world to put on a uniform and stand at attention, obeying moral rules forever. I wanted no more wild adventures that gave me special views into people's hearts. Only Gatsby, the man this book is named after, escaped that reaction. Yet Gatsby stood for everything I honestly looked down on. If a personality is a continuous series of successful actions that impress other people, then there was something wonderful about him. He was especially sensitive to everything life seemed to promise. He was like one of those complicated machines that can detect an earthquake ten thousand miles away. This was not the weak habit of easily being affected by everything, which people give the grand name “creative temperament.” He had an extraordinary ability to hope. He was ready for romance and possibility in a way I have never seen in anyone else, and probably never will again. No—by the end, Gatsby himself proved all right. It was whatever fed on and hurt Gatsby, whatever dirty dust followed behind his dreams, that briefly made me lose interest in people's sorrows that lead nowhere and their joys that quickly run out.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "这里先给出回忆往事后的总体感受。Gatsby 的 hope 是重要线索；“turned out all right” 是 Nick 对他的评价，不能据此断言他最终过得幸福。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "exempt",
+        "meaning": "被排除在外的；不受影响的"
+      },
+      {
+        "term": "scorn",
+        "meaning": "鄙视"
+      },
+      {
+        "term": "preyed on",
+        "meaning": "伤害；侵蚀；以……为猎物"
+      },
+      {
+        "term": "in the wake of",
+        "meaning": "紧随……之后"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "original": "My family have been prominent, well-to-do people in this Middle Western city for three generations. The Carraways are something of a clan, and we have a tradition that we’re descended from the Dukes of Buccleuch, but the actual founder of my line was my grandfather’s brother, who came here in fifty-one, sent a substitute to the Civil War, and started the wholesale hardware business that my father carries on today.",
+    "originalHtml": "My family have been prominent, well-to-do people in this Middle Western city for three generations. The Carraways are something of a clan, and we have a tradition that we’re descended from the Dukes of Buccleuch, but the actual founder of my line was my grandfather’s brother, who came here in fifty-one, sent a substitute to the Civil War, and started the wholesale hardware business that my father carries on today.",
+    "modern": "For three generations, my family has been well known and comfortably rich in this city in the Middle West. The Carraways are rather like a large family clan. Our family story says we are descended from the Dukes of Buccleuch. But the person who really started our branch of the family here was my grandfather's brother. He arrived in 1851, sent someone else to fight in his place in the Civil War, and started the business that sells hardware in large quantities. My father still runs that business today.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 的家庭已有三代财富和社会地位。关于贵族祖先，他说的是家族传说；实际介绍的发家来源则是五金批发生意。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "well-to-do",
+        "meaning": "经济宽裕的"
+      },
+      {
+        "term": "descended from",
+        "meaning": "是……的后代"
+      },
+      {
+        "term": "substitute",
+        "meaning": "代替者"
+      },
+      {
+        "term": "wholesale",
+        "meaning": "批发的"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "original": "I never saw this great-uncle, but I’m supposed to look like him—with special reference to the rather hard-boiled painting that hangs in father’s office. I graduated from New Haven in 1915, just a quarter of a century after my father, and a little later I participated in that delayed Teutonic migration known as the Great War. I enjoyed the counter-raid so thoroughly that I came back restless. Instead of being the warm centre of the world, the Middle West now seemed like the ragged edge of the universe—so I decided to go East and learn the bond business. Everybody I knew was in the bond business, so I supposed it could support one more single man. All my aunts and uncles talked it over as if they were choosing a prep school for me, and finally said, “Why—ye-es,” with very grave, hesitant faces. Father agreed to finance me for a year, and after various delays I came East, permanently, I thought, in the spring of twenty-two.",
+    "originalHtml": "I never saw this great-uncle, but I’m supposed to look like him—with special reference to the rather hard-boiled painting that hangs in father’s office. I graduated from New Haven in 1915, just a quarter of a century after my father, and a little later I participated in that delayed Teutonic migration known as the Great War. I enjoyed the counter-raid so thoroughly that I came back restless. Instead of being the warm centre of the world, the Middle West now seemed like the ragged edge of the universe—so I decided to go East and learn the bond business. Everybody I knew was in the bond business, so I supposed it could support one more single man. All my aunts and uncles talked it over as if they were choosing a prep school for me, and finally said, “Why—ye-es,” with very grave, hesitant faces. Father agreed to finance me for a year, and after various delays I came East, permanently, I thought, in the spring of twenty-two.",
+    "modern": "I never met this great-uncle, but people say I look like him—especially like the tough-looking portrait hanging in my father's office. I graduated from Yale, in New Haven, in 1915, exactly twenty-five years after my father. A little later, I took part in the Great War, which I jokingly describe as a late movement of Germanic peoples across Europe. I enjoyed our fighting back so much that I returned home feeling restless. The Middle West no longer seemed like the warm center of the world. It seemed like the rough, far edge of the universe. So I decided to go East and learn the bond business. Everyone I knew was in that business, so I thought it could provide a living for one more unmarried man. All my aunts and uncles discussed it as seriously as if they were choosing a school to prepare me for college. At last they said, “Well—ye-es,” with serious, uncertain faces. My father agreed to support me financially for a year. After several delays, I came East in the spring of 1922. I thought I was moving there for good.",
+    "notes": [
+      {
+        "kind": "context",
+        "text": "New Haven 在这里代指位于该市的 Yale（耶鲁大学）；Great War 指第一次世界大战。主线往事开始于 1922 年，叙述则发生在他后来回望这些事情时。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "hard-boiled",
+        "meaning": "强硬冷峻的"
+      },
+      {
+        "term": "restless",
+        "meaning": "不安分的；难以安定的"
+      },
+      {
+        "term": "bond business",
+        "meaning": "债券业务"
+      },
+      {
+        "term": "finance me",
+        "meaning": "为我提供经济支持"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "original": "The practical thing was to find rooms in the city, but it was a warm season, and I had just left a country of wide lawns and friendly trees, so when a young man at the office suggested that we take a house together in a commuting town, it sounded like a great idea. He found the house, a weather-beaten cardboard bungalow at eighty a month, but at the last minute the firm ordered him to Washington, and I went out to the country alone. I had a dog—at least I had him for a few days until he ran away—and an old Dodge and a Finnish woman, who made my bed and cooked breakfast and muttered Finnish wisdom to herself over the electric stove.",
+    "originalHtml": "The practical thing was to find rooms in the city, but it was a warm season, and I had just left a country of wide lawns and friendly trees, so when a young man at the office suggested that we take a house together in a commuting town, it sounded like a great idea. He found the house, a weather-beaten cardboard bungalow at eighty a month, but at the last minute the firm ordered him to Washington, and I went out to the country alone. I had a dog—at least I had him for a few days until he ran away—and an old Dodge and a Finnish woman, who made my bed and cooked breakfast and muttered Finnish wisdom to herself over the electric stove.",
+    "modern": "The practical choice was to rent rooms in the city. But the weather was warm, and I had just left a place with wide lawns and welcoming trees. So when a young man at my office suggested sharing a house in a town from which we could travel to work, it sounded like a great idea. He found a small house for eighty dollars a month. It was worn by the weather and looked as flimsy as cardboard. But at the last moment, our company sent him to Washington, so I moved out to the country alone. I had a dog—at least for a few days, until he ran away. I also had an old Dodge car and a Finnish woman who worked in the house. She made my bed and cooked breakfast, muttering wise Finnish sayings to herself over the electric stove.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "cardboard bungalow 是说房子显得单薄简陋，不是房子真的用纸板搭成。八十美元是月租。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "commuting town",
+        "meaning": "适合往返城市上班的城镇"
+      },
+      {
+        "term": "weather-beaten",
+        "meaning": "饱经风吹雨打的"
+      },
+      {
+        "term": "bungalow",
+        "meaning": "小平房"
+      },
+      {
+        "term": "muttered",
+        "meaning": "低声咕哝"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "original": "It was lonely for a day or so until one morning some man, more recently arrived than I, stopped me on the road.",
+    "originalHtml": "It was lonely for a day or so until one morning some man, more recently arrived than I, stopped me on the road.",
+    "modern": "I felt lonely for a day or so. Then one morning, a man who had arrived even more recently than I had stopped me on the road.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 9,
+    "original": "“How do you get to West Egg village?” he asked helplessly.",
+    "originalHtml": "“How do you get to West Egg village?” he asked helplessly.",
+    "modern": "“How do I get to West Egg village?” he asked, looking lost.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "helplessly",
+        "meaning": "无助地；不知怎么办地"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "original": "I told him. And as I walked on I was lonely no longer. I was a guide, a pathfinder, an original settler. He had casually conferred on me the freedom of the neighbourhood.",
+    "originalHtml": "I told him. And as I walked on I was lonely no longer. I was a guide, a pathfinder, an original settler. He had casually conferred on me the freedom of the neighbourhood.",
+    "modern": "I told him the way. As I walked on, I no longer felt lonely. I was a guide, someone who knew the way, one of the first settlers. Without meaning to, he had made me feel that I belonged in the neighborhood.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 并非真的成为当地最早的定居者。被人问路让刚到此地的他突然有了熟悉环境、属于这里的感觉。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "pathfinder",
+        "meaning": "探路者；开路人"
+      },
+      {
+        "term": "conferred on me",
+        "meaning": "给予了我"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "original": "And so with the sunshine and the great bursts of leaves growing on the trees, just as things grow in fast movies, I had that familiar conviction that life was beginning over again with the summer.",
+    "originalHtml": "And so with the sunshine and the great bursts of leaves growing on the trees, just as things grow in fast movies, I had that familiar conviction that life was beginning over again with the summer.",
+    "modern": "So, with the sunshine and the leaves bursting out on the trees as quickly as plants grow in sped-up films, I had a familiar feeling of certainty: with the summer, life was beginning again.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "阳光、迅速生长的树叶与夏天，让 Nick 对新生活产生期待。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "conviction",
+        "meaning": "坚定的相信；确信"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "original": "There was so much to read, for one thing, and so much fine health to be pulled down out of the young breath-giving air. I bought a dozen volumes on banking and credit and investment securities, and they stood on my shelf in red and gold like new money from the mint, promising to unfold the shining secrets that only Midas and Morgan and Maecenas knew. And I had the high intention of reading many other books besides. I was rather literary in college—one year I wrote a series of very solemn and obvious editorials for the Yale News—and now I was going to bring back all such things into my life and become again that most limited of all specialists, the “well-rounded man.” This isn’t just an epigram—life is much more successfully looked at from a single window, after all.",
+    "originalHtml": "There was so much to read, for one thing, and so much fine health to be pulled down out of the young breath-giving air. I bought a dozen volumes on banking and credit and investment securities, and they stood on my shelf in red and gold like new money from the mint, promising to unfold the shining secrets that only Midas and Morgan and Maecenas knew. And I had the high intention of reading many other books besides. I was rather literary in college—one year I wrote a series of very solemn and obvious editorials for the Yale News—and now I was going to bring back all such things into my life and become again that most limited of all specialists, the “well-rounded man.” This isn’t just an epigram—life is much more successfully looked at from a single window, after all.",
+    "modern": "For one thing, there was so much to read. And the fresh, life-giving air seemed full of health that I could reach up and take. I bought twelve books on banking, credit, and investments. They stood on my shelf in red and gold, like money newly made at a mint. They seemed to promise that they would reveal the bright secrets known only to rich men such as Midas, Morgan, and Maecenas. I also had grand plans to read many other books. I had been quite interested in literature in college. One year I wrote a series of very serious newspaper opinion pieces for the Yale News, though the ideas in them were obvious. Now I planned to bring all those interests back into my life. Once again I would become that most limited kind of specialist: the “well-rounded man,” a man with many different skills and interests. This is more than just a clever saying. After all, you can understand life much better by looking at it through one window.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“well-rounded man” 通常指兴趣与能力全面的人；Nick 却故意称之为最受局限的专家，形成悖论，接着说从一个窗口看人生反而更有效。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "mint",
+        "meaning": "铸币厂"
+      },
+      {
+        "term": "investment securities",
+        "meaning": "投资用的证券"
+      },
+      {
+        "term": "editorials",
+        "meaning": "社论；表达观点的文章"
+      },
+      {
+        "term": "epigram",
+        "meaning": "简短机智的警句"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "original": "It was a matter of chance that I should have rented a house in one of the strangest communities in North America. It was on that slender riotous island which extends itself due east of New York—and where there are, among other natural curiosities, two unusual formations of land. Twenty miles from the city a pair of enormous eggs, identical in contour and separated only by a courtesy bay, jut out into the most domesticated body of salt water in the Western hemisphere, the great wet barnyard of Long Island Sound. They are not perfect ovals—like the egg in the Columbus story, they are both crushed flat at the contact end—but their physical resemblance must be a source of perpetual wonder to the gulls that fly overhead. To the wingless a more interesting phenomenon is their dissimilarity in every particular except shape and size.",
+    "originalHtml": "It was a matter of chance that I should have rented a house in one of the strangest communities in North America. It was on that slender riotous island which extends itself due east of New York—and where there are, among other natural curiosities, two unusual formations of land. Twenty miles from the city a pair of enormous eggs, identical in contour and separated only by a courtesy bay, jut out into the most domesticated body of salt water in the Western hemisphere, the great wet barnyard of Long Island Sound. They are not perfect ovals—like the egg in the Columbus story, they are both crushed flat at the contact end—but their physical resemblance must be a source of perpetual wonder to the gulls that fly overhead. To the wingless a more interesting phenomenon is their dissimilarity in every particular except shape and size.",
+    "modern": "By chance, I had rented a house in one of the strangest communities in North America. It was on the long, narrow, lively island stretching straight east from New York. Among that island's natural oddities are two unusually shaped pieces of land. Twenty miles from the city, two enormous egg-shaped pieces of land reach into Long Island Sound. They have the same outline, and only a small bay politely separates them. The Sound is like a great watery farmyard—the most thoroughly tamed stretch of salt water in the Western Hemisphere. The two eggs are not perfect ovals. Like the egg in the story about Columbus, each is flattened at the end where it touches land. The gulls flying above them must always be amazed by how alike they look. For those of us without wings, something else is more interesting: except for their shape and size, they are different in every way.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "先描写两地外形几乎一样，再强调它们的其他方面完全不同，为 East Egg 与 West Egg 的社会差异作铺垫。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "contour",
+        "meaning": "轮廓"
+      },
+      {
+        "term": "jut out",
+        "meaning": "向外突出"
+      },
+      {
+        "term": "domesticated",
+        "meaning": "被驯化的；这里指被人类生活包围的"
+      },
+      {
+        "term": "dissimilarity",
+        "meaning": "不同之处"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "original": "I lived at West Egg, the—well, the less fashionable of the two, though this is a most superficial tag to express the bizarre and not a little sinister contrast between them. My house was at the very tip of the egg, only fifty yards from the Sound, and squeezed between two huge places that rented for twelve or fifteen thousand a season. The one on my right was a colossal affair by any standard—it was a factual imitation of some Hôtel de Ville in Normandy, with a tower on one side, spanking new under a thin beard of raw ivy, and a marble swimming pool, and more than forty acres of lawn and garden. It was Gatsby’s mansion. Or, rather, as I didn’t know Mr. Gatsby, it was a mansion inhabited by a gentleman of that name. My own house was an eyesore, but it was a small eyesore, and it had been overlooked, so I had a view of the water, a partial view of my neighbour’s lawn, and the consoling proximity of millionaires—all for eighty dollars a month.",
+    "originalHtml": "I lived at West Egg, the—well, the less fashionable of the two, though this is a most superficial tag to express the bizarre and not a little sinister contrast between them. My house was at the very tip of the egg, only fifty yards from the Sound, and squeezed between two huge places that rented for twelve or fifteen thousand a season. The one on my right was a colossal affair by any standard—it was a factual imitation of some Hôtel de Ville in Normandy, with a tower on one side, spanking new under a thin beard of raw ivy, and a marble swimming pool, and more than forty acres of lawn and garden. It was Gatsby’s mansion. Or, rather, as I didn’t know Mr. Gatsby, it was a mansion inhabited by a gentleman of that name. My own house was an eyesore, but it was a small eyesore, and it had been overlooked, so I had a view of the water, a partial view of my neighbour’s lawn, and the consoling proximity of millionaires—all for eighty dollars a month.",
+    "modern": "I lived in West Egg, the—well, the less fashionable of the two. But that is a very shallow way to describe the strange and somewhat threatening differences between them. My house stood at the very tip of the egg, only fifty yards from the Sound. It was squeezed between two enormous properties that rented for twelve or fifteen thousand dollars for a season. The house on my right was huge by any standard. It was an exact copy of a town hall in Normandy, in France, with a tower on one side. It was brand new, with a thin covering of young ivy like a beard. It also had a marble swimming pool and more than forty acres of lawns and gardens. This was Gatsby's mansion. Or, more accurately, since I did not yet know Mr. Gatsby, it was a mansion where a gentleman with that name lived. My own house was ugly, but it was small enough for people to overlook. So, for eighty dollars a month, I had a view of the water, part of a view of my neighbor's lawn, and the comforting fact that millionaires lived close by.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "Hôtel de Ville 在法语里是“市政厅”，不是酒店。Gatsby 的豪宅是模仿法国建筑的全新房子；此时 Nick 还不认识主人。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "sinister",
+        "meaning": "隐约险恶的；不祥的"
+      },
+      {
+        "term": "spanking new",
+        "meaning": "崭新的"
+      },
+      {
+        "term": "eyesore",
+        "meaning": "碍眼的东西"
+      },
+      {
+        "term": "proximity",
+        "meaning": "距离很近"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "original": "Across the courtesy bay the white palaces of fashionable East Egg glittered along the water, and the history of the summer really begins on the evening I drove over there to have dinner with the Tom Buchanans. Daisy was my second cousin once removed, and I’d known Tom in college. And just after the war I spent two days with them in Chicago.",
+    "originalHtml": "Across the courtesy bay the white palaces of fashionable East Egg glittered along the water, and the history of the summer really begins on the evening I drove over there to have dinner with the Tom Buchanans. Daisy was my second cousin once removed, and I’d known Tom in college. And just after the war I spent two days with them in Chicago.",
+    "modern": "Across the little bay, the white palaces of fashionable East Egg shone beside the water. The story of that summer really begins on the evening I drove over there to have dinner with Tom and Daisy Buchanan. Daisy was a distant cousin of mine—my second cousin, one generation apart—and I had known Tom in college. Just after the war, I had also spent two days with them in Chicago.",
+    "notes": [
+      {
+        "kind": "context",
+        "text": "Daisy 与 Nick 是较远的亲戚；second cousin once removed 还表示两人差一辈。Tom 是 Nick 的大学旧识。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "glittered",
+        "meaning": "闪闪发光"
+      },
+      {
+        "term": "second cousin once removed",
+        "meaning": "差一辈的较远表亲关系"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "original": "Her husband, among various physical accomplishments, had been one of the most powerful ends that ever played football at New Haven—a national figure in a way, one of those men who reach such an acute limited excellence at twenty-one that everything afterward savours of anticlimax. His family were enormously wealthy—even in college his freedom with money was a matter for reproach—but now he’d left Chicago and come East in a fashion that rather took your breath away: for instance, he’d brought down a string of polo ponies from Lake Forest. It was hard to realize that a man in my own generation was wealthy enough to do that.",
+    "originalHtml": "Her husband, among various physical accomplishments, had been one of the most powerful ends that ever played football at New Haven—a national figure in a way, one of those men who reach such an acute limited excellence at twenty-one that everything afterward savours of anticlimax. His family were enormously wealthy—even in college his freedom with money was a matter for reproach—but now he’d left Chicago and come East in a fashion that rather took your breath away: for instance, he’d brought down a string of polo ponies from Lake Forest. It was hard to realize that a man in my own generation was wealthy enough to do that.",
+    "modern": "Daisy's husband had achieved several things in sports. He had been one of the strongest players ever to play the end position on the Yale football team. In a way, he had been famous across the country. He was one of those men who become extremely good at one narrow thing at twenty-one, so that everything afterward feels less exciting. His family was enormously rich. Even in college, people had criticized how freely he spent money. Now he had left Chicago and moved East in a way that almost took your breath away. For example, he had brought a whole group of polo horses from Lake Forest. It was hard to believe that someone from my own generation could be rich enough to do that.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Tom 的财富来自家庭。Nick 还认为他的大学体育成就是人生过早出现的高峰，之后的生活容易显得平淡。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "ends",
+        "meaning": "美式橄榄球中端锋位置的球员"
+      },
+      {
+        "term": "anticlimax",
+        "meaning": "高潮后的失落或平淡"
+      },
+      {
+        "term": "reproach",
+        "meaning": "责备；批评"
+      },
+      {
+        "term": "polo ponies",
+        "meaning": "打马球用的马匹"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "original": "Why they came East I don’t know. They had spent a year in France for no particular reason, and then drifted here and there unrestfully wherever people played polo and were rich together. This was a permanent move, said Daisy over the telephone, but I didn’t believe it—I had no sight into Daisy’s heart, but I felt that Tom would drift on forever seeking, a little wistfully, for the dramatic turbulence of some irrecoverable football game.",
+    "originalHtml": "Why they came East I don’t know. They had spent a year in France for no particular reason, and then drifted here and there unrestfully wherever people played polo and were rich together. This was a permanent move, said Daisy over the telephone, but I didn’t believe it—I had no sight into Daisy’s heart, but I felt that Tom would drift on forever seeking, a little wistfully, for the dramatic turbulence of some irrecoverable football game.",
+    "modern": "I do not know why they came East. They had spent a year in France for no particular reason. Then they had wandered restlessly from place to place, wherever rich people gathered and played polo. On the telephone, Daisy said this move was permanent. I did not believe it. I could not see into Daisy's heart, but I felt that Tom would keep wandering forever. With a little sadness and longing, he would keep looking for the wild excitement of some football game that he could never get back.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“I felt” 标明这是 Nick 对 Tom 的推测；他也承认不知道 Daisy 内心真正怎么想。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "drifted",
+        "meaning": "漫无目的地辗转"
+      },
+      {
+        "term": "wistfully",
+        "meaning": "带着惆怅与向往地"
+      },
+      {
+        "term": "irrecoverable",
+        "meaning": "无法找回的"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "original": "And so it happened that on a warm windy evening I drove over to East Egg to see two old friends whom I scarcely knew at all. Their house was even more elaborate than I expected, a cheerful red-and-white Georgian Colonial mansion, overlooking the bay. The lawn started at the beach and ran towards the front door for a quarter of a mile, jumping over sundials and brick walks and burning gardens—finally when it reached the house drifting up the side in bright vines as though from the momentum of its run. The front was broken by a line of French windows, glowing now with reflected gold and wide open to the warm windy afternoon, and Tom Buchanan in riding clothes was standing with his legs apart on the front porch.",
+    "originalHtml": "And so it happened that on a warm windy evening I drove over to East Egg to see two old friends whom I scarcely knew at all. Their house was even more elaborate than I expected, a cheerful red-and-white Georgian Colonial mansion, overlooking the bay. The lawn started at the beach and ran towards the front door for a quarter of a mile, jumping over sundials and brick walks and burning gardens—finally when it reached the house drifting up the side in bright vines as though from the momentum of its run. The front was broken by a line of French windows, glowing now with reflected gold and wide open to the warm windy afternoon, and Tom Buchanan in riding clothes was standing with his legs apart on the front porch.",
+    "modern": "So, on a warm, windy evening, I drove to East Egg to see two old friends whom I hardly knew at all. Their house was even grander than I had expected. It was a cheerful red-and-white mansion in the Georgian Colonial style, looking out over the bay. The lawn began at the beach and ran a quarter of a mile toward the front door. It seemed to jump over sundials, brick paths, and gardens blazing with color. When it reached the house, it seemed to keep moving upward as bright vines climbed the walls. A row of tall French windows opened across the front of the house. They shone with reflected golden light and stood wide open to the warm afternoon wind. Tom Buchanan stood on the front porch in riding clothes, with his legs apart.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "“old friends whom I scarcely knew” 指认识很久却不真正了解。草坪“奔跑”、花园“燃烧”都是描写景象的比喻，不是实际动作或火灾。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "scarcely",
+        "meaning": "几乎不"
+      },
+      {
+        "term": "elaborate",
+        "meaning": "精致复杂的；讲究的"
+      },
+      {
+        "term": "momentum",
+        "meaning": "向前运动的势头"
+      },
+      {
+        "term": "French windows",
+        "meaning": "可像门一样打开的落地窗"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "original": "He had changed since his New Haven years. Now he was a sturdy straw-haired man of thirty, with a rather hard mouth and a supercilious manner. Two shining arrogant eyes had established dominance over his face and gave him the appearance of always leaning aggressively forward. Not even the effeminate swank of his riding clothes could hide the enormous power of that body—he seemed to fill those glistening boots until he strained the top lacing, and you could see a great pack of muscle shifting when his shoulder moved under his thin coat. It was a body capable of enormous leverage—a cruel body.",
+    "originalHtml": "He had changed since his New Haven years. Now he was a sturdy straw-haired man of thirty, with a rather hard mouth and a supercilious manner. Two shining arrogant eyes had established dominance over his face and gave him the appearance of always leaning aggressively forward. Not even the effeminate swank of his riding clothes could hide the enormous power of that body—he seemed to fill those glistening boots until he strained the top lacing, and you could see a great pack of muscle shifting when his shoulder moved under his thin coat. It was a body capable of enormous leverage—a cruel body.",
+    "modern": "He had changed since his years at Yale. He was now a strongly built man of thirty, with straw-colored hair, a rather hard-looking mouth, and a manner that suggested he thought he was better than other people. His two bright, proud eyes dominated his face. They made him look as if he were always leaning forward aggressively. Even his showy, feminine-looking riding clothes could not hide the enormous strength of his body. His legs seemed to fill his shiny boots so tightly that they stretched the laces at the top. When his shoulder moved under his thin coat, you could see a great mass of muscle move with it. It was a body capable of applying enormous force—a cruel body.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 把 Tom 的体格与傲慢、攻击性联系起来，最后直接用“cruel”评价他的身体。对骑装的性别化形容也属于叙述者的措辞。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "sturdy",
+        "meaning": "结实强壮的"
+      },
+      {
+        "term": "supercilious",
+        "meaning": "傲慢的；目中无人的"
+      },
+      {
+        "term": "arrogant",
+        "meaning": "自大的"
+      },
+      {
+        "term": "leverage",
+        "meaning": "借力产生的力量；这里强调身体力量"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "original": "His speaking voice, a gruff husky tenor, added to the impression of fractiousness he conveyed. There was a touch of paternal contempt in it, even toward people he liked—and there were men at New Haven who had hated his guts.",
+    "originalHtml": "His speaking voice, a gruff husky tenor, added to the impression of fractiousness he conveyed. There was a touch of paternal contempt in it, even toward people he liked—and there were men at New Haven who had hated his guts.",
+    "modern": "His rough, slightly hoarse, higher-pitched male voice added to the feeling that he was quick to become difficult and angry. Even when he spoke to people he liked, his voice had a little of the scorn of a father who looks down on a child. Some men at Yale had hated him completely.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "paternal contempt 是一种居高临下、仿佛父亲训孩子的轻视；并不是说这些人真的是 Tom 的孩子。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "husky",
+        "meaning": "声音略沙哑的"
+      },
+      {
+        "term": "tenor",
+        "meaning": "男高音；较高的男性声线"
+      },
+      {
+        "term": "fractiousness",
+        "meaning": "易怒难相处的性情"
+      },
+      {
+        "term": "hated his guts",
+        "meaning": "对他恨之入骨"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "original": "“Now, don’t think my opinion on these matters is final,” he seemed to say, “just because I’m stronger and more of a man than you are.” We were in the same senior society, and while we were never intimate I always had the impression that he approved of me and wanted me to like him with some harsh, defiant wistfulness of his own.",
+    "originalHtml": "“Now, don’t think my opinion on these matters is final,” he seemed to say, “just because I’m stronger and more of a man than you are.” We were in the same senior society, and while we were never intimate I always had the impression that he approved of me and wanted me to like him with some harsh, defiant wistfulness of his own.",
+    "modern": "He seemed to be saying, “Now, do not assume that my opinion on these things is the final answer just because I am stronger and more of a man than you.” We had belonged to the same club for final-year students at Yale. We had never been close, but I had always felt that he thought well of me and wanted me to like him. That wish showed itself in his own harsh, challenging, slightly longing way.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“he seemed to say” 表示 Nick 用一句想象中的话概括 Tom 的态度；这不是 Tom 当场真正说出的台词。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "senior society",
+        "meaning": "大学高年级学生社团"
+      },
+      {
+        "term": "intimate",
+        "meaning": "关系亲密的"
+      },
+      {
+        "term": "defiant",
+        "meaning": "挑衅的；不服软的"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "original": "We talked for a few minutes on the sunny porch.",
+    "originalHtml": "We talked for a few minutes on the sunny porch.",
+    "modern": "We talked for a few minutes on the sunny porch.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "porch",
+        "meaning": "门廊"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "original": "“I’ve got a nice place here,” he said, his eyes flashing about restlessly.",
+    "originalHtml": "“I’ve got a nice place here,” he said, his eyes flashing about restlessly.",
+    "modern": "“I have a nice place here,” he said, his eyes moving quickly and restlessly around him.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 24,
+    "original": "Turning me around by one arm, he moved a broad flat hand along the front vista, including in its sweep a sunken Italian garden, a half acre of deep, pungent roses, and a snub-nosed motorboat that bumped the tide offshore.",
+    "originalHtml": "Turning me around by one arm, he moved a broad flat hand along the front vista, including in its sweep a sunken Italian garden, a half acre of deep, pungent roses, and a snub-nosed motorboat that bumped the tide offshore.",
+    "modern": "He took one of my arms and turned me around. With his broad, flat hand, he swept across the view in front of us. It included an Italian garden set below the surrounding ground, half an acre of roses with a deep, strong smell, and a short, blunt-nosed motorboat bobbing on the tide just offshore.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Tom 一边展示财产，一边直接抓住 Nick 的手臂转动他的身体；这一动作也可作为分析他控制欲的线索。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "vista",
+        "meaning": "开阔的景色"
+      },
+      {
+        "term": "sunken",
+        "meaning": "下沉式的；低于周围地面的"
+      },
+      {
+        "term": "pungent",
+        "meaning": "气味浓烈的"
+      },
+      {
+        "term": "offshore",
+        "meaning": "离岸不远的水面上"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "original": "“It belonged to Demaine, the oil man.” He turned me around again, politely and abruptly. “We’ll go inside.”",
+    "originalHtml": "“It belonged to Demaine, the oil man.” He turned me around again, politely and abruptly. “We’ll go inside.”",
+    "modern": "“It used to belong to Demaine, the oil businessman.” He turned me around again, politely but suddenly. “Let's go inside.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "abruptly",
+        "meaning": "突然地；生硬地"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "original": "We walked through a high hallway into a bright rosy-coloured space, fragilely bound into the house by French windows at either end. The windows were ajar and gleaming white against the fresh grass outside that seemed to grow a little way into the house. A breeze blew through the room, blew curtains in at one end and out the other like pale flags, twisting them up toward the frosted wedding-cake of the ceiling, and then rippled over the wine-coloured rug, making a shadow on it as wind does on the sea.",
+    "originalHtml": "We walked through a high hallway into a bright rosy-coloured space, fragilely bound into the house by French windows at either end. The windows were ajar and gleaming white against the fresh grass outside that seemed to grow a little way into the house. A breeze blew through the room, blew curtains in at one end and out the other like pale flags, twisting them up toward the frosted wedding-cake of the ceiling, and then rippled over the wine-coloured rug, making a shadow on it as wind does on the sea.",
+    "modern": "We walked through a hallway with a high ceiling into a bright, rose-colored room. With French windows at both ends, the room seemed only lightly attached to the rest of the house. The windows were partly open. Their white frames shone against the fresh grass outside, which almost seemed to grow a little way into the room. A breeze passed through. It blew the curtains inward at one end and outward at the other, like pale flags. It twisted them up toward the ceiling, which looked like a wedding cake covered in icing. Then the breeze made ripples across the wine-colored rug, creating moving shadows like wind passing over the sea.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "“frosted wedding-cake” 把天花板比作裹着糖霜的婚礼蛋糕，突出华丽装饰。整段通过风与轻盈的物体营造飘浮感。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "ajar",
+        "meaning": "微微打开的"
+      },
+      {
+        "term": "breeze",
+        "meaning": "微风"
+      },
+      {
+        "term": "frosted",
+        "meaning": "覆有糖霜的"
+      },
+      {
+        "term": "rippled",
+        "meaning": "泛起波纹般地起伏"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "original": "The only completely stationary object in the room was an enormous couch on which two young women were buoyed up as though upon an anchored balloon. They were both in white, and their dresses were rippling and fluttering as if they had just been blown back in after a short flight around the house. I must have stood for a few moments listening to the whip and snap of the curtains and the groan of a picture on the wall. Then there was a boom as Tom Buchanan shut the rear windows and the caught wind died out about the room, and the curtains and the rugs and the two young women ballooned slowly to the floor.",
+    "originalHtml": "The only completely stationary object in the room was an enormous couch on which two young women were buoyed up as though upon an anchored balloon. They were both in white, and their dresses were rippling and fluttering as if they had just been blown back in after a short flight around the house. I must have stood for a few moments listening to the whip and snap of the curtains and the groan of a picture on the wall. Then there was a boom as Tom Buchanan shut the rear windows and the caught wind died out about the room, and the curtains and the rugs and the two young women ballooned slowly to the floor.",
+    "modern": "The only completely still object in the room was a huge couch. Two young women sat on it as if they were floating on a balloon tied in place. Both wore white. Their dresses moved and fluttered as though the women had just flown around the house and been blown back inside. I must have stood there for a few moments, listening to the curtains crack and snap and to a picture creaking on the wall. Then there was a loud bang as Tom Buchanan shut the back windows. The trapped wind died away in the room. The curtains, the rugs, and the two young women slowly settled toward the floor like balloons losing their lift.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "两位女性像被托在气球上，是 Nick 的视觉比喻。Tom 关窗后这种轻盈感结束；可留意他进入场景后带来的变化。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "stationary",
+        "meaning": "静止不动的"
+      },
+      {
+        "term": "buoyed up",
+        "meaning": "被托起；仿佛漂浮着"
+      },
+      {
+        "term": "anchored",
+        "meaning": "被固定住的"
+      },
+      {
+        "term": "died out",
+        "meaning": "逐渐消失"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "original": "The younger of the two was a stranger to me. She was extended full length at her end of the divan, completely motionless, and with her chin raised a little, as if she were balancing something on it which was quite likely to fall. If she saw me out of the corner of her eyes she gave no hint of it—indeed, I was almost surprised into murmuring an apology for having disturbed her by coming in.",
+    "originalHtml": "The younger of the two was a stranger to me. She was extended full length at her end of the divan, completely motionless, and with her chin raised a little, as if she were balancing something on it which was quite likely to fall. If she saw me out of the corner of her eyes she gave no hint of it—indeed, I was almost surprised into murmuring an apology for having disturbed her by coming in.",
+    "modern": "I did not know the younger woman. She lay stretched out at her end of the couch, completely still. Her chin was raised a little, as if she were balancing something on it that might easily fall. If she saw me from the corner of her eyes, she gave no sign of it. In fact, her manner almost surprised me into quietly apologizing for disturbing her by entering the room.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "“as if” 提示这里只是在形容她抬下巴、保持不动的姿态，并没有真的说明她下巴上放着东西。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "divan",
+        "meaning": "长沙发"
+      },
+      {
+        "term": "motionless",
+        "meaning": "一动不动的"
+      },
+      {
+        "term": "gave no hint",
+        "meaning": "没有露出任何迹象"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "original": "The other girl, Daisy, made an attempt to rise—she leaned slightly forward with a conscientious expression—then she laughed, an absurd, charming little laugh, and I laughed too and came forward into the room.",
+    "originalHtml": "The other girl, Daisy, made an attempt to rise—she leaned slightly forward with a conscientious expression—then she laughed, an absurd, charming little laugh, and I laughed too and came forward into the room.",
+    "modern": "The other young woman, Daisy, made an attempt to get up. She leaned forward a little, with the serious look of someone trying to do what she should. Then she gave a silly, charming little laugh. I laughed too and stepped farther into the room.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "conscientious",
+        "meaning": "认真尽责的"
+      },
+      {
+        "term": "absurd",
+        "meaning": "有些荒唐可笑的"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "original": "“I’m p-paralysed with happiness.”",
+    "originalHtml": "“I’m p-paralysed with happiness.”",
+    "modern": "“I'm s-so happy I can't move.”",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "Daisy 夸张地说自己高兴得不能动；paralysed 在这里不是医学意义上的瘫痪。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "p-paralysed",
+        "meaning": "结巴地说“动不了了”"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "original": "She laughed again, as if she said something very witty, and held my hand for a moment, looking up into my face, promising that there was no one in the world she so much wanted to see. That was a way she had. She hinted in a murmur that the surname of the balancing girl was Baker. (I’ve heard it said that Daisy’s murmur was only to make people lean toward her; an irrelevant criticism that made it no less charming.)",
+    "originalHtml": "She laughed again, as if she said something very witty, and held my hand for a moment, looking up into my face, promising that there was no one in the world she so much wanted to see. That was a way she had. She hinted in a murmur that the surname of the balancing girl was Baker. (I’ve heard it said that Daisy’s murmur was only to make people lean toward her; an irrelevant criticism that made it no less charming.)",
+    "modern": "She laughed again, as if she had said something very clever. She held my hand for a moment and looked up into my face. Her look seemed to promise that there was nobody in the world she wanted to see more than me. That was one of her habits. In a low voice, she suggested that the last name of the girl who seemed to be balancing something was Baker. I have heard people say that Daisy spoke so softly only to make others lean toward her. That criticism was beside the point; it did not make her voice any less charming.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 把 Daisy 让人觉得备受重视的方式称为一种习惯。关于她刻意低声说话的动机，他转述的是“听人说”，并非已证实的事实。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "witty",
+        "meaning": "机智风趣的"
+      },
+      {
+        "term": "surname",
+        "meaning": "姓氏"
+      },
+      {
+        "term": "murmur",
+        "meaning": "轻柔的低语"
+      },
+      {
+        "term": "irrelevant",
+        "meaning": "不相关的；不影响此处重点的"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "original": "At any rate, Miss Baker’s lips fluttered, she nodded at me almost imperceptibly, and then quickly tipped her head back again—the object she was balancing had obviously tottered a little and given her something of a fright. Again a sort of apology arose to my lips. Almost any exhibition of complete self-sufficiency draws a stunned tribute from me.",
+    "originalHtml": "At any rate, Miss Baker’s lips fluttered, she nodded at me almost imperceptibly, and then quickly tipped her head back again—the object she was balancing had obviously tottered a little and given her something of a fright. Again a sort of apology arose to my lips. Almost any exhibition of complete self-sufficiency draws a stunned tribute from me.",
+    "modern": "Anyway, Miss Baker's lips moved slightly. She gave me a nod so small I could hardly see it, then quickly tipped her head back again. It was as if the imaginary object on her chin had wobbled and given her a little fright. Once again I almost apologized. When someone shows that they feel completely sufficient on their own, I nearly always respond with amazed respect.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "这一段继续上文“下巴上仿佛顶着东西”的比喻。Nick 注意到 Baker 那种完全不需要取悦别人的姿态。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "imperceptibly",
+        "meaning": "几乎察觉不到地"
+      },
+      {
+        "term": "tottered",
+        "meaning": "摇晃；快要失去平衡"
+      },
+      {
+        "term": "self-sufficiency",
+        "meaning": "自足；不依赖他人的状态"
+      },
+      {
+        "term": "tribute",
+        "meaning": "敬意；赞叹"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "original": "I looked back at my cousin, who began to ask me questions in her low, thrilling voice. It was the kind of voice that the ear follows up and down, as if each speech is an arrangement of notes that will never be played again. Her face was sad and lovely with bright things in it, bright eyes and a bright passionate mouth, but there was an excitement in her voice that men who had cared for her found difficult to forget: a singing compulsion, a whispered “Listen,” a promise that she had done gay, exciting things just a while since and that there were gay, exciting things hovering in the next hour.",
+    "originalHtml": "I looked back at my cousin, who began to ask me questions in her low, thrilling voice. It was the kind of voice that the ear follows up and down, as if each speech is an arrangement of notes that will never be played again. Her face was sad and lovely with bright things in it, bright eyes and a bright passionate mouth, but there was an excitement in her voice that men who had cared for her found difficult to forget: a singing compulsion, a whispered “Listen,” a promise that she had done gay, exciting things just a while since and that there were gay, exciting things hovering in the next hour.",
+    "modern": "I looked back at my cousin. She began asking me questions in her low, exciting voice. It was the kind of voice your ear follows as it rises and falls, as if every sentence were a piece of music that would never be played again. Her face was sad and beautiful, with bright eyes and a bright, passionate mouth. But it was the excitement in her voice that men who had cared about her found hard to forget. There was a musical pull in it, a whispered “Listen.” It seemed to promise that she had done happy, exciting things only a short time ago, and that more happy, exciting things were waiting in the next hour.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "gay 在这里使用较早的词义“快乐的、欢快的”。本段反复描写 Daisy 的声音，强调它对听者的吸引力。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "thrilling",
+        "meaning": "令人激动的"
+      },
+      {
+        "term": "compulsion",
+        "meaning": "令人难以抗拒的驱动力"
+      },
+      {
+        "term": "gay",
+        "meaning": "这里指欢快的"
+      },
+      {
+        "term": "hovering",
+        "meaning": "仿佛悬在近旁、随时会出现的"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "original": "I told her how I had stopped off in Chicago for a day on my way East, and how a dozen people had sent their love through me.",
+    "originalHtml": "I told her how I had stopped off in Chicago for a day on my way East, and how a dozen people had sent their love through me.",
+    "modern": "I told her that I had stopped in Chicago for a day on my way East. I also told her that twelve people had asked me to send her their love.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "stopped off",
+        "meaning": "途中短暂停留"
+      },
+      {
+        "term": "sent their love",
+        "meaning": "托人转达亲切问候"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "original": "“Do they miss me?” she cried ecstatically.",
+    "originalHtml": "“Do they miss me?” she cried ecstatically.",
+    "modern": "“Do they miss me?” she cried with great happiness.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "ecstatically",
+        "meaning": "欣喜若狂地"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "original": "“The whole town is desolate. All the cars have the left rear wheel painted black as a mourning wreath, and there’s a persistent wail all night along the north shore.”",
+    "originalHtml": "“The whole town is desolate. All the cars have the left rear wheel painted black as a mourning wreath, and there’s a persistent wail all night along the north shore.”",
+    "modern": "“The whole city is heartbroken. Everyone has painted their car's left back wheel black, like a funeral wreath. And a sad crying sound continues all night along the North Shore.”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 用全城哀悼的夸张玩笑回应 Daisy，不是在报告芝加哥真的举行了悼念活动。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "desolate",
+        "meaning": "极度悲伤、空落落的"
+      },
+      {
+        "term": "mourning wreath",
+        "meaning": "悼念用的花环"
+      },
+      {
+        "term": "persistent wail",
+        "meaning": "持续不断的哀号"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "original": "“How gorgeous! Let’s go back, Tom. Tomorrow!” Then she added irrelevantly: “You ought to see the baby.”",
+    "originalHtml": "“How gorgeous! Let’s go back, Tom. Tomorrow!” Then she added irrelevantly: “You ought to see the baby.”",
+    "modern": "“How wonderful! Let's go back, Tom. Tomorrow!” Then she suddenly changed the subject. “You should see the baby.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "irrelevantly",
+        "meaning": "与前面的话题无关地"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "original": "“I’d like to.”",
+    "originalHtml": "“I’d like to.”",
+    "modern": "“I'd like to.”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 39,
+    "original": "“She’s asleep. She’s three years old. Haven’t you ever seen her?”",
+    "originalHtml": "“She’s asleep. She’s three years old. Haven’t you ever seen her?”",
+    "modern": "“She's asleep. She's three years old. Haven't you ever seen her?”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "记住这个明确细节：Daisy 说女儿三岁，此刻正在睡觉。"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": 40,
+    "original": "“Never.”",
+    "originalHtml": "“Never.”",
+    "modern": "“Never.”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 41,
+    "original": "“Well, you ought to see her. She’s—”",
+    "originalHtml": "“Well, you ought to see her. She’s—”",
+    "modern": "“Well, you should see her. She's—”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 42,
+    "original": "Tom Buchanan, who had been hovering restlessly about the room, stopped and rested his hand on my shoulder.",
+    "originalHtml": "Tom Buchanan, who had been hovering restlessly about the room, stopped and rested his hand on my shoulder.",
+    "modern": "Tom Buchanan had been moving restlessly around the room. He stopped and put his hand on my shoulder.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "hovering",
+        "meaning": "在附近徘徊"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "original": "“What you doing, Nick?”",
+    "originalHtml": "“What you doing, Nick?”",
+    "modern": "“What work are you doing, Nick?”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 44,
+    "original": "“I’m a bond man.”",
+    "originalHtml": "“I’m a bond man.”",
+    "modern": "“I work in the bond business.”",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "bond 在这里是“债券”，不是人与人的关系；Nick 从事金融业务。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "bond man",
+        "meaning": "从事债券业务的人"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "original": "“Who with?”",
+    "originalHtml": "“Who with?”",
+    "modern": "“Which company?”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 46,
+    "original": "I told him.",
+    "originalHtml": "I told him.",
+    "modern": "I told him.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 47,
+    "original": "“Never heard of them,” he remarked decisively.",
+    "originalHtml": "“Never heard of them,” he remarked decisively.",
+    "modern": "“Never heard of them,” he said firmly, as if that settled the matter.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "decisively",
+        "meaning": "斩钉截铁地"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "original": "This annoyed me.",
+    "originalHtml": "This annoyed me.",
+    "modern": "This annoyed me.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "annoyed",
+        "meaning": "使……恼火"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "original": "“You will,” I answered shortly. “You will if you stay in the East.”",
+    "originalHtml": "“You will,” I answered shortly. “You will if you stay in the East.”",
+    "modern": "“You will,” I answered sharply. “You will if you stay in the East.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "shortly",
+        "meaning": "这里指简短而不客气地"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "original": "“Oh, I’ll stay in the East, don’t you worry,” he said, glancing at Daisy and then back at me, as if he were alert for something more. “I’d be a God damned fool to live anywhere else.”",
+    "originalHtml": "“Oh, I’ll stay in the East, don’t you worry,” he said, glancing at Daisy and then back at me, as if he were alert for something more. “I’d be a God damned fool to live anywhere else.”",
+    "modern": "“Oh, I'll stay in the East. Don't worry about that,” he said. He glanced at Daisy and then back at me, as if he were watching for something more. “I'd be a goddamn fool to live anywhere else.”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Tom 看向 Daisy 的动作，以及“as if”的推测语气，让这句关于居住地点的回答显得另有所指；本段尚未直接解释原因。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "glancing",
+        "meaning": "迅速看一眼"
+      },
+      {
+        "term": "alert for",
+        "meaning": "警觉地留意着"
+      },
+      {
+        "term": "God damned",
+        "meaning": "粗俗的加强语气用语"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "original": "At this point Miss Baker said: “Absolutely!” with such suddenness that I started—it was the first word she had uttered since I came into the room. Evidently it surprised her as much as it did me, for she yawned and with a series of rapid, deft movements stood up into the room.",
+    "originalHtml": "At this point Miss Baker said: “Absolutely!” with such suddenness that I started—it was the first word she had uttered since I came into the room. Evidently it surprised her as much as it did me, for she yawned and with a series of rapid, deft movements stood up into the room.",
+    "modern": "At that moment Miss Baker said, ‘Absolutely!’ She spoke so suddenly that I jumped. It was the first word she had said since I entered the room. Apparently, speaking surprised her as much as it surprised me. She yawned and then stood up with several quick, skillful movements.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 用轻微夸张描写她：她突然开口，仿佛连自己也吃了一惊。Evidently 表明这是 Nick 根据表现作出的判断。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "started",
+        "meaning": "吓得一惊"
+      },
+      {
+        "term": "uttered",
+        "meaning": "说出"
+      },
+      {
+        "term": "deft",
+        "meaning": "灵巧的"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "original": "“I’m stiff,” she complained, “I’ve been lying on that sofa for as long as I can remember.”",
+    "originalHtml": "“I’m stiff,” she complained, “I’ve been lying on that sofa for as long as I can remember.”",
+    "modern": "‘My body feels stiff,’ she complained. ‘I feel as if I’ve been lying on that sofa forever.’",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "stiff",
+        "meaning": "身体僵硬的"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "original": "“Don’t look at me,” Daisy retorted, “I’ve been trying to get you to New York all afternoon.”",
+    "originalHtml": "“Don’t look at me,” Daisy retorted, “I’ve been trying to get you to New York all afternoon.”",
+    "modern": "‘Don’t blame me,’ Daisy answered sharply. ‘I’ve been trying all afternoon to get you to go to New York.’",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "Don’t look at me",
+        "meaning": "别怪我；别指望我负责"
+      },
+      {
+        "term": "retorted",
+        "meaning": "反驳；回嘴"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "original": "“No, thanks,” said Miss Baker to the four cocktails just in from the pantry. “I’m absolutely in training.”",
+    "originalHtml": "“No, thanks,” said Miss Baker to the four cocktails just in from the pantry. “I’m absolutely in training.”",
+    "modern": "‘No, thank you,’ Miss Baker said to the four cocktails that had just arrived from the pantry. ‘I’m following my training rules very strictly.’",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "她对着送来的鸡尾酒说“不”，意思是拒绝饮酒。in training 表示正在为运动训练而注意身体状态。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "pantry",
+        "meaning": "备餐间；食品储藏室"
+      },
+      {
+        "term": "in training",
+        "meaning": "处于运动训练期间"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "original": "Her host looked at her incredulously.",
+    "originalHtml": "Her host looked at her incredulously.",
+    "modern": "Tom, her host, looked at her as if he could not believe her.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "incredulously",
+        "meaning": "怀疑地；难以置信地"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "original": "“You are!” He took down his drink as if it were a drop in the bottom of a glass. “How you ever get anything done is beyond me.”",
+    "originalHtml": "“You are!” He took down his drink as if it were a drop in the bottom of a glass. “How you ever get anything done is beyond me.”",
+    "modern": "‘You are!’ He swallowed his drink as easily as if there had been only a drop at the bottom of the glass. ‘I have no idea how you ever manage to get anything done.’",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "beyond me",
+        "meaning": "我无法理解"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "original": "I looked at Miss Baker, wondering what it was she “got done.” I enjoyed looking at her. She was a slender, small-breasted girl, with an erect carriage, which she accentuated by throwing her body backward at the shoulders like a young cadet. Her grey sun-strained eyes looked back at me with polite reciprocal curiosity out of a wan, charming, discontented face. It occurred to me now that I had seen her, or a picture of her, somewhere before.",
+    "originalHtml": "I looked at Miss Baker, wondering what it was she “got done.” I enjoyed looking at her. She was a slender, small-breasted girl, with an erect carriage, which she accentuated by throwing her body backward at the shoulders like a young cadet. Her grey sun-strained eyes looked back at me with polite reciprocal curiosity out of a wan, charming, discontented face. It occurred to me now that I had seen her, or a picture of her, somewhere before.",
+    "modern": "I looked at Miss Baker and wondered what sort of things she ‘got done.’ I enjoyed looking at her. She was a slim young woman with small breasts. She held herself very straight. She made this even more noticeable by pulling her shoulders back, like a young military student. Her gray eyes seemed tired from the sun. They looked back at me with the same polite curiosity I showed her. Her face was pale and attractive, but she looked dissatisfied. Then I thought that I had seen her somewhere before, or perhaps seen a picture of her.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "这里是 Nick 对 Baker 的第一印象。他觉得她眼熟，但还没有确定在哪里见过她；不要把他的猜测当成已确认的事实。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "erect carriage",
+        "meaning": "挺直的体态"
+      },
+      {
+        "term": "cadet",
+        "meaning": "军校学员"
+      },
+      {
+        "term": "wan",
+        "meaning": "苍白的"
+      },
+      {
+        "term": "discontented",
+        "meaning": "不满足的"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "original": "“You live in West Egg,” she remarked contemptuously. “I know somebody there.”",
+    "originalHtml": "“You live in West Egg,” she remarked contemptuously. “I know somebody there.”",
+    "modern": "‘You live in West Egg,’ she said, sounding as if she looked down on the place. ‘I know someone there.’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "contemptuously 显示她对 West Egg 的轻视，呼应本章两地之间的社会地位差异。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "contemptuously",
+        "meaning": "轻蔑地"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "original": "“I don’t know a single—”",
+    "originalHtml": "“I don’t know a single—”",
+    "modern": "‘I don’t know a single person—’",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 60,
+    "original": "“You must know Gatsby.”",
+    "originalHtml": "“You must know Gatsby.”",
+    "modern": "‘You must know Gatsby.’",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 61,
+    "original": "“Gatsby?” demanded Daisy. “What Gatsby?”",
+    "originalHtml": "“Gatsby?” demanded Daisy. “What Gatsby?”",
+    "modern": "‘Gatsby?’ Daisy asked sharply. ‘Which Gatsby?’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Daisy 听到 Gatsby 的名字立即追问。此处尚未解释她为什么有这个反应。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "demanded",
+        "meaning": "急切或强硬地问"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "original": "Before I could reply that he was my neighbour dinner was announced; wedging his tense arm imperatively under mine, Tom Buchanan compelled me from the room as though he were moving a checker to another square.",
+    "originalHtml": "Before I could reply that he was my neighbour dinner was announced; wedging his tense arm imperatively under mine, Tom Buchanan compelled me from the room as though he were moving a checker to another square.",
+    "modern": "Before I could say that Gatsby was my neighbor, someone announced that dinner was ready. Tom Buchanan pushed his stiff arm under mine in a commanding way. He forced me out of the room as if he were moving a piece to another square in a game of checkers.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "把 Nick 比作棋子，突出 Tom 动作中的控制感；这是一处比喻，并非他们真的在下棋。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "imperatively",
+        "meaning": "命令式地"
+      },
+      {
+        "term": "compelled",
+        "meaning": "强迫"
+      },
+      {
+        "term": "checker",
+        "meaning": "西洋跳棋的棋子"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "original": "Slenderly, languidly, their hands set lightly on their hips, the two young women preceded us out on to a rosy-coloured porch, open toward the sunset, where four candles flickered on the table in the diminished wind.",
+    "originalHtml": "Slenderly, languidly, their hands set lightly on their hips, the two young women preceded us out on to a rosy-coloured porch, open toward the sunset, where four candles flickered on the table in the diminished wind.",
+    "modern": "The two slim young women moved slowly and lazily ahead of us, with their hands resting lightly on their hips. We went out onto a pink-colored porch that opened toward the sunset. The flames of four candles flickered on the table in the wind, which had become weaker.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "languidly",
+        "meaning": "懒洋洋地；无精打采地"
+      },
+      {
+        "term": "preceded",
+        "meaning": "走在……前面"
+      },
+      {
+        "term": "flickered",
+        "meaning": "火光摇曳"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "original": "“Why candles?” objected Daisy, frowning. She snapped them out with her fingers. “In two weeks it’ll be the longest day in the year.” She looked at us all radiantly. “Do you always watch for the longest day of the year and then miss it? I always watch for the longest day in the year and then miss it.”",
+    "originalHtml": "“Why <i>candles</i>?” objected Daisy, frowning. She snapped them out with her fingers. “In two weeks it’ll be the longest day in the year.” She looked at us all radiantly. “Do you always watch for the longest day of the year and then miss it? I always watch for the longest day in the year and then miss it.”",
+    "modern": "‘Why do we need candles?’ Daisy asked with a frown. She quickly pinched the flames out with her fingers. ‘In two weeks, it will be the longest day of the year.’ She looked at all of us with a bright expression. ‘Do you always wait for the longest day of the year and then miss it when it comes? I always wait for it and then miss it.’",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "the longest day 指一年中白昼最长的一天；watch for 在这里是留意、等着它到来。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "snapped them out",
+        "meaning": "迅速掐灭它们"
+      },
+      {
+        "term": "radiantly",
+        "meaning": "神采奕奕地"
+      },
+      {
+        "term": "watch for",
+        "meaning": "留意；等待"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "original": "“We ought to plan something,” yawned Miss Baker, sitting down at the table as if she were getting into bed.",
+    "originalHtml": "“We ought to plan something,” yawned Miss Baker, sitting down at the table as if she were getting into bed.",
+    "modern": "‘We should plan something to do,’ Miss Baker said with a yawn. She sat down at the table as if she were settling into bed.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "ought to",
+        "meaning": "应该"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "original": "“All right,” said Daisy. “What’ll we plan?” She turned to me helplessly: “What do people plan?”",
+    "originalHtml": "“All right,” said Daisy. “What’ll we plan?” She turned to me helplessly: “What do people plan?”",
+    "modern": "‘All right,’ Daisy said. ‘What should we plan?’ She turned to me as if she had no idea what to do. ‘What do people plan?’",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "helplessly",
+        "meaning": "不知所措地"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "original": "Before I could answer her eyes fastened with an awed expression on her little finger.",
+    "originalHtml": "Before I could answer her eyes fastened with an awed expression on her little finger.",
+    "modern": "Before I could answer, she fixed her eyes on her little finger with a look of amazement.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "fastened",
+        "meaning": "目光紧盯着"
+      },
+      {
+        "term": "awed",
+        "meaning": "惊异的"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "original": "“Look!” she complained; “I hurt it.”",
+    "originalHtml": "“Look!” she complained; “I hurt it.”",
+    "modern": "‘Look!’ she complained. ‘I hurt my finger.’",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 69,
+    "original": "We all looked—the knuckle was black and blue.",
+    "originalHtml": "We all looked—the knuckle was black and blue.",
+    "modern": "We all looked. The finger joint was covered in a dark bruise.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "knuckle",
+        "meaning": "指关节"
+      },
+      {
+        "term": "black and blue",
+        "meaning": "青一块紫一块的；淤青的"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "original": "“You did it, Tom,” she said accusingly. “I know you didn’t mean to, but you did do it. That’s what I get for marrying a brute of a man, a great, big, hulking physical specimen of a—”",
+    "originalHtml": "“You did it, Tom,” she said accusingly. “I know you didn’t mean to, but you <i>did</i> do it. That’s what I get for marrying a brute of a man, a great, big, hulking physical specimen of a—”",
+    "modern": "‘You did that, Tom,’ she said, blaming him. ‘I know you didn’t mean to do it, but you did. That is what I get for marrying a rough animal of a man—a great, big, hulking giant of a—’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Daisy 说伤是 Tom 造成的，并说他不是故意的；后半句是她的说法，叙述者没有补充伤是如何发生的。改写保留 hulking，方便对照下一段争执的关键词。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "accusingly",
+        "meaning": "责怪地"
+      },
+      {
+        "term": "brute",
+        "meaning": "粗暴的人；野兽"
+      },
+      {
+        "term": "hulking",
+        "meaning": "高大笨重的"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "original": "“I hate that word ‘hulking,’ ” objected Tom crossly, “even in kidding.”",
+    "originalHtml": "“I hate that word ‘hulking,’ ” objected Tom crossly, “even in kidding.”",
+    "modern": "‘I hate the word “hulking,”’ Tom said angrily. ‘Even when it is a joke.’",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "crossly",
+        "meaning": "生气地"
+      },
+      {
+        "term": "in kidding",
+        "meaning": "开玩笑时"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "original": "“Hulking,” insisted Daisy.",
+    "originalHtml": "“Hulking,” insisted Daisy.",
+    "modern": "‘Hulking,’ Daisy repeated firmly.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "insisted",
+        "meaning": "坚持说"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "original": "Sometimes she and Miss Baker talked at once, unobtrusively and with a bantering inconsequence that was never quite chatter, that was as cool as their white dresses and their impersonal eyes in the absence of all desire. They were here, and they accepted Tom and me, making only a polite pleasant effort to entertain or to be entertained. They knew that presently dinner would be over and a little later the evening too would be over and casually put away. It was sharply different from the West, where an evening was hurried from phase to phase towards its close, in a continually disappointed anticipation or else in sheer nervous dread of the moment itself.",
+    "originalHtml": "Sometimes she and Miss Baker talked at once, unobtrusively and with a bantering inconsequence that was never quite chatter, that was as cool as their white dresses and their impersonal eyes in the absence of all desire. They were here, and they accepted Tom and me, making only a polite pleasant effort to entertain or to be entertained. They knew that presently dinner would be over and a little later the evening too would be over and casually put away. It was sharply different from the West, where an evening was hurried from phase to phase towards its close, in a continually disappointed anticipation or else in sheer nervous dread of the moment itself.",
+    "modern": "Sometimes Daisy and Miss Baker spoke at the same time without trying to draw attention to themselves. Their light, joking talk wandered from one thing to another, but it never quite became empty chatter. It was as cool and calm as their white dresses and their distant eyes. They seemed to want nothing at all. They were simply there, and they accepted Tom and me being there too. They made only a polite, pleasant effort to amuse us or to let us amuse them. They knew dinner would soon end. A little later, the evening would end too, and they would put it aside without much thought. This was very different from the West. There, people hurried through each part of an evening toward its end. They either kept hoping for something that disappointed them, or felt nothing but nervous fear about the moment they were living through.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 把这两人的悠闲、疏离与自己熟悉的西部生活作对比。这是他的感受和概括，不应直接当成对所有东西部居民的客观描述。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "unobtrusively",
+        "meaning": "不引人注意地"
+      },
+      {
+        "term": "bantering",
+        "meaning": "轻松打趣的"
+      },
+      {
+        "term": "impersonal",
+        "meaning": "疏离的；不带个人感情的"
+      },
+      {
+        "term": "anticipation",
+        "meaning": "期待"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "original": "“You make me feel uncivilized, Daisy,” I confessed on my second glass of corky but rather impressive claret. “Can’t you talk about crops or something?”",
+    "originalHtml": "“You make me feel uncivilized, Daisy,” I confessed on my second glass of corky but rather impressive claret. “Can’t you talk about crops or something?”",
+    "modern": "‘You make me feel uncivilized, Daisy—like someone with no manners,’ I admitted. I was drinking my second glass of red wine. It tasted of cork, but it was still rather impressive wine. ‘Can’t you talk about crops or something?’",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "corky 指葡萄酒带有软木塞味。Nick 随口说 uncivilized，下一段 Tom 却抓住“文明”这个话题认真发挥。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "uncivilized",
+        "meaning": "不文明的；这里指显得粗俗的"
+      },
+      {
+        "term": "corky",
+        "meaning": "带软木塞味的"
+      },
+      {
+        "term": "claret",
+        "meaning": "波尔多红葡萄酒"
+      },
+      {
+        "term": "crops",
+        "meaning": "农作物"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "original": "I meant nothing in particular by this remark, but it was taken up in an unexpected way.",
+    "originalHtml": "I meant nothing in particular by this remark, but it was taken up in an unexpected way.",
+    "modern": "I had not meant anything special by that comment. But someone responded to it in a way I had not expected.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "taken up",
+        "meaning": "被接过话题加以讨论"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "original": "“Civilization’s going to pieces,” broke out Tom violently. “I’ve gotten to be a terrible pessimist about things. Have you read The Rise of the Coloured Empires by this man Goddard?”",
+    "originalHtml": "“Civilization’s going to pieces,” broke out Tom violently. “I’ve gotten to be a terrible pessimist about things. Have you read <i>The Rise of the Coloured Empires</i> by this man Goddard?”",
+    "modern": "‘Civilization is falling apart,’ Tom burst out fiercely. ‘I’ve become terribly negative about how things will turn out. Have you read The Rise of the Coloured Empires by a man called Goddard?’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "这段开始展现 Tom 对社会变化的恐惧和种族主义观念。书名是他在对话中提到的名称，改写保留原样。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "going to pieces",
+        "meaning": "崩溃；瓦解"
+      },
+      {
+        "term": "pessimist",
+        "meaning": "悲观主义者"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "original": "“Why, no,” I answered, rather surprised by his tone.",
+    "originalHtml": "“Why, no,” I answered, rather surprised by his tone.",
+    "modern": "‘Well, no,’ I answered. His tone rather surprised me.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 78,
+    "original": "“Well, it’s a fine book, and everybody ought to read it. The idea is if we don’t look out the white race will be—will be utterly submerged. It’s all scientific stuff; it’s been proved.”",
+    "originalHtml": "“Well, it’s a fine book, and everybody ought to read it. The idea is if we don’t look out the white race will be—will be utterly submerged. It’s all scientific stuff; it’s been proved.”",
+    "modern": "‘Well, it is a very good book, and everyone should read it. Its idea is that, unless we are careful, white people will be—will be completely overpowered. It is all based on science. It has been proved.’",
+    "notes": [
+      {
+        "kind": "context",
+        "text": "这些是 Tom 的种族主义言论。他把种族等级和“白人受威胁”的说法包装成科学；这种种族主义伪科学并不是事实，小说的叙述者也没有认可他的断言。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "look out",
+        "meaning": "当心；警惕"
+      },
+      {
+        "term": "utterly",
+        "meaning": "完全地"
+      },
+      {
+        "term": "submerged",
+        "meaning": "被淹没；这里比喻被压倒"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "original": "“Tom’s getting very profound,” said Daisy, with an expression of unthoughtful sadness. “He reads deep books with long words in them. What was that word we—”",
+    "originalHtml": "“Tom’s getting very profound,” said Daisy, with an expression of unthoughtful sadness. “He reads deep books with long words in them. What was that word we—”",
+    "modern": "‘Tom is becoming a very deep thinker,’ Daisy said. She had a sad look that did not seem to come from much thought. ‘He reads difficult books with long words in them. What was that word we—’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Daisy 对“深奥的书”和“长单词”的强调可以读作对 Tom 装深沉的调侃。这里是语气解读，不是她明确发表的立场。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "profound",
+        "meaning": "思想深刻的"
+      },
+      {
+        "term": "unthoughtful",
+        "meaning": "未经思考的"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "original": "“Well, these books are all scientific,” insisted Tom, glancing at her impatiently. “This fellow has worked out the whole thing. It’s up to us, who are the dominant race, to watch out or these other races will have control of things.”",
+    "originalHtml": "“Well, these books are all scientific,” insisted Tom, glancing at her impatiently. “This fellow has worked out the whole thing. It’s up to us, who are the dominant race, to watch out or these other races will have control of things.”",
+    "modern": "‘Well, these books are all scientific,’ Tom insisted, giving her an impatient look. ‘This man has figured the whole thing out. We are the race in control. It is our job to be careful, or these other races will take control of everything.’",
+    "notes": [
+      {
+        "kind": "context",
+        "text": "Tom 再次用 scientific 为种族主义主张辩护。注意把角色的自称与事实区分开：原文没有证明所谓种族优越性。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "dominant",
+        "meaning": "占支配地位的"
+      },
+      {
+        "term": "It’s up to us",
+        "meaning": "这要由我们负责"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "original": "“We’ve got to beat them down,” whispered Daisy, winking ferociously toward the fervent sun.",
+    "originalHtml": "“We’ve got to beat them down,” whispered Daisy, winking ferociously toward the fervent sun.",
+    "modern": "‘We have to keep them down,’ Daisy whispered. She gave a fierce wink toward the hot, bright sun.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "耳语和夸张的眨眼让这句话可能带有讽刺意味。不过，仅凭这一句，不能断定 Daisy 已明确反对种族主义。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "beat them down",
+        "meaning": "打压他们"
+      },
+      {
+        "term": "ferociously",
+        "meaning": "凶猛地；这里形容动作夸张"
+      },
+      {
+        "term": "fervent",
+        "meaning": "炽热的"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "original": "“You ought to live in California—” began Miss Baker, but Tom interrupted her by shifting heavily in his chair.",
+    "originalHtml": "“You ought to live in California—” began Miss Baker, but Tom interrupted her by shifting heavily in his chair.",
+    "modern": "‘You should live in California—’ Miss Baker began. But Tom moved his heavy body in his chair and interrupted her.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "shifting",
+        "meaning": "挪动身体；变换姿势"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "original": "“This idea is that we’re Nordics. I am, and you are, and you are, and—” After an infinitesimal hesitation he included Daisy with a slight nod, and she winked at me again. “—And we’ve produced all the things that go to make civilization—oh, science and art, and all that. Do you see?”",
+    "originalHtml": "“This idea is that we’re Nordics. I am, and you are, and you are, and—” After an infinitesimal hesitation he included Daisy with a slight nod, and she winked at me again. “—And we’ve produced all the things that go to make civilization—oh, science and art, and all that. Do you see?”",
+    "modern": "‘The idea is that we are Nordic people. I am, and you are, and you are, and—’ He paused for the tiniest moment. Then he gave Daisy a small nod to include her too. She winked at me again. ‘—And we have created everything that makes up civilization. Science and art, and all of that. Do you understand?’",
+    "notes": [
+      {
+        "kind": "context",
+        "text": "Nordics 在 Tom 的话里是他用来划分所谓种族等级的标签，指他想象中的北欧血统群体；他声称这个群体创造了一切文明，属于种族主义的错误归功。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "Nordics",
+        "meaning": "这里指 Tom 所说的北欧血统群体"
+      },
+      {
+        "term": "infinitesimal",
+        "meaning": "极其微小的"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "original": "There was something pathetic in his concentration, as if his complacency, more acute than of old, was not enough to him any more. When, almost immediately, the telephone rang inside and the butler left the porch Daisy seized upon the momentary interruption and leaned towards me.",
+    "originalHtml": "There was something pathetic in his concentration, as if his complacency, more acute than of old, was not enough to him any more. When, almost immediately, the telephone rang inside and the butler left the porch Daisy seized upon the momentary interruption and leaned towards me.",
+    "modern": "There was something rather sad about how seriously he focused on this. He seemed even more pleased with himself than he had been in the past. Yet it was as if that feeling was no longer enough for him. Almost immediately, the telephone rang inside, and the butler left the porch. Daisy used this brief interruption to lean toward me.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "pathetic 带有可悲、可怜的意味。Nick 的描写与 Tom 自信的讲话形成距离，也暗示 Tom 的自满背后可能有不安；后一点是解读。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "pathetic",
+        "meaning": "可悲的；令人怜悯的"
+      },
+      {
+        "term": "complacency",
+        "meaning": "自满"
+      },
+      {
+        "term": "seized upon",
+        "meaning": "抓住机会利用"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "original": "“I’ll tell you a family secret,” she whispered enthusiastically. “It’s about the butler’s nose. Do you want to hear about the butler’s nose?”",
+    "originalHtml": "“I’ll tell you a family secret,” she whispered enthusiastically. “It’s about the butler’s nose. Do you want to hear about the butler’s nose?”",
+    "modern": "‘I’ll tell you a family secret,’ she whispered eagerly. ‘It is about the butler’s nose. Do you want to hear about his nose?’",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "enthusiastically",
+        "meaning": "热情地；兴致勃勃地"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "original": "“That’s why I came over tonight.”",
+    "originalHtml": "“That’s why I came over tonight.”",
+    "modern": "‘That is why I came here tonight.’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 顺着 Daisy 的话开玩笑，并非真的因为管家的鼻子才来吃晚餐。"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": 87,
+    "original": "“Well, he wasn’t always a butler; he used to be the silver polisher for some people in New York that had a silver service for two hundred people. He had to polish it from morning till night, until finally it began to affect his nose—”",
+    "originalHtml": "“Well, he wasn’t always a butler; he used to be the silver polisher for some people in New York that had a silver service for two hundred people. He had to polish it from morning till night, until finally it began to affect his nose—”",
+    "modern": "‘Well, he was not always a butler. He used to polish silver for some people in New York. They owned enough silver dishes and eating tools for two hundred people. He had to polish them from morning until night. Finally, the work began to affect his nose—’",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "silver service 是成套的银制餐具，不是“银色的服务”。这一段是在复述 Daisy 讲的故事。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "silver polisher",
+        "meaning": "负责擦亮银器的人"
+      },
+      {
+        "term": "silver service",
+        "meaning": "成套银制餐具"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "original": "“Things went from bad to worse,” suggested Miss Baker.",
+    "originalHtml": "“Things went from bad to worse,” suggested Miss Baker.",
+    "modern": "‘Things kept getting worse,’ Miss Baker added, suggesting how the story continued.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "from bad to worse",
+        "meaning": "越来越糟"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "original": "“Yes. Things went from bad to worse, until finally he had to give up his position.”",
+    "originalHtml": "“Yes. Things went from bad to worse, until finally he had to give up his position.”",
+    "modern": "‘Yes. Things kept getting worse. In the end, he had to leave that job.’",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "position",
+        "meaning": "职位；工作"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "original": "For a moment the last sunshine fell with romantic affection upon her glowing face; her voice compelled me forward breathlessly as I listened—then the glow faded, each light deserting her with lingering regret, like children leaving a pleasant street at dusk.",
+    "originalHtml": "For a moment the last sunshine fell with romantic affection upon her glowing face; her voice compelled me forward breathlessly as I listened—then the glow faded, each light deserting her with lingering regret, like children leaving a pleasant street at dusk.",
+    "modern": "For a moment, the last sunlight touched her bright face like a loving admirer. As I listened, her voice drew me forward and almost took my breath away. Then the brightness faded. Each bit of light seemed to leave her slowly and sadly, like children leaving a pleasant street as evening turns dark.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "阳光被写成有爱意、有依恋的人，属于拟人；孩子离开街道则是明喻。这些形象表现 Nick 被 Daisy 的声音和神态吸引。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "compelled",
+        "meaning": "迫使；这里指强烈吸引"
+      },
+      {
+        "term": "lingering",
+        "meaning": "迟迟不散的"
+      },
+      {
+        "term": "dusk",
+        "meaning": "黄昏；暮色"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "original": "The butler came back and murmured something close to Tom’s ear, whereupon Tom frowned, pushed back his chair, and without a word went inside. As if his absence quickened something within her, Daisy leaned forward again, her voice glowing and singing.",
+    "originalHtml": "The butler came back and murmured something close to Tom’s ear, whereupon Tom frowned, pushed back his chair, and without a word went inside. As if his absence quickened something within her, Daisy leaned forward again, her voice glowing and singing.",
+    "modern": "The butler returned and quietly said something close to Tom’s ear. Tom frowned, pushed his chair back, and went inside without saying a word. Daisy leaned forward again, as if his leaving had woken something inside her. Her voice was warm and musical.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "管家耳语后 Tom 离席；Daisy 的声音随即显得更有活力。as if 保留了 Nick 对这种变化的推测。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "murmured",
+        "meaning": "低声说"
+      },
+      {
+        "term": "whereupon",
+        "meaning": "于是；紧接着"
+      },
+      {
+        "term": "quickened",
+        "meaning": "使活跃；唤醒"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "original": "“I love to see you at my table, Nick. You remind me of a—of a rose, an absolute rose. Doesn’t he?” She turned to Miss Baker for confirmation: “An absolute rose?”",
+    "originalHtml": "“I love to see you at my table, Nick. You remind me of a—of a rose, an absolute rose. Doesn’t he?” She turned to Miss Baker for confirmation: “An absolute rose?”",
+    "modern": "‘I love having you at my table, Nick. You remind me of a—a rose. You are exactly like a rose. Isn’t he?’ She turned to Miss Baker for agreement. ‘Exactly like a rose?’",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "confirmation",
+        "meaning": "确认；赞同"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "original": "This was untrue. I am not even faintly like a rose. She was only extemporizing, but a stirring warmth flowed from her, as if her heart was trying to come out to you concealed in one of those breathless, thrilling words. Then suddenly she threw her napkin on the table and excused herself and went into the house.",
+    "originalHtml": "This was untrue. I am not even faintly like a rose. She was only extemporizing, but a stirring warmth flowed from her, as if her heart was trying to come out to you concealed in one of those breathless, thrilling words. Then suddenly she threw her napkin on the table and excused herself and went into the house.",
+    "modern": "This was not true. I am not even slightly like a rose. She was just making it up as she spoke. But a warmth that touched my feelings seemed to flow from her. It was as if her heart was trying to reach you, hidden inside one of those exciting words she spoke so breathlessly. Then, suddenly, she threw her napkin onto the table, politely said she needed to leave, and went into the house.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 知道“玫瑰”的比喻是临时说出来的，却仍被她的热情打动。可以留意他同时感到她的魅力与话语的不真实。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "extemporizing",
+        "meaning": "即兴发挥；临时编说"
+      },
+      {
+        "term": "concealed",
+        "meaning": "隐藏的"
+      },
+      {
+        "term": "excused herself",
+        "meaning": "礼貌地表示要暂时离开"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "original": "Miss Baker and I exchanged a short glance consciously devoid of meaning. I was about to speak when she sat up alertly and said “Sh!” in a warning voice. A subdued impassioned murmur was audible in the room beyond, and Miss Baker leaned forward unashamed, trying to hear. The murmur trembled on the verge of coherence, sank down, mounted excitedly, and then ceased altogether.",
+    "originalHtml": "Miss Baker and I exchanged a short glance consciously devoid of meaning. I was about to speak when she sat up alertly and said “<i>Sh!</i>” in a warning voice. A subdued impassioned murmur was audible in the room beyond, and Miss Baker leaned forward unashamed, trying to hear. The murmur trembled on the verge of coherence, sank down, mounted excitedly, and then ceased altogether.",
+    "modern": "Miss Baker and I gave each other a quick look and made sure it seemed to mean nothing. I was about to speak, but she suddenly sat up and said, ‘Sh!’ in a warning tone. We could hear low, emotional voices in the room beyond. Miss Baker leaned forward to listen, without any embarrassment. The voices were almost clear enough to understand. Then they grew quieter, rose again with excitement, and finally stopped completely.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 和 Baker 都察觉到异样，却先装作没有交换信息。声音始终没有清楚到让读者知道谈话内容，不要把具体争吵台词补进来。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "devoid of",
+        "meaning": "完全没有"
+      },
+      {
+        "term": "subdued",
+        "meaning": "压低的"
+      },
+      {
+        "term": "impassioned",
+        "meaning": "情绪激动的"
+      },
+      {
+        "term": "coherence",
+        "meaning": "连贯、能听懂的状态"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "original": "“This Mr. Gatsby you spoke of is my neighbour—” I began.",
+    "originalHtml": "“This Mr. Gatsby you spoke of is my neighbour—” I began.",
+    "modern": "‘That Mr. Gatsby you mentioned is my neighbor—’ I began.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 96,
+    "original": "“Don’t talk. I want to hear what happens.”",
+    "originalHtml": "“Don’t talk. I want to hear what happens.”",
+    "modern": "‘Don’t talk. I want to hear what happens.’",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 97,
+    "original": "“Is something happening?” I inquired innocently.",
+    "originalHtml": "“Is something happening?” I inquired innocently.",
+    "modern": "‘Is something happening?’ I asked, honestly unaware of what was going on.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "inquired",
+        "meaning": "询问"
+      },
+      {
+        "term": "innocently",
+        "meaning": "毫不知情地；天真地"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "original": "“You mean to say you don’t know?” said Miss Baker, honestly surprised. “I thought everybody knew.”",
+    "originalHtml": "“You mean to say you don’t know?” said Miss Baker, honestly surprised. “I thought everybody knew.”",
+    "modern": "‘Are you saying you don’t know?’ Miss Baker asked, truly surprised. ‘I thought everyone knew.’",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 99,
+    "original": "“I don’t.”",
+    "originalHtml": "“I don’t.”",
+    "modern": "‘I don’t know.’",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 100,
+    "original": "“Why—” she said hesitantly. “Tom’s got some woman in New York.”",
+    "originalHtml": "“Why—” she said hesitantly. “Tom’s got some woman in New York.”",
+    "modern": "‘Well—’ she said, pausing uncertainly. ‘Tom is seeing another woman in New York.’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Baker 告诉 Nick，Tom 在纽约另有女人。这是 Nick 此刻从她口中得知的信息；本段没有提供那个女人的身份。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "hesitantly",
+        "meaning": "犹豫地"
+      },
+      {
+        "term": "got some woman",
+        "meaning": "这里暗指有婚外情人"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "original": "“Got some woman?” I repeated blankly.",
+    "originalHtml": "“Got some woman?” I repeated blankly.",
+    "modern": "‘Seeing another woman?’ I repeated, not understanding.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "blankly",
+        "meaning": "茫然地"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "original": "Miss Baker nodded.",
+    "originalHtml": "Miss Baker nodded.",
+    "modern": "Miss Baker nodded.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 103,
+    "original": "“She might have the decency not to telephone him at dinner time. Don’t you think?”",
+    "originalHtml": "“She might have the decency not to telephone him at dinner time. Don’t you think?”",
+    "modern": "‘That woman could at least have enough manners not to call him during dinner. Don’t you think?’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Baker 在这里直接抱怨的是来电时机不合礼仪。她没有在这句话中直接谴责婚外情本身。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "decency",
+        "meaning": "基本礼貌；体面"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "original": "Almost before I had grasped her meaning there was the flutter of a dress and the crunch of leather boots, and Tom and Daisy were back at the table.",
+    "originalHtml": "Almost before I had grasped her meaning there was the flutter of a dress and the crunch of leather boots, and Tom and Daisy were back at the table.",
+    "modern": "Almost before I understood what she meant, I heard a dress rustle and leather boots crunch. Tom and Daisy were back at the table.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "grasped",
+        "meaning": "理解了"
+      },
+      {
+        "term": "flutter",
+        "meaning": "衣裙轻轻摆动的声音或动作"
+      },
+      {
+        "term": "crunch",
+        "meaning": "嘎吱作响"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "original": "“It couldn’t be helped!” cried Daisy with tense gaiety.",
+    "originalHtml": "“It couldn’t be helped!” cried Daisy with tense gaiety.",
+    "modern": "“There was nothing we could do about it!” Daisy cried. She sounded cheerful, but her voice was tense.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "gaiety 是欢快，tense 是紧张；两词放在一起，表现 Daisy 努力维持轻松气氛。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "couldn’t be helped",
+        "meaning": "没有办法；无可避免"
+      },
+      {
+        "term": "tense gaiety",
+        "meaning": "带着紧张的欢快"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "original": "She sat down, glanced searchingly at Miss Baker and then at me, and continued: “I looked outdoors for a minute, and it’s very romantic outdoors. There’s a bird on the lawn that I think must be a nightingale come over on the Cunard or White Star Line. He’s singing away—” Her voice sang: “It’s romantic, isn’t it, Tom?”",
+    "originalHtml": "She sat down, glanced searchingly at Miss Baker and then at me, and continued: “I looked outdoors for a minute, and it’s very romantic outdoors. There’s a bird on the lawn that I think must be a nightingale come over on the Cunard or White Star Line. He’s singing away—” Her voice sang: “It’s romantic, isn’t it, Tom?”",
+    "modern": "She sat down and looked closely at Miss Baker, then at me, as if searching our faces for something. Then she went on: “I looked outside for a minute. It’s very romantic out there. There’s a bird on the lawn. I think it must be a nightingale that came over on a Cunard or White Star ship. It keeps singing—” Her own voice became like a song. “It’s romantic, isn’t it, Tom?”",
+    "notes": [
+      {
+        "kind": "context",
+        "text": "Cunard 和 White Star 是跨大西洋航运公司的名称。Daisy 想象夜莺坐船来到这里，语气夸张而轻巧。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "searchingly",
+        "meaning": "仔细探察地"
+      },
+      {
+        "term": "nightingale",
+        "meaning": "夜莺"
+      },
+      {
+        "term": "singing away",
+        "meaning": "不停地唱着"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "original": "“Very romantic,” he said, and then miserably to me: “If it’s light enough after dinner, I want to take you down to the stables.”",
+    "originalHtml": "“Very romantic,” he said, and then miserably to me: “If it’s light enough after dinner, I want to take you down to the stables.”",
+    "modern": "“Very romantic,” he said. Then he turned to me and said unhappily, “If there’s enough daylight after dinner, I want to take you down to the horse stables.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "miserably",
+        "meaning": "痛苦或不开心地"
+      },
+      {
+        "term": "stables",
+        "meaning": "马厩"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "original": "The telephone rang inside, startlingly, and as Daisy shook her head decisively at Tom the subject of the stables, in fact all subjects, vanished into air. Among the broken fragments of the last five minutes at table I remember the candles being lit again, pointlessly, and I was conscious of wanting to look squarely at everyone, and yet to avoid all eyes. I couldn’t guess what Daisy and Tom were thinking, but I doubt if even Miss Baker, who seemed to have mastered a certain hardy scepticism, was able utterly to put this fifth guest’s shrill metallic urgency out of mind. To a certain temperament the situation might have seemed intriguing—my own instinct was to telephone immediately for the police.",
+    "originalHtml": "The telephone rang inside, startlingly, and as Daisy shook her head decisively at Tom the subject of the stables, in fact all subjects, vanished into air. Among the broken fragments of the last five minutes at table I remember the candles being lit again, pointlessly, and I was conscious of wanting to look squarely at everyone, and yet to avoid all eyes. I couldn’t guess what Daisy and Tom were thinking, but I doubt if even Miss Baker, who seemed to have mastered a certain hardy scepticism, was able utterly to put this fifth guest’s shrill metallic urgency out of mind. To a certain temperament the situation might have seemed intriguing—my own instinct was to telephone immediately for the police.",
+    "modern": "The telephone rang inside with a sharp, startling sound. Daisy firmly shook her head at Tom. The talk about the stables—and, in fact, all conversation—stopped. My memories of the last five minutes at the table are broken pieces. I remember someone lighting the candles again, although there was no point. I wanted to look directly at everyone, but I also wanted to avoid meeting anyone’s eyes. I could not guess what Daisy and Tom were thinking. Miss Baker seemed very good at taking a hard, doubtful view of things. Even so, I doubted that she could completely ignore the telephone’s sharp, urgent ringing. It was like a fifth guest demanding attention. Someone with a different personality might have found the situation interesting. My first instinct was to call the police immediately.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“第五位客人”指电话及其带来的干扰，并非又有人入席。Nick 想叫警察，是对自己极度不自在的夸张描写；本段没有说他真的报警。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "vanished into air",
+        "meaning": "突然消失；这里指话题中断"
+      },
+      {
+        "term": "scepticism",
+        "meaning": "怀疑、不轻信的态度"
+      },
+      {
+        "term": "shrill",
+        "meaning": "尖锐刺耳的"
+      },
+      {
+        "term": "intriguing",
+        "meaning": "引人好奇的"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "original": "The horses, needless to say, were not mentioned again. Tom and Miss Baker, with several feet of twilight between them, strolled back into the library, as if to a vigil beside a perfectly tangible body, while, trying to look pleasantly interested and a little deaf, I followed Daisy around a chain of connecting verandas to the porch in front. In its deep gloom we sat down side by side on a wicker settee.",
+    "originalHtml": "The horses, needless to say, were not mentioned again. Tom and Miss Baker, with several feet of twilight between them, strolled back into the library, as if to a vigil beside a perfectly tangible body, while, trying to look pleasantly interested and a little deaf, I followed Daisy around a chain of connecting verandas to the porch in front. In its deep gloom we sat down side by side on a wicker settee.",
+    "modern": "Of course, nobody mentioned the horses again. Tom and Miss Baker walked slowly back into the library. A few feet of fading evening light lay between them. They looked as if they were going to keep watch beside a completely real, solid body. I tried to look pleasantly interested, and a little as if I had not heard what was happening. I followed Daisy along several connected covered porches to the front of the house. In the deep darkness there, we sat next to each other on a sofa made of woven wicker.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“守在真实可触的身体旁”是一处比喻，可让人联想到守灵般的沉重气氛；这不是说场景中出现了尸体。Nick 装作有点耳背，是想减轻尴尬。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "vigil",
+        "meaning": "守候，尤指守夜"
+      },
+      {
+        "term": "tangible",
+        "meaning": "真实可触的"
+      },
+      {
+        "term": "verandas",
+        "meaning": "有顶的外廊"
+      },
+      {
+        "term": "wicker settee",
+        "meaning": "柳条或藤编的长椅"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "original": "Daisy took her face in her hands as if feeling its lovely shape, and her eyes moved gradually out into the velvet dusk. I saw that turbulent emotions possessed her, so I asked what I thought would be some sedative questions about her little girl.",
+    "originalHtml": "Daisy took her face in her hands as if feeling its lovely shape, and her eyes moved gradually out into the velvet dusk. I saw that turbulent emotions possessed her, so I asked what I thought would be some sedative questions about her little girl.",
+    "modern": "Daisy held her face in her hands, as if feeling its beautiful shape. Slowly, her eyes turned toward the soft darkness outside. I could see that strong, troubled feelings were moving through her. So I asked about her little girl, hoping these questions would help her feel calmer.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "velvet dusk 把暮色比作天鹅绒，突出柔软、浓密的感觉；sedative 原指镇静药，这里形容能让人平静的问题。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "velvet dusk",
+        "meaning": "天鹅绒般柔软的暮色"
+      },
+      {
+        "term": "turbulent emotions",
+        "meaning": "强烈而混乱的情绪"
+      },
+      {
+        "term": "sedative",
+        "meaning": "使人安定的"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "original": "“We don’t know each other very well, Nick,” she said suddenly. “Even if we are cousins. You didn’t come to my wedding.”",
+    "originalHtml": "“We don’t know each other very well, Nick,” she said suddenly. “Even if we are cousins. You didn’t come to my wedding.”",
+    "modern": "“We don’t know each other very well, Nick,” she said suddenly. “Even though we’re cousins. You didn’t come to my wedding.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "cousins",
+        "meaning": "堂或表兄弟姐妹"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "original": "“I wasn’t back from the war.”",
+    "originalHtml": "“I wasn’t back from the war.”",
+    "modern": "“I hadn’t come back from the war yet.”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 113,
+    "original": "“That’s true.” She hesitated. “Well, I’ve had a very bad time, Nick, and I’m pretty cynical about everything.”",
+    "originalHtml": "“That’s true.” She hesitated. “Well, I’ve had a very bad time, Nick, and I’m pretty cynical about everything.”",
+    "modern": "“That’s true.” She paused. “Well, I’ve had a very difficult time, Nick. Now I don’t have much faith in people or in anything.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "cynical",
+        "meaning": "不信任人性、对一切抱冷嘲态度的"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "original": "Evidently she had reason to be. I waited but she didn’t say any more, and after a moment I returned rather feebly to the subject of her daughter.",
+    "originalHtml": "Evidently she had reason to be. I waited but she didn’t say any more, and after a moment I returned rather feebly to the subject of her daughter.",
+    "modern": "She clearly had reasons to feel that way. I waited, but she said nothing more. After a moment, I made a weak attempt to return to the subject of her daughter.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "Evidently",
+        "meaning": "显然"
+      },
+      {
+        "term": "feebly",
+        "meaning": "无力地；这里指底气不足地"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "original": "“I suppose she talks, and—eats, and everything.”",
+    "originalHtml": "“I suppose she talks, and—eats, and everything.”",
+    "modern": "“I suppose she can talk, and—eat, and all those things.”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 连问孩子的问题都说得很笨拙，显示他在这场谈话中不知如何应对。"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": 116,
+    "original": "“Oh, yes.” She looked at me absently. “Listen, Nick; let me tell you what I said when she was born. Would you like to hear?”",
+    "originalHtml": "“Oh, yes.” She looked at me absently. “Listen, Nick; let me tell you what I said when she was born. Would you like to hear?”",
+    "modern": "“Oh, yes.” She looked at me, but her mind seemed to be somewhere else. “Listen, Nick. Let me tell you what I said when she was born. Would you like to hear?”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "absently",
+        "meaning": "心不在焉地"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "original": "“Very much.”",
+    "originalHtml": "“Very much.”",
+    "modern": "“Very much.”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 118,
+    "original": "“It’ll show you how I’ve gotten to feel about—things. Well, she was less than an hour old and Tom was God knows where. I woke up out of the ether with an utterly abandoned feeling, and asked the nurse right away if it was a boy or a girl. She told me it was a girl, and so I turned my head away and wept. ‘All right,’ I said, ‘I’m glad it’s a girl. And I hope she’ll be a fool—that’s the best thing a girl can be in this world, a beautiful little fool.’",
+    "originalHtml": "“It’ll show you how I’ve gotten to feel about—things. Well, she was less than an hour old and Tom was God knows where. I woke up out of the ether with an utterly abandoned feeling, and asked the nurse right away if it was a boy or a girl. She told me it was a girl, and so I turned my head away and wept. ‘All right,’ I said, ‘I’m glad it’s a girl. And I hope she’ll be a fool—that’s the best thing a girl can be in this world, a beautiful little fool.’",
+    "modern": "“It will show you how I’ve come to feel about—things. Well, she was less than an hour old. Tom was away somewhere—God knows where. I woke up after the medicine that had put me to sleep. I felt completely alone, as if everyone had left me. I immediately asked the nurse whether the baby was a boy or a girl. She said it was a girl. I turned my head away and cried. ‘All right,’ I said. ‘I’m glad it’s a girl. And I hope she’ll be a fool. That’s the best thing a girl can be in this world: a beautiful little fool.’",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Daisy 的“美丽的小傻瓜”可以理解为苦涩的讽刺：她觉得女性若漂亮却不看清现实，反而可能少受伤害。这是人物的悲观想法，不是作者鼓励女孩愚笨。"
+      },
+      {
+        "kind": "context",
+        "text": "ether 是当时用于麻醉的乙醚。Daisy 刚从分娩麻醉中醒来，Tom 却不在身边；本章没有说明他当时去了哪里。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "ether",
+        "meaning": "乙醚；这里指麻醉剂"
+      },
+      {
+        "term": "utterly abandoned",
+        "meaning": "彻底被抛下的"
+      },
+      {
+        "term": "wept",
+        "meaning": "哭泣（weep 的过去式）"
+      },
+      {
+        "term": "a beautiful little fool",
+        "meaning": "美丽的小傻瓜"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "original": "“You see I think everything’s terrible anyhow,” she went on in a convinced way. “Everybody thinks so—the most advanced people. And I know. I’ve been everywhere and seen everything and done everything.” Her eyes flashed around her in a defiant way, rather like Tom’s, and she laughed with thrilling scorn. “Sophisticated—God, I’m sophisticated!”",
+    "originalHtml": "“You see I think everything’s terrible anyhow,” she went on in a convinced way. “Everybody thinks so—the most advanced people. And I <i>know</i>. I’ve been everywhere and seen everything and done everything.” Her eyes flashed around her in a defiant way, rather like Tom’s, and she laughed with thrilling scorn. “Sophisticated—God, I’m sophisticated!”",
+    "modern": "“You see, I think everything is terrible anyway,” she continued, sounding certain. “Everybody thinks so—all the most modern thinkers. And I know. I’ve been everywhere, seen everything, and done everything.” Her eyes flashed as she looked around, as if challenging someone, rather like Tom. She laughed with an exciting, scornful sound. “I know so much about the world—God, I know so much!”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“到过所有地方、见过一切、做过一切”是 Daisy 的夸张自述，不能当作客观经历清单。她反复强调自己 sophisticated，即见过世面、懂世故。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "defiant",
+        "meaning": "挑衅的；不肯服从的"
+      },
+      {
+        "term": "scorn",
+        "meaning": "轻蔑"
+      },
+      {
+        "term": "Sophisticated",
+        "meaning": "见多识广、懂世故的"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "original": "The instant her voice broke off, ceasing to compel my attention, my belief, I felt the basic insincerity of what she had said. It made me uneasy, as though the whole evening had been a trick of some sort to exact a contributory emotion from me. I waited, and sure enough, in a moment she looked at me with an absolute smirk on her lovely face, as if she had asserted her membership in a rather distinguished secret society to which she and Tom belonged.",
+    "originalHtml": "The instant her voice broke off, ceasing to compel my attention, my belief, I felt the basic insincerity of what she had said. It made me uneasy, as though the whole evening had been a trick of some sort to exact a contributory emotion from me. I waited, and sure enough, in a moment she looked at me with an absolute smirk on her lovely face, as if she had asserted her membership in a rather distinguished secret society to which she and Tom belonged.",
+    "modern": "As soon as her voice stopped holding my attention and making me believe her, I felt that, underneath it all, she had not been sincere in what she said. This made me uncomfortable. It was as if the whole evening had been a kind of trick to make me offer some of my own feelings. I waited. Sure enough, a moment later she looked at me with a clearly self-satisfied smile on her lovely face. It was as if she had announced that she and Tom belonged to an important secret society, and had shown me her membership.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 认为 Daisy 有表演或不真诚的成分；这是他的判断。“秘密社团”同样是他的比喻，不代表她真的加入了某个组织。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "insincerity",
+        "meaning": "不真诚"
+      },
+      {
+        "term": "exact",
+        "meaning": "强求、索取（这里不是“精确的”）"
+      },
+      {
+        "term": "smirk",
+        "meaning": "得意的笑"
+      },
+      {
+        "term": "distinguished",
+        "meaning": "显赫的；有地位的"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "original": "Inside, the crimson room bloomed with light. Tom and Miss Baker sat at either end of the long couch and she read aloud to him from the Saturday Evening Post—the words, murmurous and uninflected, running together in a soothing tune. The lamplight, bright on his boots and dull on the autumn-leaf yellow of her hair, glinted along the paper as she turned a page with a flutter of slender muscles in her arms.",
+    "originalHtml": "Inside, the crimson room bloomed with light. Tom and Miss Baker sat at either end of the long couch and she read aloud to him from the <i>Saturday Evening Post</i>—the words, murmurous and uninflected, running together in a soothing tune. The lamplight, bright on his boots and dull on the autumn-leaf yellow of her hair, glinted along the paper as she turned a page with a flutter of slender muscles in her arms.",
+    "modern": "Inside, the deep red room glowed with light, as if it had opened like a flower. Tom and Miss Baker sat at opposite ends of the long sofa. She was reading to him from the Saturday Evening Post magazine. Her quiet words ran together in a calm, gentle tune, with almost no changes in her voice. The lamplight shone brightly on his boots. It gave a softer light to her hair, which was yellow like autumn leaves. Light flashed across the paper as she turned a page, the thin muscles in her arms moving lightly.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "bloomed 把亮起来的房间写得像花朵绽放；uninflected 表示读书时语调几乎没有起伏。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "crimson",
+        "meaning": "深红色的"
+      },
+      {
+        "term": "uninflected",
+        "meaning": "语调没有明显起伏的"
+      },
+      {
+        "term": "soothing",
+        "meaning": "令人平静的"
+      },
+      {
+        "term": "glinted",
+        "meaning": "闪着微光"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "original": "When we came in she held us silent for a moment with a lifted hand.",
+    "originalHtml": "When we came in she held us silent for a moment with a lifted hand.",
+    "modern": "When we came in, she raised a hand to keep us quiet for a moment.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 123,
+    "original": "“To be continued,” she said, tossing the magazine on the table, “in our very next issue.”",
+    "originalHtml": "“To be continued,” she said, tossing the magazine on the table, “in our very next issue.”",
+    "modern": "“The story continues,” she said, throwing the magazine onto the table, “in our very next issue.”",
+    "notes": [
+      {
+        "kind": "context",
+        "text": "这是连载故事常见的“未完待续”提示。issue 在这里是一期杂志，不是“问题”。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "To be continued",
+        "meaning": "未完待续"
+      },
+      {
+        "term": "issue",
+        "meaning": "一期刊物"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "original": "Her body asserted itself with a restless movement of her knee, and she stood up.",
+    "originalHtml": "Her body asserted itself with a restless movement of her knee, and she stood up.",
+    "modern": "She moved her knee restlessly, suddenly drawing attention to her body, and stood up.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "restless",
+        "meaning": "坐立不安的"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "original": "“Ten o’clock,” she remarked, apparently finding the time on the ceiling. “Time for this good girl to go to bed.”",
+    "originalHtml": "“Ten o’clock,” she remarked, apparently finding the time on the ceiling. “Time for this good girl to go to bed.”",
+    "modern": "“Ten o’clock,” she said, looking up as if she could read the time on the ceiling. “Time for this good girl to go to bed.”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“这位乖女孩”是 Jordan 对自己的轻松说法；Nick 写她仿佛在天花板上看时间，也带有幽默感。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "ceiling",
+        "meaning": "天花板"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "original": "“Jordan’s going to play in the tournament tomorrow,” explained Daisy, “over at Westchester.”",
+    "originalHtml": "“Jordan’s going to play in the tournament tomorrow,” explained Daisy, “over at Westchester.”",
+    "modern": "“Jordan is playing in the tournament tomorrow,” Daisy explained. “Over in Westchester.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "tournament",
+        "meaning": "锦标赛；竞技比赛"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "original": "“Oh—you’re Jordan Baker.”",
+    "originalHtml": "“Oh—you’re <i>Jor</i>dan Baker.”",
+    "modern": "“Oh—you’re Jordan Baker.”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 此刻才把面前的 Miss Baker 和他听说过、见过照片的 Jordan Baker 对上号。"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": 128,
+    "original": "I knew now why her face was familiar—its pleasing contemptuous expression had looked out at me from many rotogravure pictures of the sporting life at Asheville and Hot Springs and Palm Beach. I had heard some story of her too, a critical, unpleasant story, but what it was I had forgotten long ago.",
+    "originalHtml": "I knew now why her face was familiar—its pleasing contemptuous expression had looked out at me from many rotogravure pictures of the sporting life at Asheville and Hot Springs and Palm Beach. I had heard some story of her too, a critical, unpleasant story, but what it was I had forgotten long ago.",
+    "modern": "Now I knew why her face looked familiar. I had seen that attractive expression, with its hint of looking down on other people, in many printed photographs. They showed sports and social life in Asheville, Hot Springs, and Palm Beach. I had also heard some unpleasant story that criticized her. But I had forgotten the details long ago.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "这一章只说 Nick 记得有过对 Jordan 不利的传闻，却忘了内容。不要在此推断传闻具体是什么。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "contemptuous",
+        "meaning": "轻视别人的"
+      },
+      {
+        "term": "rotogravure pictures",
+        "meaning": "用凹版印刷的照片"
+      },
+      {
+        "term": "critical",
+        "meaning": "批评的；不利的"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "original": "“Good night,” she said softly. “Wake me at eight, won’t you.”",
+    "originalHtml": "“Good night,” she said softly. “Wake me at eight, won’t you.”",
+    "modern": "“Good night,” she said softly. “Wake me at eight, will you?”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 130,
+    "original": "“If you’ll get up.”",
+    "originalHtml": "“If you’ll get up.”",
+    "modern": "“If you’ll actually get up.”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 131,
+    "original": "“I will. Good night, Mr. Carraway. See you anon.”",
+    "originalHtml": "“I will. Good night, Mr. Carraway. See you anon.”",
+    "modern": "“I will. Good night, Mr. Carraway. See you soon.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "anon",
+        "meaning": "不久；过一会儿（旧式用语）"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "original": "“Of course you will,” confirmed Daisy. “In fact I think I’ll arrange a marriage. Come over often, Nick, and I’ll sort of—oh—fling you together. You know—lock you up accidentally in linen closets and push you out to sea in a boat, and all that sort of thing—”",
+    "originalHtml": "“Of course you will,” confirmed Daisy. “In fact I think I’ll arrange a marriage. Come over often, Nick, and I’ll sort of—oh—fling you together. You know—lock you up accidentally in linen closets and push you out to sea in a boat, and all that sort of thing—”",
+    "modern": "“Of course you will,” Daisy said confidently. “In fact, I think I’ll arrange a marriage. Visit often, Nick, and I’ll sort of—oh—keep putting you two together. You know, lock you in a cupboard for sheets and towels by accident, send you out to sea together in a boat, and that sort of thing—”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Daisy 在开玩笑撮合 Nick 和 Jordan；“意外”锁进储物间、推船出海，是她夸张想象的制造独处机会。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "fling you together",
+        "meaning": "把你们凑到一起"
+      },
+      {
+        "term": "linen closets",
+        "meaning": "存放床单、毛巾等的储物间"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "original": "“Good night,” called Miss Baker from the stairs. “I haven’t heard a word.”",
+    "originalHtml": "“Good night,” called Miss Baker from the stairs. “I haven’t heard a word.”",
+    "modern": "“Good night,” Miss Baker called from the stairs. “I haven’t heard a single word.”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "从对话语气看，可以把 Jordan 的回应读成故意装没听见；原文没有直接说明她的真实想法。"
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": 134,
+    "original": "“She’s a nice girl,” said Tom after a moment. “They oughtn’t to let her run around the country this way.”",
+    "originalHtml": "“She’s a nice girl,” said Tom after a moment. “They oughtn’t to let her run around the country this way.”",
+    "modern": "“She’s a nice girl,” Tom said after a moment. “They shouldn’t let her travel around the country like this.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "oughtn’t",
+        "meaning": "不应该"
+      },
+      {
+        "term": "run around",
+        "meaning": "到处跑、四处活动"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "original": "“Who oughtn’t to?” inquired Daisy coldly.",
+    "originalHtml": "“Who oughtn’t to?” inquired Daisy coldly.",
+    "modern": "“Who shouldn’t let her?” Daisy asked coldly.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 136,
+    "original": "“Her family.”",
+    "originalHtml": "“Her family.”",
+    "modern": "“Her family.”",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 137,
+    "original": "“Her family is one aunt about a thousand years old. Besides, Nick’s going to look after her, aren’t you, Nick? She’s going to spend lots of weekends out here this summer. I think the home influence will be very good for her.”",
+    "originalHtml": "“Her family is one aunt about a thousand years old. Besides, Nick’s going to look after her, aren’t you, Nick? She’s going to spend lots of weekends out here this summer. I think the home influence will be very good for her.”",
+    "modern": "“Her family is just one aunt who’s about a thousand years old. Besides, Nick is going to take care of her. Aren’t you, Nick? She’ll spend lots of weekends here this summer. I think being around a family home will be very good for her.”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“一千岁”是夸张。结合刚才的电话风波，“家庭环境会对她很好”也可以读出讽刺意味。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "look after",
+        "meaning": "照顾"
+      },
+      {
+        "term": "home influence",
+        "meaning": "家庭环境带来的影响"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "original": "Daisy and Tom looked at each other for a moment in silence.",
+    "originalHtml": "Daisy and Tom looked at each other for a moment in silence.",
+    "modern": "Daisy and Tom looked at each other silently for a moment.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 139,
+    "original": "“Is she from New York?” I asked quickly.",
+    "originalHtml": "“Is she from New York?” I asked quickly.",
+    "modern": "“Is she from New York?” I asked quickly.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 140,
+    "original": "“From Louisville. Our white girlhood was passed together there. Our beautiful white—”",
+    "originalHtml": "“From Louisville. Our white girlhood was passed together there. Our beautiful white—”",
+    "modern": "“From Louisville. We grew up together there, in our white girlhood. Our beautiful, white—”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "white girlhood 刻意保留了 white 的含混：可让人想到 Daisy 理想化的纯真少女时代，也可能呼应本章对白人身份的强调。这里是对意象的解读，不是已经确认的单一含义。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "girlhood",
+        "meaning": "少女时期"
+      },
+      {
+        "term": "was passed",
+        "meaning": "是在……度过的"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "original": "“Did you give Nick a little heart to heart talk on the veranda?” demanded Tom suddenly.",
+    "originalHtml": "“Did you give Nick a little heart to heart talk on the veranda?” demanded Tom suddenly.",
+    "modern": "“Did you have a little private, honest talk with Nick on the porch?” Tom suddenly demanded.",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "heart to heart talk",
+        "meaning": "推心置腹的交谈"
+      },
+      {
+        "term": "demanded",
+        "meaning": "强硬地问道"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "original": "“Did I?” She looked at me. “I can’t seem to remember, but I think we talked about the Nordic race. Yes, I’m sure we did. It sort of crept up on us and first thing you know—”",
+    "originalHtml": "“Did I?” She looked at me. “I can’t seem to remember, but I think we talked about the Nordic race. Yes, I’m sure we did. It sort of crept up on us and first thing you know—”",
+    "modern": "“Did I?” She looked at me. “I can’t seem to remember. But I think we talked about the Nordic race. Yes, I’m sure we did. The subject sort of came up without us noticing, and before we knew it—”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Daisy 实际上和 Nick 谈了婚姻痛苦与女儿，这里却提起 Tom 先前谈的 Nordic race。可以读作她在转移话题并挖苦 Tom；该种族主义观点不是叙述者认可的事实。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "Nordic race",
+        "meaning": "所谓“北欧人种”；这里涉及种族主义话语"
+      },
+      {
+        "term": "crept up on us",
+        "meaning": "不知不觉地出现"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "original": "“Don’t believe everything you hear, Nick,” he advised me.",
+    "originalHtml": "“Don’t believe everything you hear, Nick,” he advised me.",
+    "modern": "“Don’t believe everything you hear, Nick,” he advised me.",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 144,
+    "original": "I said lightly that I had heard nothing at all, and a few minutes later I got up to go home. They came to the door with me and stood side by side in a cheerful square of light. As I started my motor Daisy peremptorily called: “Wait!",
+    "originalHtml": "I said lightly that I had heard nothing at all, and a few minutes later I got up to go home. They came to the door with me and stood side by side in a cheerful square of light. As I started my motor Daisy peremptorily called: “Wait!",
+    "modern": "I said casually that I had heard nothing at all. A few minutes later, I stood up to go home. They walked with me to the door and stood side by side in a cheerful square of light. As I started my car, Daisy called out sharply, as if giving an order: “Wait!",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "lightly",
+        "meaning": "轻松地；装作若无其事地"
+      },
+      {
+        "term": "peremptorily",
+        "meaning": "以不容反驳的命令口气"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "original": "“I forgot to ask you something, and it’s important. We heard you were engaged to a girl out West.”",
+    "originalHtml": "“I forgot to ask you something, and it’s important. We heard you were engaged to a girl out West.”",
+    "modern": "“I forgot to ask you something important. We heard you were engaged to a girl back West.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "engaged",
+        "meaning": "已订婚的"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "original": "“That’s right,” corroborated Tom kindly. “We heard that you were engaged.”",
+    "originalHtml": "“That’s right,” corroborated Tom kindly. “We heard that you were engaged.”",
+    "modern": "“That’s right,” Tom added kindly, backing her up. “We heard you were engaged.”",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "corroborated",
+        "meaning": "证实；提供支持说法"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "original": "“It’s a libel. I’m too poor.”",
+    "originalHtml": "“It’s a libel. I’m too poor.”",
+    "modern": "“That’s a false story about me. I’m too poor.”",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "libel 通常指损害名誉的书面诽谤；Nick 在这里夸张地否认传闻，并用“我太穷”开玩笑。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "libel",
+        "meaning": "诽谤；这里指胡说的传闻"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "original": "“But we heard it,” insisted Daisy, surprising me by opening up again in a flower-like way. “We heard it from three people, so it must be true.”",
+    "originalHtml": "“But we heard it,” insisted Daisy, surprising me by opening up again in a flower-like way. “We heard it from three people, so it must be true.”",
+    "modern": "“But we heard it,” Daisy insisted. To my surprise, she became warm and open again, like a flower opening. “We heard it from three people, so it must be true.”",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "“三个人都这么说，所以一定是真的”暴露了传闻的传播方式；重复次数并不能证明 Nick 已订婚。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "insisted",
+        "meaning": "坚持说"
+      },
+      {
+        "term": "flower-like",
+        "meaning": "像花朵一样的"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "original": "Of course I knew what they were referring to, but I wasn’t even vaguely engaged. The fact that gossip had published the banns was one of the reasons I had come East. You can’t stop going with an old friend on account of rumours, and on the other hand I had no intention of being rumoured into marriage.",
+    "originalHtml": "Of course I knew what they were referring to, but I wasn’t even vaguely engaged. The fact that gossip had published the banns was one of the reasons I had come East. You can’t stop going with an old friend on account of rumours, and on the other hand I had no intention of being rumoured into marriage.",
+    "modern": "Of course I knew what they meant, but I was not engaged—not even close. Gossip had practically announced my wedding already, and that was one reason I had come East. You cannot stop seeing an old friend just because of rumours. But I certainly did not want people’s rumours to push me into getting married.",
+    "notes": [
+      {
+        "kind": "language",
+        "text": "banns 指婚前在教堂公开宣告的结婚预告。Nick 把流言写成已经替他发布婚讯的人，强调别人擅自把交往说成订婚。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "banns",
+        "meaning": "教堂公开的结婚预告"
+      },
+      {
+        "term": "on account of",
+        "meaning": "因为"
+      },
+      {
+        "term": "rumoured into marriage",
+        "meaning": "被传闻推着走进婚姻"
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "original": "Their interest rather touched me and made them less remotely rich—nevertheless, I was confused and a little disgusted as I drove away. It seemed to me that the thing for Daisy to do was to rush out of the house, child in arms—but apparently there were no such intentions in her head. As for Tom, the fact that he “had some woman in New York” was really less surprising than that he had been depressed by a book. Something was making him nibble at the edge of stale ideas as if his sturdy physical egotism no longer nourished his peremptory heart.",
+    "originalHtml": "Their interest rather touched me and made them less remotely rich—nevertheless, I was confused and a little disgusted as I drove away. It seemed to me that the thing for Daisy to do was to rush out of the house, child in arms—but apparently there were no such intentions in her head. As for Tom, the fact that he “had some woman in New York” was really less surprising than that he had been depressed by a book. Something was making him nibble at the edge of stale ideas as if his sturdy physical egotism no longer nourished his peremptory heart.",
+    "modern": "Their interest in me was rather touching. It made their wealth feel less like a distance between us. Still, as I drove away, I felt confused and a little disgusted. It seemed to me that Daisy ought to run out of the house with her child in her arms. But apparently she had no plans to do that. As for Tom, I was less surprised that he “had some woman in New York” than that a book had made him so unhappy. Something was making him feed on little bits of old, tired ideas. It was as if his strong body and his great belief in his own importance could no longer satisfy the part of him that needed to give orders.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Nick 觉得 Daisy 应该离开，这是他的判断，Daisy 并没有说自己要走。“吃陈旧思想”延续进食比喻：他猜测 Tom 正靠旧观念支撑优越感，动机并未得到证实。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "remotely rich",
+        "meaning": "因富有而显得遥不可及"
+      },
+      {
+        "term": "stale ideas",
+        "meaning": "陈旧乏味的观念"
+      },
+      {
+        "term": "egotism",
+        "meaning": "自我中心；自负"
+      },
+      {
+        "term": "peremptory",
+        "meaning": "专横的；不容反驳的"
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "original": "Already it was deep summer on roadhouse roofs and in front of wayside garages, where new red petrol-pumps sat out in pools of light, and when I reached my estate at West Egg I ran the car under its shed and sat for a while on an abandoned grass roller in the yard. The wind had blown off, leaving a loud, bright night, with wings beating in the trees and a persistent organ sound as the full bellows of the earth blew the frogs full of life. The silhouette of a moving cat wavered across the moonlight, and, turning my head to watch it, I saw that I was not alone—fifty feet away a figure had emerged from the shadow of my neighbour’s mansion and was standing with his hands in his pockets regarding the silver pepper of the stars. Something in his leisurely movements and the secure position of his feet upon the lawn suggested that it was Mr. Gatsby himself, come out to determine what share was his of our local heavens.",
+    "originalHtml": "Already it was deep summer on roadhouse roofs and in front of wayside garages, where new red petrol-pumps sat out in pools of light, and when I reached my estate at West Egg I ran the car under its shed and sat for a while on an abandoned grass roller in the yard. The wind had blown off, leaving a loud, bright night, with wings beating in the trees and a persistent organ sound as the full bellows of the earth blew the frogs full of life. The silhouette of a moving cat wavered across the moonlight, and, turning my head to watch it, I saw that I was not alone—fifty feet away a figure had emerged from the shadow of my neighbour’s mansion and was standing with his hands in his pockets regarding the silver pepper of the stars. Something in his leisurely movements and the secure position of his feet upon the lawn suggested that it was Mr. Gatsby himself, come out to determine what share was his of our local heavens.",
+    "modern": "It already felt like full summer over the roofs of roadside restaurants and outside the garages along the road. New red fuel pumps stood in circles of light. When I reached my property in West Egg, I drove the car under its shelter. Then I sat for a while in the yard on an unused roller for flattening grass. The wind had died down. The night was bright and full of sound. Wings beat in the trees. Frogs made a steady sound like an organ. It was as if the whole earth were pumping air into them, filling them with life and music. The dark shape of a moving cat passed through the moonlight. I turned to watch it and saw that I was not alone. About fifty feet away, someone had come out of the shadow of my neighbour’s mansion. He stood with his hands in his pockets, looking at the stars scattered like silver pepper across the sky. His relaxed movements and the firm way he stood on the lawn suggested that this was Mr. Gatsby himself. It was as if he had come outside to decide how much of the sky above our neighbourhood belonged to him.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "这时 Nick 根据姿态猜测那人是 Gatsby，还没有上前确认。“天空有多少属于他”是 Nick 的想象性比喻。风琴、风箱和青蛙的声音把夜景写得充满生命。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "grass roller",
+        "meaning": "压平草坪的滚筒"
+      },
+      {
+        "term": "bellows",
+        "meaning": "风箱；给乐器等送气的装置"
+      },
+      {
+        "term": "silhouette",
+        "meaning": "暗色轮廓、剪影"
+      },
+      {
+        "term": "silver pepper",
+        "meaning": "银色胡椒粒；这里比喻散布的星星"
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "original": "I decided to call to him. Miss Baker had mentioned him at dinner, and that would do for an introduction. But I didn’t call to him, for he gave a sudden intimation that he was content to be alone—he stretched out his arms toward the dark water in a curious way, and, far as I was from him, I could have sworn he was trembling. Involuntarily I glanced seaward—and distinguished nothing except a single green light, minute and far away, that might have been the end of a dock. When I looked once more for Gatsby he had vanished, and I was alone again in the unquiet darkness.",
+    "originalHtml": "I decided to call to him. Miss Baker had mentioned him at dinner, and that would do for an introduction. But I didn’t call to him, for he gave a sudden intimation that he was content to be alone—he stretched out his arms toward the dark water in a curious way, and, far as I was from him, I could have sworn he was trembling. Involuntarily I glanced seaward—and distinguished nothing except a single green light, minute and far away, that might have been the end of a dock. When I looked once more for Gatsby he had vanished, and I was alone again in the unquiet darkness.",
+    "modern": "I decided to call out to him. Miss Baker had mentioned him at dinner, and that would give me a way to introduce myself. But I did not call. He suddenly gave me the feeling that he wanted to be alone. He stretched both arms toward the dark water in a strange way. Even from that distance, I felt almost sure that he was shaking. Without meaning to, I looked toward the sea. I could see only one green light, tiny and far away. It might have been at the end of a dock. When I looked for Gatsby again, he had disappeared. I was alone once more in the restless darkness.",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "第一章只告诉我们：Gatsby 朝黑水伸手，Nick 看见远处一盏小绿灯，猜它可能在码头尽头。灯的主人及确切意义尚未交代；“似乎在颤抖”也来自 Nick 远处的观察。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "intimation",
+        "meaning": "暗示；让人察觉的迹象"
+      },
+      {
+        "term": "could have sworn",
+        "meaning": "几乎敢肯定"
+      },
+      {
+        "term": "minute",
+        "meaning": "极小的（这里不是“分钟”）"
+      },
+      {
+        "term": "dock",
+        "meaning": "码头"
+      }
+    ]
+  }
+]
