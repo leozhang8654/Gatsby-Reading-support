@@ -41,6 +41,7 @@
     $('#reading-chapter-current').textContent=`Now reading: ${current} / 9`;
     $('#reader-chapter-name').textContent=`Chapter ${current} · ${D.chapters[current-1].title}`;
     const c=D.chapters[current-1],read=C.completedParagraphs(state.completed.filter(i=>D.sections[i].chapter===current),D.sections);
+    narration.refreshLibrary?.();
     $('#current-chapter-progress').textContent=`${read} / ${c.end-c.start+1} paragraphs marked read in Chapter ${c.roman}`;
   }
   function renderSidebar() {
@@ -184,18 +185,17 @@
   }
   function renderView() {
     document.documentElement.classList.toggle('reading-active',state.view==='read');
-    narration.stop();
     observer?.disconnect();
     $$('.view').forEach(el=>el.hidden=el.id!==`${state.view}-view`);
     $$('.main-tabs [data-view]').forEach(b=>{const active=b.dataset.view===state.view;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
     if(state.view==='read')renderReader();else if(state.view==='review')renderReview();else if(state.view==='quiz')renderQuiz();else renderVocab();
-    renderSidebar();syncSettings();
+    renderSidebar();syncSettings();narration.sync();
     document.title = `${{read:'Read',review:'Character relationships',quiz:'Practice library',vocab:'Vocabulary'}[state.view]} · Gatsby, clearer.`;
   }
   const practice = window.GatsbyPracticeUI.create({data:D.practice,legacy:saved?.quiz,escape,evidence,toast,onChange:renderSidebar});
   const world = window.GatsbyRelationships.create({data:D.world,escape,evidence});
   function closeMenu() { $('.sidebar').classList.remove('open');$('#menu-button').setAttribute('aria-expanded','false'); }
-  function go(view, section = state.section, paragraph = null, overview = false) {
+  function go(view, section = state.section, paragraph = null, overview = false, quiet = false) {
     state.view=view;state.section=section;
     if(view==='quiz')practice.showHub();
     if(paragraph)state.lastParagraph=paragraph;
@@ -204,15 +204,15 @@
     closeMenu();renderView();
     requestAnimationFrame(()=>{
       if(overview)window.scrollTo({top:0,behavior:'instant'});
-      else if(paragraph&&view==='read')focusParagraph(paragraph);
+      else if(paragraph&&view==='read')focusParagraph(paragraph,quiet);
       else if(view==='read')$('.section-heading').scrollIntoView({block:'start'});
       else window.scrollTo({top:0,behavior:'instant'});
-      if(!paragraph)$('#main').focus({preventScroll:true});
+      if(!paragraph&&!quiet)$('#main').focus({preventScroll:true});
     });
   }
-  function focusParagraph(id) {
+  function focusParagraph(id,quiet=false) {
     $$('.paragraph-pair.is-focused').forEach(el=>el.classList.remove('is-focused'));
-    const el=$(`#p${id}`);if(el){el.classList.add('is-focused');el.scrollIntoView({block:'start'});el.setAttribute('tabindex','-1');el.focus({preventScroll:true});}
+    const el=$(`#p${id}`);if(el){el.classList.add('is-focused');el.scrollIntoView({block:'start'});if(!quiet){el.setAttribute('tabindex','-1');el.focus({preventScroll:true});}}
   }
   function openWord(id, term) {
     const p=D.paragraphs.find(p=>p.id===id), w=p?.vocab.find(w=>w.term===term);if(!w)return;
@@ -248,7 +248,7 @@
     const el=event.target.closest('button,a');if(!el)return;
     if(narration.onClick(el))return;
     if(world.onClick(el)){event.preventDefault();renderReview();return;}
-    if(el.matches('[data-chapter]')){const c=D.chapters[Number(el.dataset.chapter)-1];go('read',c.firstSection,c.start);return;}
+    if(el.matches('[data-chapter]')){const c=D.chapters[Number(el.dataset.chapter)-1];go('read',c.firstSection,c.start);narration.chapterChanged(c.number);return;}
     if(el.matches('[data-chapter-practice]')){go('quiz');practice.openLink(`chapter-${el.dataset.chapterPractice}`);return;}
     if(practice.onClick(el)){closeMenu();return;}
     if(el.matches('[data-source-chapter]')){practice.openEvidence(Number(el.dataset.sourceChapter),Number(el.dataset.sourceParagraph));return;}
@@ -257,9 +257,9 @@
     if(el.matches('[data-open-bookmarks]')){openBookmarks();return;}
     if(el.matches('[data-view]')){go(el.dataset.view,state.section,null,el.dataset.view==='read');return;}
     if(el.matches('[data-go]')){go(el.dataset.go);return;}
-    if(el.matches('[data-section]')){go('read',Number(el.dataset.section));return;}
+    if(el.matches('[data-section]')){const section=Number(el.dataset.section);go('read',section);narration.sceneChanged(D.sections[section].start);return;}
     if(el.matches('[data-evidence]')){const id=Number(el.dataset.evidence);$$('dialog[open]').forEach(d=>d.close());go('read',C.locateSection(id,D.sections),id);return;}
-    if(el.matches('[data-mode]')){narration.stop();state.mode=el.dataset.mode;syncSettings();save();return;}
+    if(el.matches('[data-mode]')){state.mode=el.dataset.mode;syncSettings();save();return;}
     if(el.matches('[data-word]')){openWord(Number(el.dataset.paragraph),el.dataset.word);return;}
     if(el.matches('[data-bookmark]')){const id=Number(el.dataset.bookmark),has=state.bookmarks.includes(id);state.bookmarks=has?state.bookmarks.filter(x=>x!==id):[...state.bookmarks,id];syncBookmarks();renderSidebar();save();toast(has?'Bookmark removed':'Paragraph saved. Find it in My bookmarks.');return;}
     if(el.matches('[data-remove-bookmark]')){state.bookmarks=state.bookmarks.filter(id=>id!==Number(el.dataset.removeBookmark));renderBookmarks();renderSidebar();syncBookmarks();save();return;}
@@ -275,8 +275,8 @@
   $('#theme-button').addEventListener('click',()=>{state.theme=state.theme==='light'?'dark':'light';syncSettings();save();});
   $('#menu-button').addEventListener('click',()=>{const open=$('.sidebar').classList.toggle('open');$('#menu-button').setAttribute('aria-expanded',String(open));});
   document.addEventListener('click',e=>{if($('.sidebar').classList.contains('open')&&!e.target.closest('.sidebar')&&!e.target.closest('#menu-button'))closeMenu();});
-  $('#prev-section').addEventListener('click',()=>{if(state.section>0)go('read',state.section-1);});
-  $('#complete-section').addEventListener('click',()=>{if(!state.completed.includes(state.section))state.completed.push(state.section);if(state.section<D.sections.length-1)go('read',state.section+1);else{go('quiz');toast('Book complete. See what you remember.');}});
+  $('#prev-section').addEventListener('click',()=>{if(state.section>0){go('read',state.section-1);narration.sceneChanged(D.sections[state.section].start);}});
+  $('#complete-section').addEventListener('click',()=>{if(!state.completed.includes(state.section))state.completed.push(state.section);if(state.section<D.sections.length-1){go('read',state.section+1);narration.sceneChanged(D.sections[state.section].start);}else{go('quiz');toast('Book complete. See what you remember.');}});
   $('#search-button').addEventListener('click',openSearch);$('#search-input').addEventListener('input',searchResults);
   $('#bookmarks-button').addEventListener('click',openBookmarks);
   $('#resume-reading').addEventListener('click',()=>go('read',state.section,state.lastParagraph && C.locateSection(state.lastParagraph,D.sections)===state.section ? state.lastParagraph : D.sections[state.section].start));
@@ -288,6 +288,7 @@
   $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}));
   window.addEventListener('hashchange',()=>{const id=applyHash();renderView();if(id)requestAnimationFrame(()=>focusParagraph(id));});
   window.addEventListener('pagehide',()=>{clearTimeout(saveTimer);save();practice.save();});
+  narration.attachReader({getChapter:()=>D.sections[state.section].chapter,onPosition:(id,table)=>{if(state.view!=='read')return;const section=C.locateSection(id,D.sections);if(state.section!==section)go('read',section,id,false,true);else focusParagraph(id,true);if(table)requestAnimationFrame(()=>document.querySelector(`[data-schedule="${id}"]`)?.scrollIntoView({block:'start'}));}});
   const initialId=applyHash();renderView();
   if(initialId)requestAnimationFrame(()=>focusParagraph(initialId));
   else if(!location.hash&&state.view==='read'&&state.lastParagraph&&C.locateSection(state.lastParagraph,D.sections)===state.section&&state.lastParagraph>D.sections[state.section].start)requestAnimationFrame(()=>focusParagraph(state.lastParagraph));

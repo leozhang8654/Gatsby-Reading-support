@@ -1,6 +1,6 @@
 (function(root){
   'use strict';
-  const VOICE='am_michael', MODEL='onnx-community/Kokoro-82M-v1.0-ONNX', VERSION='kokoro-1.0-q8-michael-0.95-v1';
+  const VOICE='am_michael';
   function normalize(text){return String(text).replace(/[\u2060\u200b]/g,'').replace(/\s+/g,' ').trim();}
   // Preserve every word, including long sentences. The model silently truncates
   // overlong phoneme sequences, so all requests stay comfortably below its limit.
@@ -25,8 +25,6 @@
     return 'Schedule. '+rows.map((row,i)=>`${plain?activities[i]:row[0]}. ${times[i]}.`).join(' ');
   }
   function validSpeed(value){const n=Number(value);return [.75,.9,1,1.1,1.25,1.5].includes(n)?n:1;}
-  function createSession(id,key,total=0){return {id,key,total,chunks:[],index:0,complete:false,paused:false,playing:false,finished:false};}
-  function accepts(session,id){return Boolean(session&&session.id===id);}
-  const api={VOICE,MODEL,VERSION,normalize,split,label,scheduleText,validSpeed,createSession,accepts};
+  const api={VOICE,normalize,split,label,scheduleText,validSpeed};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.GatsbyNarrationCore=api;
 })(typeof window!=='undefined'?window:globalThis);

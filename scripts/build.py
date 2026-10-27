@@ -10,13 +10,6 @@ ROOT = Path(__file__).resolve().parents[1]
 def read(name):
     return json.loads((ROOT / 'data' / name).read_text())
 
-# The WASM binary and glue must match the exact browser bundle. Mismatched
-# ONNX Runtime releases load successfully but fail at first inference.
-provenance = json.loads((ROOT/'dist/vendor/provenance.json').read_text())
-for vendor in provenance['files']:
-    raw = (ROOT/'dist/vendor'/vendor['path']).read_bytes()
-    assert len(raw) == vendor['bytes'] and hashlib.sha256(raw).hexdigest() == vendor['sha256'], 'Voice runtime checksum changed'
-
 paragraphs = read('chapter-one.json')
 meta = read('source.json')
 sections = read('sections.json')
@@ -120,3 +113,19 @@ for c in book['chapters']:
                 book_body.append('<table aria-label="Gatsby’s childhood schedule">'+''.join('<tr>'+''.join('<td>'+html.escape(cell)+'</td>' for cell in row)+'</tr>' for row in block['rows'])+'</table>')
     book_body.append('</section>')
 (ROOT/'dist/book-original.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Great Gatsby — Complete original</title><style>body{max-width:760px;margin:40px auto;padding:0 24px;background:#f7f5ef;color:#292e29;font:18px/1.9 Georgia,serif}small{font:10px sans-serif;color:#777}a{color:#285342}h1{font-weight:400}td{padding:5px 12px;border-bottom:1px solid #ddd}table{font-size:16px}nav{display:flex;gap:16px;flex-wrap:wrap}section{margin:70px 0}</style><a href="./">← Back to the parallel reader</a><h1>The Great Gatsby</h1><p>F. Scott Fitzgerald · 1925 · Complete original text</p><nav>'+''.join(f'<a href="#chapter-{c["number"]}">{c["roman"]}</a>' for c in chapters)+'</nav>'+''.join(book_body)+'<hr><p>Source: <a href="https://www.gutenberg.org/ebooks/64317">Project Gutenberg #64317</a>. <a href="./source-license.txt">Source license</a>.</p></html>\n')
+
+# The visitor receives finished audio. Never publish a partially generated book.
+audio_manifest = json.loads((ROOT/'dist/audiobook-manifest.json').read_text())
+assert audio_manifest['version'] == meta['version']
+assert audio_manifest['sourceSha256'] == book['paragraphsSha256']
+assert {(t['chapter'], t['kind']) for t in audio_manifest['tracks']} == {(c,k) for c in range(1,10) for k in ('original','modern')}
+assert len(audio_manifest['tracks']) == 18
+for track in audio_manifest['tracks']:
+    filename = f"chapter-{track['chapter']}-{track['kind']}.mp3"
+    assert track['url'] == './audio/books/' + filename
+    raw = (ROOT/'dist/audio/books'/filename).read_bytes()
+    assert len(raw) == track['bytes'] and hashlib.sha256(raw).hexdigest() == track['sha256'], 'Audiobook checksum changed'
+    assert track['segments'][0]['start'] == 0 and track['segments'][-1]['end'] == track['duration']
+    assert all(s['end'] > s['start'] for s in track['segments'])
+assert not list((ROOT/'dist/audio/books').glob('*.partial.mp3')), 'Unfinished audio must not be published'
+print('Verified all 18 complete chapter MP3s and their source manifest.')

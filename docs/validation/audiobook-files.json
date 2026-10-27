@@ -1,0 +1,204 @@
+{
+  "release": "1.5.0",
+  "decodedTracks": 18,
+  "checks": [
+    {
+      "file": "chapter-5-modern.mp3",
+      "duration": 1235.2,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 9882285,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-8-modern.mp3",
+      "duration": 1185.86,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 9487533,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-2-original.mp3",
+      "duration": 1564.49,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 12516717,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-5-original.mp3",
+      "duration": 1551.93,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 12416109,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-4-original.mp3",
+      "duration": 2010.45,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 16084269,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-3-original.mp3",
+      "duration": 2161.77,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 17294829,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-7-modern.mp3",
+      "duration": 2814.78,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 22518957,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-9-original.mp3",
+      "duration": 1861.42,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 14892141,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-8-original.mp3",
+      "duration": 1623.74,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 12990573,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-2-modern.mp3",
+      "duration": 1247.36,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 9979629,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-1-modern.mp3",
+      "duration": 2421.59,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 19373421,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-4-modern.mp3",
+      "duration": 1637.87,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 13103661,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-9-modern.mp3",
+      "duration": 1447.79,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 11583021,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-1-original.mp3",
+      "duration": 2182.11,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 17457645,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-6-original.mp3",
+      "duration": 1506.55,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 12053037,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-3-modern.mp3",
+      "duration": 1624.58,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 12997293,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-6-modern.mp3",
+      "duration": 1198.21,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 9586413,
+      "decoded": true,
+      "silenceOverOneSecond": 0,
+      "maximumSilenceSeconds": 0
+    },
+    {
+      "file": "chapter-7-original.mp3",
+      "duration": 3222.59,
+      "codec": "mp3",
+      "sampleRate": 24000,
+      "channels": 1,
+      "bytes": 25781421,
+      "decoded": true,
+      "silenceOverOneSecond": 1,
+      "maximumSilenceSeconds": 1.054292
+    }
+  ]
+}

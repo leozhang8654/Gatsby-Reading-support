@@ -4,7 +4,7 @@ Read closely. Connect the whole story.
 
 [Read the complete novel](https://leozhang8654.github.io/gatsby-chapter-one/) · [Explore character relationships](https://leozhang8654.github.io/gatsby-chapter-one/#review) · [Choose your practice](https://leozhang8654.github.io/gatsby-chapter-one/#quiz)
 
-An all-English companion to *The Great Gatsby*: **all nine chapters, 1,609 aligned original and plain-English paragraphs, a whole-book relationship map, male AI narration for every paragraph, and 126 practice questions**.
+An all-English companion to *The Great Gatsby*: **all nine chapters, 1,609 aligned original and plain-English paragraphs, a whole-book relationship map, a complete male audiobook in both text versions, and 126 practice questions**.
 
 ![The whole-book character relationship map](docs/screenshots/relationships.png)
 
@@ -34,19 +34,21 @@ A readable [complete original edition without JavaScript](https://leozhang8654.g
 
 ![All nine chapters are available in the reader](docs/screenshots/reading-tools.png)
 
-## Listen to every paragraph
+## Listen to the complete book
 
-Each original and plain-English paragraph has a visible **Listen** button. Narration uses **Michael**, the American English male preset in [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M), an Apache 2.0 open-weight model. This is neural speech; the site does not substitute a system voice.
+**Every chapter is already generated: 18 finished tracks, about 9 hours across both text versions.** The original and plain-English versions each have nine complete chapter MP3s, narrated by **Michael**, the American English male preset in [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M). Visitors play finished audio with no voice-model download, speech generation, or speech API key.
 
-A persistent player shows the chapter, paragraph, text version, and generation/playback progress. Pause, resume, replay from the beginning, stop, or choose 0.75×–1.5× playback. Changing passages replaces the previous audio; changing reading scenes, tabs, or layout stops it. The Chapter IX schedule can also be read aloud in either version.
+Select **Listen to the book** on the home page or **Play Chapter** in the audio library. **Auto-continue is on by default**: playback runs through paragraphs and into the next chapter in the same text version. The next complete chapter downloads ahead while the current chapter plays. Long paragraphs remain part of one chapter file, so there are no speech-generation waits between their parts. Ordinary streaming can still buffer on a slow connection.
 
-The first paragraph of each chapter has prepared original and plain-English audio for a quick start. Other passages are generated on the visitor’s device. First use can download about **120 MB** (92.4 MB model plus browser runtime and voice data); reading alone does not download it. Model files are cached by the browser; complete generated passages use a bounded 48 MiB audio cache. Private browsing, quota restrictions, or clearing browser data can remove caches. No paid speech API or key is required.
+Every paragraph has **Listen from here** buttons for the original and plain-English text. These seek within the finished chapter. The fixed player includes a chapter timeline, previous/next chapter, restart, pause/resume, stop, 0.75×–1.5× speed, Auto-continue, Follow text, and Mute. Audio keeps playing when browsing study tabs or changing the reading layout. The current passage highlights as it plays, including the Chapter IX childhood schedule. Listening position, speed, and preferences are saved in this browser; **Resume listening** returns to the saved place.
 
-Long paragraphs are split at punctuation or word boundaries into bounded model inputs, preserving every word through the ending. Generation happens in a worker so the reader remains usable. Playback can begin while later parts are prepared. Speed depends on the device; slower devices may pause to prepare the next part.
+Use **Download MP3** for an ordinary chapter file, **Save this chapter offline**, or **Save all 9 chapters offline** for the chosen text version. The whole-book offline button saves nine separate complete tracks with visible progress and cancellation. Finished chapters are retained if a download is interrupted; retry skips completed files. Save both text versions by selecting each version in turn. Wait for the saved confirmation before going offline.
 
-Narration needs HTTPS or a localhost server and a current browser with WebAssembly and workers. Voice files are fetched from Hugging Face; narration text stays on the device. Only the preset male voice is used. The unmodified browser library and matching runtime files are bundled in `dist/vendor/`, with source URLs, versions, checksums, and licenses. See [voice credits](https://leozhang8654.github.io/gatsby-chapter-one/voice-credits.html) and [narration verification](docs/validation/narration.md).
+Complete MP3 downloads are checked against the manifest’s size and SHA-256. The audio cache has a 512 MiB budget: explicit offline saves are protected from automatic eviction, while older prefetched chapters can be replaced. A service worker saves the reader shell and serves byte ranges from downloaded audio, allowing offline reload and seeking. Browser quota restrictions, private browsing, or clearing site data can remove offline files. **Download MP3** keeps a copy outside browser storage.
 
-![Visible paragraph narration and persistent controls](docs/screenshots/narration.png)
+The audio is AI-generated with a preset male voice. Source, model and voice checksums, preparation settings, and paragraph timing information are recorded in [audio provenance](data/audiobook-source.json), the [audio manifest](dist/audiobook-manifest.json), and [voice credits](https://leozhang8654.github.io/gatsby-chapter-one/voice-credits.html). Paragraph timings come from the speech model’s token durations and are approximate; the MP3 itself is continuous. See [audiobook verification](docs/validation/narration.md).
+
+![Complete chapter audio, automatic continuation, and download controls](docs/screenshots/narration.png)
 
 ## Follow the whole-book relationships
 
@@ -113,9 +115,9 @@ Open [the local site](http://127.0.0.1:4173/).
 | `data/source.json` | Version and source checksums |
 | `scripts/import_book.py` | Import the established Gutenberg HTML source |
 | `scripts/build.py` | Validate data and generate browser bundles and original editions |
-| `dist/narration-core.js`, `narration-worker.js`, `narration.js` | Text chunking, on-device speech, caching, and playback controls |
-| `dist/audio/` | Prepared chapter openings, keyed by exact text checksum |
-| `dist/vendor/` | Unmodified, pinned browser voice runtime and license notices |
+| `dist/audiobook-core.js`, `narration.js`, `sw.js` | Chapter seeking, continuous playback, verified downloads, and offline support |
+| `dist/audio/books/`, `dist/audiobook-manifest.json` | All 18 finished chapter tracks and exact text/audio checksums |
+| `data/audiobook-source.json`, `dist/vendor/licenses/` | Authoring provenance and upstream license notices |
 | `dist/relationships.js` | Interactive map, character focus, category filters, and evidence cards |
 | `dist/practice.js` | Question selection, scoring, saved-state validation, and migration |
 | `dist/practice-ui.js` | Practice library, feedback, and shared evidence dialog |
@@ -123,22 +125,34 @@ Open [the local site](http://127.0.0.1:4173/).
 
 After editing source data, rebuild and commit generated files too. The build verifies all 1,609 paragraphs, aligned adaptations, continuous scenes, exact source checksums, source HTML wording, vocabulary occurrences, and evidence references. The original Chapter I checksum is independently retained.
 
-### Regenerate optional opening audio
+### Regenerate the complete audiobook (authoring only)
 
-Normal builds use the committed MP3 previews. To regenerate changed openings, install the authoring packages into the ignored working directory, then run the generator (requires `ffmpeg`):
+Normal builds use the committed finished MP3s and do not install machine-learning packages. Regeneration runs separately on Apple Silicon with Python 3.13, MLX Audio 0.6.2, MLX 0.32.4, Kokoro.js 1.2.1, and `ffmpeg`. Download the three checksum-listed model/config/voice files from the official [MLX model repository](https://huggingface.co/mlx-community/Kokoro-82M-bf16) into `work/audiobook-model/` (preserving the `voices/` subdirectory). Install Kokoro.js into an ignored authoring directory:
 
 ```sh
 npm install --prefix work/narration --ignore-scripts kokoro-js@1.2.1 @huggingface/transformers@3.8.1
-node scripts/generate_voice_previews.mjs work/narration
+node scripts/prepare_audiobook.mjs work/narration
 ```
 
-Previews are keyed by the normalized passage’s SHA-256. A changed passage cannot accidentally use old narration. The generator uses the same male actor, synthesis pace, and chunking policy as the browser.
+The preparer preserves all source words, verifies normalized-text reconstruction, bounds phoneme blocks below the model context limit, and groups short dialogue for prosody. It writes ignored authoring inputs in `work/`. The renderer stores resumable PCM blocks in a user-chosen cache directory, trims excess boundary silence, joins blocks offline, and encodes one seekable MP3 per chapter. Use an external disk for the multi-gigabyte PCM cache:
+
+```sh
+python scripts/render_audiobook.py --kind original --cache-root /path/to/audiobook-cache
+python scripts/render_audiobook.py --kind modern --cache-root /path/to/audiobook-cache
+python scripts/assemble_audiobook.py
+npm run build
+npm test
+```
+
+An optional `--cache-host your-ssh-alias` runs the cache helper over SSH; copy `scripts/nas_audiobook_store.py` to the remote cache root as `store.py` first. No private host or storage path is part of the site. Chapter records are resumable, and the assembler refuses to publish an incomplete book. Keep generation outputs out of a deployment until all 18 tracks validate.
 
 ## Publish and verify
 
-A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 29 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
+A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 31 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
 
-Tests cover narration text coverage, male voice selection, chunk limits, stale-result protection, preview integrity, safe playback speeds, complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
+Tests cover all 18 complete MP3 checksums, exact audio-to-text coverage, paragraph timelines, chapter progression, offline byte-range responses, continuous-listening defaults, safe playback speeds, complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
+
+**For browser playback checks, select Mute audio before starting and verify that the audio element is muted. Never run audible tests without the user asking.**
 
 Browser checks cover all nine direct chapter buttons, the last paragraph, the schedule, five relationship filters, map selection, evidence-to-reader navigation, cross-chapter bookmarks after refresh, whole-book search, corresponding chapter practice, and widths of 320, 390, 768, and 1024 pixels. See [full-novel verification](docs/validation/full-novel.md) and [practice verification](docs/validation/practice-library.md).
 
@@ -146,4 +160,4 @@ Browser checks cover all nine direct chapter buttons, the last paragraph, the sc
 
 Study records stay in this browser’s localStorage and are not uploaded or synchronized. No accounts, analytics, or online AI calls. Google Fonts supplies typefaces with system-font fallbacks; hosting processes normal web requests.
 
-The reader’s own code and new supporting content use the MIT license. Bundled third-party voice/runtime files retain the licenses listed in the voice credits. See the source notice for the public-domain original and transcription. The MIT license does not claim exclusive rights to the novel.
+The reader’s own code and new supporting content use the MIT license. Upstream model and authoring libraries retain the licenses listed in the voice credits. See the source notice for the public-domain original and transcription. The MIT license does not claim exclusive rights to the novel.

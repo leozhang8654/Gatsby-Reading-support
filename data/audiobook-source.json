@@ -1,0 +1,63 @@
+{
+  "version": "1.5.0",
+  "generatedOn": "2026-10-27",
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "modelUrl": "https://huggingface.co/mlx-community/Kokoro-82M-bf16",
+  "upstreamModel": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "modelLicense": "Apache-2.0",
+  "voiceId": "am_michael",
+  "voiceName": "Michael",
+  "language": "en-US",
+  "voiceGender": "male",
+  "sampleRate": 24000,
+  "precision": "float16",
+  "synthesisSpeed": 0.95,
+  "encoding": {
+    "codec": "MP3",
+    "bitrate": 64000,
+    "channels": 1,
+    "seekHeader": "Xing"
+  },
+  "authoring": {
+    "python": "3.13",
+    "mlx-audio": "0.6.2",
+    "mlx": "0.32.4",
+    "kokoro-js": "1.2.1",
+    "phonemizer": "Kokoro.js bundled normalizer and phonemizer; exposed only in an authoring copy",
+    "seed": "Deterministic per phoneme-block SHA-256",
+    "maximumPhonemeTokens": 340,
+    "leadingSilenceKeptMs": 30,
+    "trailingSilenceKeptMs": 50,
+    "joinWithinParagraphMs": 60,
+    "joinBetweenParagraphBlocksMs": 160,
+    "paragraphAlignment": "Model token durations mapped to PCM sample positions; approximate, no external forced alignment"
+  },
+  "modelFiles": [
+    {
+      "path": "config.json",
+      "bytes": 2351,
+      "sha256": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f"
+    },
+    {
+      "path": "kokoro-v1_0.safetensors",
+      "bytes": 327115152,
+      "sha256": "4e9ecdf03b8b6cf906070390237feda473dc13327cb8d56a43deaa374c02acd8"
+    },
+    {
+      "path": "voices/am_michael.safetensors",
+      "bytes": 522320,
+      "sha256": "3940147ded35deba0bb52e8132f89b719298e0520258c34584358aa5a24da2ea"
+    }
+  ],
+  "coverage": {
+    "chapters": 9,
+    "textVersions": [
+      "original",
+      "modern"
+    ],
+    "tracks": 18,
+    "paragraphsPerVersion": 1609,
+    "extraSchedulePerVersion": 1
+  },
+  "browserInference": false
+}
