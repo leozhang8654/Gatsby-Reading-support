@@ -1,0 +1,1010 @@
+[
+  {
+    "id": 1,
+    "modern": "About halfway from West Egg to New York, the road joins the railway for a short distance, then moves away as if avoiding a desolate place. This is the valley of ashes. Ashes form hills, gardens, houses, and chimneys; even the people seem grey and ready to crumble. Grey railway cars crawl into the area with a terrible creak. Men with heavy shovels gather around them and raise a thick cloud of ash that hides their work.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "transcendent",
+        "meaning": "Going beyond ordinary experience or limits."
+      },
+      {
+        "term": "desolate",
+        "meaning": "Empty, lonely, and without hope."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "modern": "Above the grey land and blowing dust are the huge blue eyes of Doctor T. J. Eckleburg. Each eye is a yard across. They have no face, only enormous yellow glasses without a nose. An eye doctor apparently put up this advertisement to attract customers, then went blind, forgot it, or moved away. Years without fresh paint have faded the eyes, but they still seem to watch the bleak dumping ground in rain and sun.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 3,
+    "modern": "A dirty little river borders the valley. When the bridge opens for boats, people on the trains can stare at the miserable view for half an hour. Trains always stop there for at least a minute. One of those stops led me to meet Tom Buchanan's mistress.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 4,
+    "modern": "Everyone who knew Tom seemed determined to mention his affair. They disliked his bringing the woman to fashionable cafés and leaving her at a table while he chatted with acquaintances. I was curious to see her but did not want an introduction. Nevertheless, one afternoon on the train to New York, Tom grabbed my elbow at the ash heaps and practically dragged me out.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 5,
+    "modern": "“We’re getting off,” he insisted. “I want you to meet my girl.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 6,
+    "modern": "I thought he had drunk a lot at lunch. He wanted my company so badly that he was almost violent. He arrogantly assumed I could have nothing better to do on a Sunday afternoon.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 7,
+    "modern": "We crossed a low, white-painted railway fence and walked a hundred yards along the road beneath the billboard's staring eyes. A small yellow-brick building stood alone beside the waste land, like a tiny main street serving the area. It contained an empty shop, an all-night restaurant reached through the ashes, and a garage. Its sign advertised repairs and cars bought and sold by George B. Wilson. We went inside.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 8,
+    "modern": "The garage was bare and looked unsuccessful. Its only car was a broken Ford covered in dust in a dark corner. I briefly imagined it was a front for luxurious rooms upstairs. Then the owner emerged, wiping his hands on a rag. He was a pale, fair-haired, rather good-looking man without much energy. A weak hope appeared in his light-blue eyes when he saw us.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "sumptuous",
+        "meaning": "Rich, expensive, and impressive."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "modern": "“Hello, Wilson, old man,” said Tom, slapping him jovially on the shoulder. “How’s business?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 10,
+    "modern": "“I can’t complain,” answered Wilson unconvincingly. “When are you going to sell me that car?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 11,
+    "modern": "“Next week; I’ve got my man working on it now.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 12,
+    "modern": "“Works pretty slow, don’t he?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 13,
+    "modern": "“No, he doesn't,” Tom answered coldly. “If you think that, perhaps I'll sell the car somewhere else.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 14,
+    "modern": "“I don’t mean that,” explained Wilson quickly. “I just meant—”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 15,
+    "modern": "Wilson stopped speaking. Tom looked impatiently around the garage. Footsteps sounded on the stairs, and a woman filled the office doorway. She was in her mid-thirties and slightly heavy, but moved with a strong physical confidence. Her face above a spotted dark-blue dress was not beautiful, yet she seemed full of burning energy. She walked past her husband as if he were invisible, smiled, shook Tom's hand, and looked straight into his eyes. Then she moistened her lips and spoke to her husband without turning, in a voice that was both soft and rough.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 16,
+    "modern": "“Get some chairs, why don’t you, so somebody can sit down.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 17,
+    "modern": "Wilson hurried toward the small office, seeming to disappear into its grey walls. White ash covered his dark suit and pale hair, just as it covered everything nearby except his wife. She moved close to Tom.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 18,
+    "modern": "“I want to see you,” said Tom intently. “Get on the next train.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 19,
+    "modern": "“All right.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 20,
+    "modern": "“I’ll meet you by the newsstand on the lower level.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 21,
+    "modern": "She nodded and moved away from him just as George Wilson emerged with two chairs from his office door.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 22,
+    "modern": "We waited farther along the road, where Wilson could not see us. It was a few days before July Fourth. A thin, dusty-looking Italian child was lining up small fireworks beside the railway.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 23,
+    "modern": "“Terrible place, isn’t it,” said Tom, exchanging a frown with Doctor Eckleburg.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 24,
+    "modern": "“Awful.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 25,
+    "modern": "“It does her good to get away.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 26,
+    "modern": "“Doesn’t her husband object?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 27,
+    "modern": "“Wilson? He thinks she is visiting her sister in New York. He's too stupid to know what's going on.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 28,
+    "modern": "Tom, Myrtle, and I continued to New York, although she discreetly sat in a different carriage. Tom made that small concession to any East Egg acquaintances who might be on the train.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 29,
+    "modern": "Myrtle changed into a tight brown patterned cotton dress. At the New York station she bought gossip and film magazines, cold cream, and perfume. Outside, she rejected four taxis before choosing a new lavender one with grey seats. We drove out into the sunshine. Suddenly she turned from the window, leaned forward, and tapped on the glass in front of the driver.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 30,
+    "modern": "“I want to get one of those dogs,” she said earnestly. “I want to get one for the apartment. They’re nice to have—a dog.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 31,
+    "modern": "We reversed toward an elderly grey-haired man who looked absurdly like the millionaire John D. Rockefeller. A basket hanging from his neck held a dozen very young puppies of uncertain breed.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 32,
+    "modern": "“What kind are they?” asked Mrs. Wilson eagerly, as he came to the taxi-window.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 33,
+    "modern": "“All kinds. What kind do you want, lady?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 34,
+    "modern": "“I’d like to get one of those police dogs; I don’t suppose you got that kind?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 35,
+    "modern": "He looked doubtfully into the basket, reached in, and pulled out a wriggling puppy by the loose skin behind its neck.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 36,
+    "modern": "“That’s no police dog,” said Tom.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 37,
+    "modern": "“Not exactly a police dog,” the seller admitted, sounding disappointed. “More like an Airedale.” He stroked its brown, rag-like back. “Look at that coat. A dog like this will never catch cold.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 38,
+    "modern": "“I think it’s cute,” said Mrs. Wilson enthusiastically. “How much is it?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 39,
+    "modern": "“That dog?” He looked at it admiringly. “That dog will cost you ten dollars.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 40,
+    "modern": "The puppy, which probably had some Airedale ancestry despite its surprising white feet, was sold. Myrtle settled it in her lap and happily stroked its supposedly weatherproof coat.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 41,
+    "modern": "“Is it a boy or a girl?” she asked delicately.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 42,
+    "modern": "“That dog? That dog’s a boy.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 43,
+    "modern": "“It's female,” Tom said firmly. “Here's the money. Buy ten more dogs with it.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 44,
+    "modern": "We drove toward Fifth Avenue through the warm, gentle Sunday afternoon. The city felt so much like the country that I would hardly have been surprised to see sheep come around a corner.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 45,
+    "modern": "“Hold on,” I said, “I have to leave you here.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 46,
+    "modern": "“No you don’t,” interposed Tom quickly. “Myrtle’ll be hurt if you don’t come up to the apartment. Won’t you, Myrtle?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 47,
+    "modern": "“Come on,” she urged. “I’ll telephone my sister Catherine. She’s said to be very beautiful by people who ought to know.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 48,
+    "modern": "“Well, I’d like to, but—”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 49,
+    "modern": "We crossed back over the park toward the West Hundreds. The cab stopped at 158th Street beside one section of a long row of white apartment buildings that looked like a cake. Myrtle surveyed the neighborhood like a returning queen, gathered her dog and purchases, and entered proudly.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "haughtily",
+        "meaning": "In a proud way that treats others as inferior."
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "modern": "“I’m going to have the McKees come up,” she announced as we rose in the elevator. “And, of course, I got to call up my sister, too.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 51,
+    "modern": "The top-floor apartment had a small living room, dining room, bedroom, and bathroom. Oversized upholstered furniture filled the living room. Moving around meant bumping into woven pictures of women in the gardens of Versailles. An enlarged photograph first looked like a chicken on a rock; from farther away it became a large woman's face beneath a bonnet. Gossip magazines and a novel lay on the table. Myrtle attended to the puppy first. An unwilling elevator boy fetched straw and milk, then added hard dog biscuits. One slowly dissolved in the milk all afternoon. Tom unlocked a cabinet and produced whisky.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "apathetically",
+        "meaning": "Without interest, energy, or feeling."
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "modern": "I have been drunk only twice, and that afternoon was the second time. Everything therefore seems vague, though sunshine filled the apartment until after eight. Sitting on Tom's lap, Myrtle called people. When the cigarettes ran out, I went to the corner shop. Returning to find Tom and Myrtle gone, I discreetly sat reading Simon Called Peter. It made no sense to me, either because it was bad or because of the whisky.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 53,
+    "modern": "After our first drink, Myrtle and I used each other's first names. Guests began arriving just as she and Tom reappeared.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 54,
+    "modern": "Myrtle's sister Catherine was a thin, worldly woman of about thirty. Her red bob looked solid and sticky; white powder covered her face. She had plucked and redrawn her eyebrows at a bold angle, but new growth blurred the lines. Pottery bracelets rattled constantly on her arms. She rushed in and inspected the furniture as if she owned it. I asked whether she lived there. Laughing loudly and repeating my question, she said she shared a hotel room with a female friend.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "incessant",
+        "meaning": "Continuing without stopping."
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "modern": "Mr. McKee, a pale, delicate-looking man from downstairs, still had shaving foam on his cheek. He greeted everyone respectfully and said he worked in the arts. I later learned he was a photographer responsible for the ghostly enlarged picture of Myrtle's mother. His wife was attractive, lazy, loud-voiced, and unpleasant. She proudly said he had photographed her 127 times during their marriage.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 56,
+    "modern": "Myrtle had changed into an elaborate cream-colored chiffon dress that rustled as she moved. The dress seemed to change her personality too. Her energy became an impressive air of superiority. Her laugh, gestures, and claims grew increasingly exaggerated and artificial. As she made herself more important, the smoky little room seemed to shrink around her.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "hauteur",
+        "meaning": "An unfriendly attitude of superiority."
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "modern": "“Most of these people always cheat you,” Myrtle loudly told Catherine in an artificial voice. “They only care about money. A woman treated my feet here last week. From her bill, you would think she'd removed my appendix.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 58,
+    "modern": "“What was the name of the woman?” asked Mrs. McKee.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 59,
+    "modern": "“Mrs. Eberhardt. She goes around looking at people’s feet in their own homes.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 60,
+    "modern": "“I like your dress,” remarked Mrs. McKee, “I think it’s adorable.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 61,
+    "modern": "Myrtle raised an eyebrow contemptuously, refusing to accept the compliment.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": [
+      {
+        "term": "disdain",
+        "meaning": "A feeling that someone or something is unworthy of respect."
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "modern": "“It’s just a crazy old thing,” she said. “I just slip it on sometimes when I don’t care what I look like.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 63,
+    "modern": "“But you look wonderful in it,” Mrs. McKee continued. “If Chester could photograph you in that pose, he could make something good.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 64,
+    "modern": "We silently studied Myrtle as she moved her hair away from her eyes and smiled brightly. McKee tilted his head, watched her closely, and slowly moved a hand in front of his face.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 65,
+    "modern": "“I'd change the lighting,” he said eventually. “It would show the shape of the face better. I'd also arrange all the hair at the back.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 66,
+    "modern": "“I wouldn’t think of changing the light,” cried Mrs. McKee. “I think it’s—”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 67,
+    "modern": "McKee hushed his wife and we looked at Myrtle again. Tom yawned loudly and stood up.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 68,
+    "modern": "“You McKees have something to drink,” he said. “Get some more ice and mineral water, Myrtle, before everybody goes to sleep.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 69,
+    "modern": "“I told that boy to bring ice.” Myrtle raised her eyebrows as if the working classes were hopelessly lazy. “These people! You have to remind them constantly.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 70,
+    "modern": "She laughed at me for no particular reason, went dramatically over to kiss the dog, and swept into the kitchen as if many chefs awaited her instructions.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 71,
+    "modern": "“I’ve done some nice things out on Long Island,” asserted Mr. McKee.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 72,
+    "modern": "Tom looked at him blankly.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 73,
+    "modern": "“Two of them we have framed downstairs.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 74,
+    "modern": "“Two what?” demanded Tom.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 75,
+    "modern": "“Two studies. One of them I call Montauk Point—The Gulls, and the other I call Montauk Point—The Sea.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 76,
+    "modern": "The sister Catherine sat down beside me on the couch.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 77,
+    "modern": "“Do you live down on Long Island, too?” she inquired.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 78,
+    "modern": "“I live at West Egg.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 79,
+    "modern": "“Really? I was down there at a party about a month ago. At a man named Gatsby’s. Do you know him?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 80,
+    "modern": "“I live next door to him.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 81,
+    "modern": "“People say Gatsby is a nephew or cousin of Kaiser Wilhelm. That's supposed to explain his money.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 82,
+    "modern": "“Really?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 83,
+    "modern": "She nodded.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 84,
+    "modern": "“He frightens me. I wouldn't want him to discover anything he could use against me.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 85,
+    "modern": "Mrs. McKee interrupted this fascinating gossip about my neighbor by pointing at Catherine.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 86,
+    "modern": "“Chester, you could make something of her,” she said. McKee only nodded without interest and turned to Tom.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 87,
+    "modern": "“I'd like more photographic work on Long Island, if I could meet the right people. I only need someone to give me a start.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 88,
+    "modern": "Tom laughed loudly as Myrtle came in carrying a tray. “Ask Myrtle. She'll write you an introduction, won't you?”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 89,
+    "modern": "“Do what?” she asked, startled.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 90,
+    "modern": "“You can introduce McKee to your husband so he can photograph him.” Tom silently tried out a title. “‘George B. Wilson at the Gasoline Pump,’ or something.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 91,
+    "modern": "Catherine leaned close to me and whispered in my ear:",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 92,
+    "modern": "“Neither of them can stand the person they’re married to.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 93,
+    "modern": "“Can’t they?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 94,
+    "modern": "“They can't stand their spouses,” Catherine repeated, looking at Myrtle and Tom. “Why stay with someone you can't stand? I'd divorce and marry the other person immediately.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 95,
+    "modern": "“Doesn’t she like Wilson either?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 96,
+    "modern": "Myrtle overheard, and answered with unexpected violence and filthy language.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 97,
+    "modern": "“You see!” Catherine said triumphantly, lowering her voice. “His wife is really the obstacle. She's Catholic, and Catholics don't believe in divorce.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 98,
+    "modern": "Daisy was not Catholic. The carefully developed lie shocked me a little.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 99,
+    "modern": "“After they marry, they'll live in the West until the gossip dies down,” Catherine said.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 100,
+    "modern": "“It’d be more discreet to go to Europe.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 101,
+    "modern": "“Oh, do you like Europe?” she exclaimed surprisingly. “I just got back from Monte Carlo.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 102,
+    "modern": "“Really.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 103,
+    "modern": "“Just last year. I went over there with another girl.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 104,
+    "modern": "“Stay long?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 105,
+    "modern": "“Just Monte Carlo and back, through Marseilles. We started with over twelve hundred dollars, but lost it all in the private gambling rooms in two days. Getting home was a nightmare. I hated that town!”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 106,
+    "modern": "For a moment the late-afternoon window filled with Mediterranean blue, rich as honey. Then Mrs. McKee's sharp voice pulled my attention indoors again.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 107,
+    "modern": "“I nearly made a mistake too,” she announced. “I almost married a Jewish man who had pursued me for years. I thought he was beneath me, and everyone agreed. If I hadn't met Chester, I would certainly have married him.”",
+    "adaptation": "simplified",
+    "notes": [
+      {
+        "kind": "context",
+        "text": "Mrs. McKee uses an antisemitic slur in the original. The plain-English wording identifies its target without endorsing her prejudice."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": 108,
+    "modern": "“Yes, but listen,” said Myrtle Wilson, nodding her head up and down, “at least you didn’t marry him.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 109,
+    "modern": "“I know I didn’t.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 110,
+    "modern": "“Well, I did marry him,” Myrtle replied ambiguously. “That is the difference between your situation and mine.”",
+    "adaptation": "simplified",
+    "notes": [
+      {
+        "kind": "reading",
+        "text": "Myrtle shifts from Mrs. McKee’s rejected suitor to her own marriage. Her wording is deliberately unclear; the men are not identified as the same person."
+      }
+    ],
+    "vocab": []
+  },
+  {
+    "id": 111,
+    "modern": "“Why did you, Myrtle?” demanded Catherine. “Nobody forced you to.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 112,
+    "modern": "Myrtle considered.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 113,
+    "modern": "“I married George because I thought he was a gentleman who knew about good family background,” Myrtle finally said. “But he wasn't good enough even to lick my shoe.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 114,
+    "modern": "“You were crazy about him for a while,” said Catherine.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 115,
+    "modern": "“In love with him?” Myrtle cried in disbelief. “Who says that? I never loved him any more than I love that man there.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 116,
+    "modern": "She suddenly pointed at me. Everyone looked accusingly at me, and I tried to show that I did not expect her affection.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 117,
+    "modern": "“Marrying him was my only madness. I knew immediately I'd made a mistake. He borrowed a good suit for the wedding without telling me. Its owner came to collect it when George was out. That was the first I'd heard about it. I gave it back, then lay down and cried loudly all afternoon.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 118,
+    "modern": "“She should leave him,” Catherine told me. “They've lived above that garage for eleven years. Tom is her first boyfriend outside the marriage.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 119,
+    "modern": "Everyone constantly wanted whisky from the second bottle except Catherine, who said she felt just as good without it. Tom sent the janitor for sandwiches large enough to make a meal. I wanted to walk toward the park in the soft evening light, but loud, wild arguments kept pulling me back into my chair. Our yellow windows must have suggested secret lives to people watching from the dark street. I could imagine myself watching them too. I was both inside and outside the scene, fascinated and disgusted by life's endless variety.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 120,
+    "modern": "Myrtle moved her chair close and, breathing warmly near me, began telling me how she first met Tom.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 121,
+    "modern": "“We sat in those facing train seats that nobody takes until last. I was going to New York to stay with my sister. He wore formal clothes and shiny shoes. I couldn't stop looking, but whenever he looked back I pretended to read the advertisement above him. At the station he stood so close that his white shirt pressed my arm. I said I'd call a policeman, but he knew I didn't mean it. I was so excited that getting into his taxi felt as ordinary as boarding the subway. I kept thinking that you can't live forever.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 122,
+    "modern": "She turned to Mrs. McKee and the room rang full of her artificial laughter.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 123,
+    "modern": "“You can have this dress when I'm finished with it,” she told Mrs. McKee. “I need another tomorrow. I must list everything: a massage, a hair treatment, a dog collar, one of those spring-operated ashtrays, and a wreath with black ribbon for Mother's grave that will last all summer. Otherwise I'll forget.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 124,
+    "modern": "It was nine, but when I looked at my watch again almost immediately it was ten. McKee slept with clenched fists, like someone posing as a man of action. I finally wiped away the dried shaving foam that had bothered me all afternoon.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 125,
+    "modern": "The little dog sat half-blind in the smoke on the table and occasionally whimpered. People disappeared, returned, made plans, and lost and found each other in the small room. Around midnight, Tom and Myrtle stood arguing passionately about whether she had the right to say Daisy's name.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 126,
+    "modern": "“Daisy! Daisy! Daisy!” shouted Mrs. Wilson. “I’ll say it whenever I want to! Daisy! Dai—”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 127,
+    "modern": "With one quick, skillful movement, Tom struck Myrtle with his open hand and broke her nose.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 128,
+    "modern": "Bloody towels lay on the bathroom floor. Women scolded above a long cry of pain. McKee woke, started toward the door, then turned to stare. His wife and Catherine stumbled among the furniture, scolding and trying to help. Myrtle lay on the sofa, bleeding heavily and trying to protect the embroidered Versailles pictures with a magazine. McKee continued out. I took my hat from the chandelier and followed.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 129,
+    "modern": "“Come to lunch some day,” he suggested, as we groaned down in the elevator.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 130,
+    "modern": "“Where?”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 131,
+    "modern": "“Anywhere.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 132,
+    "modern": "“Keep your hands off the lever,” snapped the elevator boy.",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 133,
+    "modern": "“Sorry,” McKee replied with dignity. “I didn't realize I was touching it.”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 134,
+    "modern": "“All right,” I agreed, “I’ll be glad to.”",
+    "adaptation": "already-clear",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 135,
+    "modern": "…Then I was beside his bed, and he was sitting up in his underwear, holding a large folder of photographs.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 136,
+    "modern": "“Beauty and the Beast… Loneliness… Old Grocery Horse… Brooklyn Bridge…”",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  },
+  {
+    "id": 137,
+    "modern": "Then I lay half asleep in the cold lower level of Pennsylvania Station, looking at the morning Tribune and waiting for the four o'clock train.",
+    "adaptation": "simplified",
+    "notes": [],
+    "vocab": []
+  }
+]

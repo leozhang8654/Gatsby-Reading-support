@@ -1,0 +1,610 @@
+[
+  {
+    "title": "Meet Nick, our narrator",
+    "description": "A father's advice, a move East, and a new beginning.",
+    "start": 1,
+    "end": 12,
+    "chapter": 1,
+    "scene": 1
+  },
+  {
+    "title": "Across the bay",
+    "description": "West Egg and East Egg; Nick visits Tom and Daisy.",
+    "start": 13,
+    "end": 25,
+    "chapter": 1,
+    "scene": 2
+  },
+  {
+    "title": "Inside the Buchanan home",
+    "description": "A breeze through the room; Daisy and Miss Baker appear.",
+    "start": 26,
+    "end": 50,
+    "chapter": 1,
+    "scene": 3
+  },
+  {
+    "title": "Before dinner",
+    "description": "A familiar name surfaces, and easy conversation turns uneasy.",
+    "start": 51,
+    "end": 73,
+    "chapter": 1,
+    "scene": 4
+  },
+  {
+    "title": "The interrupted dinner",
+    "description": "Tom shares his views, and a telephone disrupts the table.",
+    "start": 74,
+    "end": 108,
+    "chapter": 1,
+    "scene": 5
+  },
+  {
+    "title": "A conversation on the porch",
+    "description": "Daisy talks about her daughter; Nick questions her sincerity.",
+    "start": 109,
+    "end": 120,
+    "chapter": 1,
+    "scene": 6
+  },
+  {
+    "title": "Before saying goodnight",
+    "description": "Jordan, an engagement rumor, and Nick’s thoughts as he leaves.",
+    "start": 121,
+    "end": 150,
+    "chapter": 1,
+    "scene": 7
+  },
+  {
+    "title": "A green light across the water",
+    "description": "Back in West Egg, Nick notices his neighbor in the darkness.",
+    "start": 151,
+    "end": 152,
+    "chapter": 1,
+    "scene": 8
+  },
+  {
+    "chapter": 2,
+    "scene": 1,
+    "title": "The valley of ashes",
+    "description": "Chapter II · Original and plain English, paragraphs 1–6.",
+    "start": 153,
+    "end": 158
+  },
+  {
+    "chapter": 2,
+    "scene": 2,
+    "title": "Wilson's garage",
+    "description": "Chapter II · Original and plain English, paragraphs 7–28.",
+    "start": 159,
+    "end": 180
+  },
+  {
+    "chapter": 2,
+    "scene": 3,
+    "title": "A journey into New York",
+    "description": "Chapter II · Original and plain English, paragraphs 29–46.",
+    "start": 181,
+    "end": 198
+  },
+  {
+    "chapter": 2,
+    "scene": 4,
+    "title": "The apartment gathering",
+    "description": "Chapter II · Original and plain English, paragraphs 47–74.",
+    "start": 199,
+    "end": 226
+  },
+  {
+    "chapter": 2,
+    "scene": 5,
+    "title": "Rumors and unhappy marriages",
+    "description": "Chapter II · Original and plain English, paragraphs 75–118.",
+    "start": 227,
+    "end": 270
+  },
+  {
+    "chapter": 2,
+    "scene": 6,
+    "title": "Myrtle remembers; the party breaks apart",
+    "description": "Chapter II · Original and plain English, paragraphs 119–137.",
+    "start": 271,
+    "end": 289
+  },
+  {
+    "chapter": 3,
+    "scene": 1,
+    "title": "Inside Gatsby's parties",
+    "description": "Chapter III · Original and plain English, paragraphs 1–14.",
+    "start": 290,
+    "end": 303
+  },
+  {
+    "chapter": 3,
+    "scene": 2,
+    "title": "Nick meets Jordan",
+    "description": "Chapter III · Original and plain English, paragraphs 15–39.",
+    "start": 304,
+    "end": 328
+  },
+  {
+    "chapter": 3,
+    "scene": 3,
+    "title": "The library and the owl-eyed guest",
+    "description": "Chapter III · Original and plain English, paragraphs 40–55.",
+    "start": 329,
+    "end": 344
+  },
+  {
+    "chapter": 3,
+    "scene": 4,
+    "title": "A conversation with a stranger",
+    "description": "Chapter III · Original and plain English, paragraphs 56–90.",
+    "start": 345,
+    "end": 379
+  },
+  {
+    "chapter": 3,
+    "scene": 5,
+    "title": "Jordan is called away",
+    "description": "Chapter III · Original and plain English, paragraphs 91–100.",
+    "start": 380,
+    "end": 389
+  },
+  {
+    "chapter": 3,
+    "scene": 6,
+    "title": "The party winds down",
+    "description": "Chapter III · Original and plain English, paragraphs 101–121.",
+    "start": 390,
+    "end": 410
+  },
+  {
+    "chapter": 3,
+    "scene": 7,
+    "title": "A crash outside the gates",
+    "description": "Chapter III · Original and plain English, paragraphs 122–151.",
+    "start": 411,
+    "end": 440
+  },
+  {
+    "chapter": 3,
+    "scene": 8,
+    "title": "Nick's summer and Jordan's dishonesty",
+    "description": "Chapter III · Original and plain English, paragraphs 152–171.",
+    "start": 441,
+    "end": 460
+  },
+  {
+    "chapter": 4,
+    "scene": 1,
+    "title": "A list of summer guests",
+    "description": "Chapter IV · Original and plain English, paragraphs 1–14.",
+    "start": 461,
+    "end": 474
+  },
+  {
+    "chapter": 4,
+    "scene": 2,
+    "title": "Gatsby's account of his past",
+    "description": "Chapter IV · Original and plain English, paragraphs 15–42.",
+    "start": 475,
+    "end": 502
+  },
+  {
+    "chapter": 4,
+    "scene": 3,
+    "title": "On the road to Manhattan",
+    "description": "Chapter IV · Original and plain English, paragraphs 43–59.",
+    "start": 503,
+    "end": 519
+  },
+  {
+    "chapter": 4,
+    "scene": 4,
+    "title": "Lunch with Meyer Wolfshiem",
+    "description": "Chapter IV · Original and plain English, paragraphs 60–103.",
+    "start": 520,
+    "end": 563
+  },
+  {
+    "chapter": 4,
+    "scene": 5,
+    "title": "Business, rumors, and an awkward meeting",
+    "description": "Chapter IV · Original and plain English, paragraphs 104–128.",
+    "start": 564,
+    "end": 588
+  },
+  {
+    "chapter": 4,
+    "scene": 6,
+    "title": "Jordan remembers Daisy's past",
+    "description": "Chapter IV · Original and plain English, paragraphs 129–150.",
+    "start": 589,
+    "end": 610
+  },
+  {
+    "chapter": 4,
+    "scene": 7,
+    "title": "Gatsby's request; Nick and Jordan",
+    "description": "Chapter IV · Original and plain English, paragraphs 151–170.",
+    "start": 611,
+    "end": 630
+  },
+  {
+    "chapter": 5,
+    "scene": 1,
+    "title": "A favor and an offer",
+    "description": "Chapter V · Original and plain English, paragraphs 1–30.",
+    "start": 631,
+    "end": 660
+  },
+  {
+    "chapter": 5,
+    "scene": 2,
+    "title": "Waiting for Daisy",
+    "description": "Chapter V · Original and plain English, paragraphs 31–52.",
+    "start": 661,
+    "end": 682
+  },
+  {
+    "chapter": 5,
+    "scene": 3,
+    "title": "An awkward reunion",
+    "description": "Chapter V · Original and plain English, paragraphs 53–75.",
+    "start": 683,
+    "end": 705
+  },
+  {
+    "chapter": 5,
+    "scene": 4,
+    "title": "Leaving them alone",
+    "description": "Chapter V · Original and plain English, paragraphs 76–92.",
+    "start": 706,
+    "end": 722
+  },
+  {
+    "chapter": 5,
+    "scene": 5,
+    "title": "A tour of Gatsby's house",
+    "description": "Chapter V · Original and plain English, paragraphs 93–114.",
+    "start": 723,
+    "end": 744
+  },
+  {
+    "chapter": 5,
+    "scene": 6,
+    "title": "The green light and the photographs",
+    "description": "Chapter V · Original and plain English, paragraphs 115–133.",
+    "start": 745,
+    "end": 763
+  },
+  {
+    "chapter": 5,
+    "scene": 7,
+    "title": "Music and the limits of a dream",
+    "description": "Chapter V · Original and plain English, paragraphs 134–153.",
+    "start": 764,
+    "end": 783
+  },
+  {
+    "chapter": 6,
+    "scene": 1,
+    "title": "James Gatz and Dan Cody",
+    "description": "Chapter VI · Original and plain English, paragraphs 1–16.",
+    "start": 784,
+    "end": 799
+  },
+  {
+    "chapter": 6,
+    "scene": 2,
+    "title": "An unexpected visit",
+    "description": "Chapter VI · Original and plain English, paragraphs 17–43.",
+    "start": 800,
+    "end": 826
+  },
+  {
+    "chapter": 6,
+    "scene": 3,
+    "title": "An invitation without a welcome",
+    "description": "Chapter VI · Original and plain English, paragraphs 44–56.",
+    "start": 827,
+    "end": 839
+  },
+  {
+    "chapter": 6,
+    "scene": 4,
+    "title": "Daisy at Gatsby's party",
+    "description": "Chapter VI · Original and plain English, paragraphs 57–86.",
+    "start": 840,
+    "end": 869
+  },
+  {
+    "chapter": 6,
+    "scene": 5,
+    "title": "A different view of West Egg",
+    "description": "Chapter VI · Original and plain English, paragraphs 87–112.",
+    "start": 870,
+    "end": 895
+  },
+  {
+    "chapter": 6,
+    "scene": 6,
+    "title": "Can the past be repeated?",
+    "description": "Chapter VI · Original and plain English, paragraphs 113–135.",
+    "start": 896,
+    "end": 918
+  },
+  {
+    "chapter": 7,
+    "scene": 1,
+    "title": "The parties stop",
+    "description": "Chapter VII · Original and plain English, paragraphs 1–13.",
+    "start": 919,
+    "end": 931
+  },
+  {
+    "chapter": 7,
+    "scene": 2,
+    "title": "An afternoon of unbearable heat",
+    "description": "Chapter VII · Original and plain English, paragraphs 14–47.",
+    "start": 932,
+    "end": 965
+  },
+  {
+    "chapter": 7,
+    "scene": 3,
+    "title": "Daisy's daughter",
+    "description": "Chapter VII · Original and plain English, paragraphs 48–69.",
+    "start": 966,
+    "end": 987
+  },
+  {
+    "chapter": 7,
+    "scene": 4,
+    "title": "A glance that changes the afternoon",
+    "description": "Chapter VII · Original and plain English, paragraphs 70–93.",
+    "start": 988,
+    "end": 1011
+  },
+  {
+    "chapter": 7,
+    "scene": 5,
+    "title": "Changing cars",
+    "description": "Chapter VII · Original and plain English, paragraphs 94–129.",
+    "start": 1012,
+    "end": 1047
+  },
+  {
+    "chapter": 7,
+    "scene": 6,
+    "title": "A stop at the garage",
+    "description": "Chapter VII · Original and plain English, paragraphs 130–163.",
+    "start": 1048,
+    "end": 1081
+  },
+  {
+    "chapter": 7,
+    "scene": 7,
+    "title": "A room at the Plaza",
+    "description": "Chapter VII · Original and plain English, paragraphs 164–193.",
+    "start": 1082,
+    "end": 1111
+  },
+  {
+    "chapter": 7,
+    "scene": 8,
+    "title": "Old stories and new tensions",
+    "description": "Chapter VII · Original and plain English, paragraphs 194–217.",
+    "start": 1112,
+    "end": 1135
+  },
+  {
+    "chapter": 7,
+    "scene": 9,
+    "title": "Tom challenges Gatsby",
+    "description": "Chapter VII · Original and plain English, paragraphs 218–241.",
+    "start": 1136,
+    "end": 1159
+  },
+  {
+    "chapter": 7,
+    "scene": 10,
+    "title": "What Daisy can and cannot say",
+    "description": "Chapter VII · Original and plain English, paragraphs 242–274.",
+    "start": 1160,
+    "end": 1192
+  },
+  {
+    "chapter": 7,
+    "scene": 11,
+    "title": "Gatsby's business exposed",
+    "description": "Chapter VII · Original and plain English, paragraphs 275–297.",
+    "start": 1193,
+    "end": 1215
+  },
+  {
+    "chapter": 7,
+    "scene": 12,
+    "title": "The journey home; Michaelis's account",
+    "description": "Chapter VII · Original and plain English, paragraphs 298–319.",
+    "start": 1216,
+    "end": 1237
+  },
+  {
+    "chapter": 7,
+    "scene": 13,
+    "title": "A crowd outside the garage",
+    "description": "Chapter VII · Original and plain English, paragraphs 320–367.",
+    "start": 1238,
+    "end": 1285
+  },
+  {
+    "chapter": 7,
+    "scene": 14,
+    "title": "Nick returns to East Egg",
+    "description": "Chapter VII · Original and plain English, paragraphs 368–381.",
+    "start": 1286,
+    "end": 1299
+  },
+  {
+    "chapter": 7,
+    "scene": 15,
+    "title": "Who was driving?",
+    "description": "Chapter VII · Original and plain English, paragraphs 382–401.",
+    "start": 1300,
+    "end": 1319
+  },
+  {
+    "chapter": 7,
+    "scene": 16,
+    "title": "Watching the Buchanan house",
+    "description": "Chapter VII · Original and plain English, paragraphs 402–415.",
+    "start": 1320,
+    "end": 1333
+  },
+  {
+    "chapter": 8,
+    "scene": 1,
+    "title": "Gatsby's last morning",
+    "description": "Chapter VIII · Original and plain English, paragraphs 1–6.",
+    "start": 1334,
+    "end": 1339
+  },
+  {
+    "chapter": 8,
+    "scene": 2,
+    "title": "Louisville and the young Daisy",
+    "description": "Chapter VIII · Original and plain English, paragraphs 7–21.",
+    "start": 1340,
+    "end": 1354
+  },
+  {
+    "chapter": 8,
+    "scene": 3,
+    "title": "Waiting after the war",
+    "description": "Chapter VIII · Original and plain English, paragraphs 22–34.",
+    "start": 1355,
+    "end": 1367
+  },
+  {
+    "chapter": 8,
+    "scene": 4,
+    "title": "A goodbye before work",
+    "description": "Chapter VIII · Original and plain English, paragraphs 35–51.",
+    "start": 1368,
+    "end": 1384
+  },
+  {
+    "chapter": 8,
+    "scene": 5,
+    "title": "A telephone call with Jordan",
+    "description": "Chapter VIII · Original and plain English, paragraphs 52–64.",
+    "start": 1385,
+    "end": 1397
+  },
+  {
+    "chapter": 8,
+    "scene": 6,
+    "title": "Michaelis stays with Wilson",
+    "description": "Chapter VIII · Original and plain English, paragraphs 65–86.",
+    "start": 1398,
+    "end": 1419
+  },
+  {
+    "chapter": 8,
+    "scene": 7,
+    "title": "The eyes above the valley",
+    "description": "Chapter VIII · Original and plain English, paragraphs 87–101.",
+    "start": 1420,
+    "end": 1434
+  },
+  {
+    "chapter": 8,
+    "scene": 8,
+    "title": "Wilson's search and the silent pool",
+    "description": "Chapter VIII · Original and plain English, paragraphs 102–113.",
+    "start": 1435,
+    "end": 1446
+  },
+  {
+    "chapter": 9,
+    "scene": 1,
+    "title": "After the deaths",
+    "description": "Chapter IX · Original and plain English, paragraphs 1–12.",
+    "start": 1447,
+    "end": 1458
+  },
+  {
+    "chapter": 9,
+    "scene": 2,
+    "title": "Trying to find someone who will come",
+    "description": "Chapter IX · Original and plain English, paragraphs 13–26.",
+    "start": 1459,
+    "end": 1472
+  },
+  {
+    "chapter": 9,
+    "scene": 3,
+    "title": "A call from Chicago; Gatsby's father",
+    "description": "Chapter IX · Original and plain English, paragraphs 27–50.",
+    "start": 1473,
+    "end": 1496
+  },
+  {
+    "chapter": 9,
+    "scene": 4,
+    "title": "Invitations and excuses",
+    "description": "Chapter IX · Original and plain English, paragraphs 51–74.",
+    "start": 1497,
+    "end": 1520
+  },
+  {
+    "chapter": 9,
+    "scene": 5,
+    "title": "A visit to Wolfshiem",
+    "description": "Chapter IX · Original and plain English, paragraphs 75–103.",
+    "start": 1521,
+    "end": 1549
+  },
+  {
+    "chapter": 9,
+    "scene": 6,
+    "title": "A father's memories and a childhood schedule",
+    "description": "Chapter IX · Original and plain English, paragraphs 104–121.",
+    "start": 1550,
+    "end": 1567
+  },
+  {
+    "chapter": 9,
+    "scene": 7,
+    "title": "The funeral",
+    "description": "Chapter IX · Original and plain English, paragraphs 122–129.",
+    "start": 1568,
+    "end": 1575
+  },
+  {
+    "chapter": 9,
+    "scene": 8,
+    "title": "Going back West",
+    "description": "Chapter IX · Original and plain English, paragraphs 130–145.",
+    "start": 1576,
+    "end": 1591
+  },
+  {
+    "chapter": 9,
+    "scene": 9,
+    "title": "A final encounter with Tom",
+    "description": "Chapter IX · Original and plain English, paragraphs 146–156.",
+    "start": 1592,
+    "end": 1602
+  },
+  {
+    "chapter": 9,
+    "scene": 10,
+    "title": "The beach, the green light, and the past",
+    "description": "Chapter IX · Original and plain English, paragraphs 157–163.",
+    "start": 1603,
+    "end": 1609
+  }
+]

@@ -2,62 +2,82 @@
 
 Read closely. Connect the whole story.
 
-[Open the reading companion](https://leozhang8654.github.io/gatsby-chapter-one/) · [Open the practice library](https://leozhang8654.github.io/gatsby-chapter-one/#quiz)
+[Read the complete novel](https://leozhang8654.github.io/gatsby-chapter-one/) · [Explore character relationships](https://leozhang8654.github.io/gatsby-chapter-one/#review) · [Choose your practice](https://leozhang8654.github.io/gatsby-chapter-one/#quiz)
 
-An all-English companion to *The Great Gatsby*: a complete paragraph-aligned reader for **Chapter I**, plus **126 evidence-based practice questions across all nine chapters**.
+An all-English companion to *The Great Gatsby*: **all nine chapters, 1,609 aligned original and plain-English paragraphs, a whole-book relationship map, and 126 practice questions**.
 
-![The practice library with chapter sets and comprehensive review](docs/screenshots/practice-library.png)
+![The whole-book character relationship map](docs/screenshots/relationships.png)
+
+## Read any chapter
+
+Choose from nine chapter cards on the reading page, the sidebar chapter selector, or the selector above the reader. Every chapter has a continuous set of scenes, original text, a paragraph-aligned reading aid, and a direct link to its practice set.
+
+| Chapter | Paragraphs | Scenes |
+| --- | ---: | ---: |
+| I | 152 | 8 |
+| II | 137 | 6 |
+| III | 171 | 8 |
+| IV | 170 | 7 |
+| V | 153 | 7 |
+| VI | 135 | 6 |
+| VII | 415 | 16 |
+| VIII | 113 | 8 |
+| IX | 163 | 10 |
+
+Switch between side-by-side, original-only, and plain-English-only layouts. On phones, the original appears above its adaptation. Poems, songs, letters, italics, and Gatsby’s childhood schedule are retained in the original; the schedule also has a plain-English counterpart. Short passages that are already clear retain the original wording and are explicitly labeled.
+
+Search now covers the **whole book**, both English versions, notes, and vocabulary. Results and bookmarks display chapter-local paragraph references. Reading progress tracks the whole novel and the selected chapter. The glossary offers **342 source-checked definitions**, including selected terms from every chapter. Save words, open their context, and hide meanings to practise recall.
+
+The first chapter’s original text, adaptations, definitions, paragraph IDs, and eight scene positions remain compatible with the earlier edition. Existing bookmarks, saved words, reading settings, and progress remain valid. Other chapters have unique internal IDs, so identical local paragraph numbers never collide.
+
+A readable [complete original edition without JavaScript](https://leozhang8654.github.io/gatsby-chapter-one/book-original.html) is also included. Chapter links such as `#chapter/9/110` open a particular paragraph in the parallel reader; existing `#read/…` links still work.
+
+![All nine chapters are available in the reader](docs/screenshots/reading-tools.png)
+
+## Follow the whole-book relationships
+
+The **Relationships** tab covers 16 major and supporting characters and 23 connections. Select a name on the map, a main-character button, or the character menu. Explore everyone or filter by:
+
+- Family & marriage
+- Romance & affairs
+- Friends & social ties
+- Business & mentorship
+- Conflict & consequences
+
+The colored map highlights the selected connections. Cards explain each relationship and provide original-text evidence with neighboring paragraphs. Open a passage directly in the parallel reader. On small screens, swipe the map sideways; the menus and relationship cards provide the same information without requiring map interaction.
+
+Descriptions distinguish acquaintances from close friends, financial associations from proven criminal claims, and consequences from personal relationships. Rumors and accounts are attributed to their speakers. The guide prominently identifies **whole-book spoilers**, including the ending.
+
+The five original Chapter I clues and three short written-response exercises remain available below the relationship guide.
 
 ## Choose your practice
 
-The **Practice** tab opens four clearly labeled collections. The chapter sidebar becomes a nine-chapter practice directory while you are practicing.
+The **Practice** tab has four clearly labeled collections and a nine-chapter sidebar directory.
 
-| Collection | What is included |
+| Collection | Included |
 | --- | --- |
-| **By chapter** | Chapter I: 18 questions. Chapters II–IX: 12 questions each. Each chapter set uses evidence from that chapter only. |
+| **By chapter** | Chapter I: 18 questions. Chapters II–IX: 12 each. Each set uses only evidence from its own chapter. |
 | **Comprehensive** | All 126 questions; 12 whole-book connection questions; or a fresh 20-question mixed review. |
 | **By skill** | Plot & close reading; characters & relationships; setting & chronology; vocabulary & language; themes & symbolism; evidence & narration. |
-| **Missed questions** | Questions whose most recent answer was incorrect. Correct an answer to remove it from this collection. |
+| **Missed questions** | Questions whose latest answer was incorrect. Correct an answer to remove it from this collection. |
 
-The mixed review selects two questions from each of the nine chapters and two cross-chapter questions. Starting a new mixed round draws a new selection without repeating questions within the round.
+Mixed review selects two questions per chapter and two synthesis questions without repeats within the round. Every set saves its own answers and position. Starting a new round replaces only that set’s round. Checking an answer reveals an explanation and original evidence. Evidence can open in the parallel reader without changing the saved question.
 
-Each set has its own saved answers and position. You can switch chapters or skills, refresh, and resume independently. Starting a new round replaces only that set's current round. Original round results remain separate from later corrections in missed-question practice.
+Chapter practice stays within its chapter; comprehensive and skill sets include later plot details. Questions are study aids, not a teacher’s actual test.
 
-After checking an answer, read its English explanation and open the cited original passage in a dialog, with surrounding paragraphs for context. Closing it returns to the same question. You can also open that chapter directly at Project Gutenberg.
-
-Chapter practice stays within its selected chapter. Comprehensive and skill sets cover the whole novel and include later plot details. The parallel reader and character guide continue to cover Chapter I.
-
-## Read and collect
-
-| Tool | What you can do |
-| --- | --- |
-| **Read** | Compare all 152 original Chapter I paragraphs with plain English across 8 scenes. Switch to either text on its own. |
-| **Characters & clues** | Meet 5 Chapter I characters, explore 5 clues, and try 3 written responses with sample answers. |
-| **Vocabulary** | Browse and search 284 Chapter I word entries, save useful words, and hide meanings to practice recall. |
-| **Bookmarks & progress** | Save passages, return to them from My bookmarks, and mark completed reading scenes. |
-| **Search** | Search the original Chapter I, adaptation, notes, and definitions. Select Search or press `/`. |
-| **Reading settings** | Toggle English notes, choose one of three text sizes, and switch between light and dark themes. |
-
-Select **Start reading** or **Continue reading**. Tap highlighted words for an English definition and original context; **Save paragraph** bookmarks a passage. On phones, each original paragraph appears above its adaptation, and **Contents** opens the current reading or practice directory.
-
-Reading position, finished scenes, layout, notes, text size, theme, bookmarks, vocabulary, and practice answers stay in the current browser. Previous-edition reading records remain compatible, and saved Chapter I quiz answers migrate into the Chapter I practice set.
-
-![The Chapter I reader and visible study tools](docs/screenshots/reading-tools.png)
+![The categorized practice library](docs/screenshots/practice-library.png)
 
 ## Content and sources
 
-- Chapter I reader: 8 continuous scenes, 152 complete original paragraphs, 152 aligned plain-English adaptations, 82 English notes, and 284 vocabulary entries.
-- Practice: 114 chapter questions and 12 cross-chapter synthesis questions, all with four choices, English hints and explanations, a skill category, and original-text references.
-- Original: F. Scott Fitzgerald, *The Great Gatsby* (1925), [Project Gutenberg eBook #64317](https://www.gutenberg.org/ebooks/64317), source update dated 2025-01-26. The Chapter I reader was retrieved on 2026-10-24; the nine-chapter evidence source was retrieved on 2026-10-26.
-- Transcription by Alex Cabal for Standard Ebooks, based on Project Gutenberg Australia's transcription. The source notice is included in `dist/source-license.txt`.
-- The AI-assisted plain-English adaptation is a reading aid, not an original quotation, a word-for-word translation, or a plot summary. Original Chapter I wording, punctuation, italics, and adaptations are unchanged by the practice expansion.
-- English notes distinguish language explanations, background context, and literary interpretations. The Chapter I reader and guide do not reveal later chapters. The practice library identifies whole-book collections explicitly.
-- Original-source paragraph numbers are local to each chapter and are not printed page numbers. Decorative breaks and non-paragraph layout elements are excluded from numbering.
-- Practice questions are original study aids, not a teacher's actual test. Interpretations are presented as text-supported readings, and claims or rumors are attributed to their speakers.
+The original novel is F. Scott Fitzgerald’s *The Great Gatsby* (1925), [Project Gutenberg eBook #64317](https://www.gutenberg.org/ebooks/64317), source update 2025-01-26. Chapter I was retrieved on 2026-10-24; the full source was retrieved on 2026-10-26. Transcription by Alex Cabal for Standard Ebooks, based on Project Gutenberg Australia’s transcription. See `dist/source-license.txt`.
+
+The AI-assisted plain-English text is a paragraph-level reading aid, not an original quotation or word-for-word translation. It simplifies difficult passages, retaining original short passages where already clear. English notes identify language, context, and interpretations. The adaptation is not a substitute for checking Fitzgerald’s wording.
+
+Paragraph numbers restart in each chapter and are not printed page numbers. Decorative separators do not receive paragraph numbers. The Chapter IX schedule is retained as a separate table after paragraph 110, preserving all existing question references. Original text is public domain in the USA; classroom editions can differ in punctuation and paragraph breaks.
 
 ## Run locally
 
-This is a static website with no front-end framework or third-party runtime dependencies. Requires Python 3 and Node.js 20 or later. No npm dependency installation is needed.
+Static HTML, CSS, and JavaScript with no third-party runtime dependencies. Requires Python 3 and Node.js 20 or later. No dependency installation is needed.
 
 ```sh
 npm run build
@@ -65,34 +85,37 @@ npm test
 npm start
 ```
 
-Open [the local site](http://127.0.0.1:4173/). You can also open `dist/index.html` directly; a local server gives more consistent browser storage.
+Open [the local site](http://127.0.0.1:4173/).
 
 | File | Purpose |
 | --- | --- |
-| `data/chapter-one.json` | Original Chapter I, adaptations, English notes, and definitions |
-| `data/sections.json` | The eight Chapter I reading scenes |
-| `data/study.json` | Chapter I characters, clues, written responses, and the preserved original 18 questions |
-| `data/practice.json` | Nine chapter descriptions, six skills, and 108 additional questions |
-| `data/book-source.json` | Imported original paragraphs for all nine chapters and source checksums |
-| `data/source.json` | Reader edition, version, and original Chapter I checksum |
-| `scripts/import_book.py` | Import the established Gutenberg HTML edition, checking that Chapter I still matches |
-| `scripts/build.py` | Validate sources and questions; generate reading and practice bundles |
-| `dist/practice.js` | Practice selection, scoring, saved-state validation, and migration |
-| `dist/practice-ui.js` | Practice library, independently saved sets, feedback, and evidence dialogs |
-| `dist/` | The complete site, ready for static hosting |
+| `data/chapter-one.json` | Preserved Chapter I original, adaptation, notes, and definitions |
+| `data/reader-adaptations/chapter-*.json` | Aligned reading aids and selected definitions for Chapters II–IX |
+| `data/reading-sections.json` | Continuous reading scenes across all nine chapters |
+| `data/relationships.json` | People, relationship categories, connections, and evidence |
+| `data/book-source.json` | Full original, sanitized source formatting, table, and checksums |
+| `data/study.json` | Preserved Chapter I clues, written responses, and 18 original questions |
+| `data/practice.json` | Chapter descriptions, six skills, and 108 additional questions |
+| `data/source.json` | Version and source checksums |
+| `scripts/import_book.py` | Import the established Gutenberg HTML source |
+| `scripts/build.py` | Validate data and generate browser bundles and original editions |
+| `dist/relationships.js` | Interactive map, character focus, category filters, and evidence cards |
+| `dist/practice.js` | Question selection, scoring, saved-state validation, and migration |
+| `dist/practice-ui.js` | Practice library, feedback, and shared evidence dialog |
+| `dist/` | Complete site ready for static hosting |
 
-After editing data, rebuild and commit both source and generated files. The build checks every evidence reference, the full-book paragraph checksum, chapter-only question boundaries, and the unchanged original Chapter I checksum. Updating an original-source edition requires reviewing the text differences before changing checksums.
+After editing source data, rebuild and commit generated files too. The build verifies all 1,609 paragraphs, aligned adaptations, continuous scenes, exact source checksums, source HTML wording, vocabulary occurrences, and evidence references. The original Chapter I checksum is independently retained.
 
 ## Publish and verify
 
-Pushing `main` triggers GitHub Actions to rebuild, check JavaScript syntax, run tests, compare all generated bundles with committed files, and publish that exact commit to GitHub Pages. Pages must use GitHub Actions as its publishing source.
+A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 21 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
 
-The 18 automated tests cover source integrity, evidence, all chapter and skill scopes, comprehensive review, balanced mixed sampling, scoring, independent progress, corrupted state, previous-edition migration, English content, reading search, and vocabulary compatibility.
+Tests cover complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
 
-Browser checks cover a full chapter round, incorrect-answer feedback, source dialogs, refresh continuation, targeted missed-question correction, independent chapter progress, chapter navigation, comprehensive and skill entries, mixed-review continuation, and responsive layouts. See [practice verification](docs/validation/practice-library.md).
+Browser checks cover all nine reading selectors, the last paragraph, the schedule, five relationship filters, map selection, evidence-to-reader navigation, cross-chapter bookmarks after refresh, whole-book search, corresponding chapter practice, and widths of 320, 390, 768, and 1024 pixels. See [full-novel verification](docs/validation/full-novel.md) and [practice verification](docs/validation/practice-library.md).
 
 ## Privacy and license
 
-Study records stay in browser localStorage. They are not uploaded or synchronized across browsers. There are no accounts, analytics, or online AI calls. Google Fonts supplies typefaces with system-font fallbacks; the hosting platform processes normal web requests.
+Study records stay in this browser’s localStorage and are not uploaded or synchronized. No accounts, analytics, or online AI calls. Google Fonts supplies typefaces with system-font fallbacks; hosting processes normal web requests.
 
-Website code and newly created supporting content use the MIT license. See the source notice for the original novel and transcription. The MIT license does not claim exclusive rights to the public-domain original.
+Code and new supporting content use the MIT license. See the source notice for the public-domain original and transcription. The MIT license does not claim exclusive rights to the novel.

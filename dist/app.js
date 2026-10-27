@@ -24,19 +24,34 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('visible'), 2600);
   }
   function evidence(ids) {
-    return ids.map(id => typeof id === 'number' ? `<button class="evidence-link" data-evidence="${id}">View passage §${pad(id)} ↗</button>` : `<button class="evidence-link" data-source-chapter="${id.chapter}" data-source-paragraph="${id.paragraph}">Chapter ${D.practice.chapters.find(c=>c.number===id.chapter).roman} · §${pad(id.paragraph)} ↗</button>`).join('');
+    return ids.map(id => typeof id === 'number' ? `<button class="evidence-link" data-evidence="${id}">${refLabel(D.paragraphs[id-1])} ↗</button>` : `<button class="evidence-link" data-source-chapter="${id.chapter}" data-source-paragraph="${id.paragraph}">Chapter ${D.practice.chapters.find(c=>c.number===id.chapter).roman} · §${pad(id.paragraph)} ↗</button>`).join('');
   }
   function intro(eyebrow, title, subtitle) {
     return `<div class="view-intro"><p class="eyebrow">${eyebrow}</p><h1>${title}</h1><p class="view-subtitle">${subtitle}</p></div>`;
   }
   function bookmarkIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg>'; }
+  function chapterOf(p) { return D.chapters[p.chapter-1]; }
+  function refLabel(p) { return `Chapter ${chapterOf(p).roman} · §${pad(p.localId)}`; }
+  function chapterOptions(current) { return D.chapters.map(c=>`<option value="${c.number}" ${c.number===current?'selected':''}>Chapter ${c.roman} · ${escape(c.title)}</option>`).join(''); }
+  function renderChapters() {
+    const current=D.sections[state.section].chapter;
+    $('#chapter-grid').innerHTML=D.chapters.map(c=>`<button class="chapter-card" data-chapter="${c.number}" aria-current="${c.number===current}"><b>${c.roman}</b><span>Chapter ${c.roman}<small>${escape(c.title)}</small><small>${c.end-c.start+1} paragraphs · ${c.lastSection-c.firstSection+1} scenes →</small></span></button>`).join('');
+    $('#chapter-select').innerHTML=chapterOptions(current);
+    $('#reader-chapter-select').innerHTML=chapterOptions(current);
+    const c=D.chapters[current-1],read=C.completedParagraphs(state.completed.filter(i=>D.sections[i].chapter===current),D.sections);
+    $('#current-chapter-progress').textContent=`${read} / ${c.end-c.start+1} paragraphs marked read in Chapter ${c.roman}`;
+  }
   function renderSidebar() {
-    $('#scene-nav').innerHTML = D.sections.map((s, i) => `<button class="scene-button ${state.view === 'read' && state.section === i ? 'active' : ''}" data-section="${i}" ${state.view === 'read' && state.section === i ? 'aria-current="location"' : ''}><span class="scene-number">${String(i+1).padStart(2,'0')}</span><span class="scene-name">${escape(s.title)}</span><span class="scene-status" aria-label="${state.completed.includes(i) ? 'Read' : 'Not marked as read'}">${state.completed.includes(i) ? '✓' : '·'}</span></button>`).join('');
+    const chapter=D.sections[state.section].chapter, chapterSections=D.sections.map((scene,i)=>({scene,i})).filter(({scene})=>scene.chapter===chapter);
+    $('#scene-nav').innerHTML = chapterSections.map(({scene:s,i}) => `<button class="scene-button ${state.view === 'read' && state.section === i ? 'active' : ''}" data-section="${i}" ${state.view === 'read' && state.section === i ? 'aria-current="location"' : ''}><span class="scene-number">${String(s.scene).padStart(2,'0')}</span><span class="scene-name">${escape(s.title)}</span><span class="scene-status" aria-label="${state.completed.includes(i) ? 'Read' : 'Not marked as read'}">${state.completed.includes(i) ? '✓' : '·'}</span></button>`).join('');
+    $('#scene-nav').setAttribute('aria-label',`Chapter ${D.chapters[chapter-1].roman} scenes`);
+    renderChapters();
     const isPractice=state.view==='quiz';
     $('#scene-nav').hidden=isPractice;
     $('#practice-nav').hidden=!isPractice;
-    $('#sidebar-scope').textContent=isPractice?'PRACTICE · ALL CHAPTERS':'CHAPTER 01';
-    $('#sidebar-scope-count').textContent=isPractice?'126 questions':'8 scenes';
+    $('#sidebar-scope').textContent=isPractice?'PRACTICE · ALL CHAPTERS':`CHAPTER ${D.chapters[chapter-1].roman}`;
+    $('#sidebar-chapter-picker').hidden=isPractice;
+    $('#sidebar-scope-count').textContent=isPractice?'126 questions':`${chapterSections.length} scenes`;
     if(isPractice){
       const current=practice.activeSetId();
       $('#practice-nav').innerHTML=D.practice.chapters.map(c=>`<button class="scene-button ${current===`chapter-${c.number}`?'active':''}" data-practice-open="chapter-${c.number}" ${current===`chapter-${c.number}`?'aria-current="location"':''}><span class="scene-number">${String(c.number).padStart(2,'0')}</span><span class="scene-name">Chapter ${c.roman}</span><span class="scene-status">${D.practice.questions.filter(q=>q.chapter===c.number).length}</span></button>`).join('');
@@ -46,7 +61,7 @@
     $('#reading-progress').max=total;
     $('#reading-progress').value=read;
     $('#reading-progress').setAttribute('aria-label',isPractice?'Unique practice questions answered':'Paragraphs marked as read');
-    $('#progress-heading').textContent=isPractice?'Practice coverage':'Chapter progress';
+    $('#progress-heading').textContent=isPractice?'Practice coverage':'Whole-book progress';
     $('#progress-label').textContent=`${Math.round(read/total*100)}%`;
     $('#progress-detail').textContent=isPractice?`${read} of ${total} unique questions answered · Saved in this browser`:read?`${read} of ${total} paragraphs marked read · Saved in this browser`:'Finish a scene, then select “Mark read & continue.”';
     $('#bookmark-count').textContent = state.bookmarks.length;
@@ -93,22 +108,24 @@
     $$('[data-bookmark]').forEach(b=>{
       const id=Number(b.dataset.bookmark), saved=state.bookmarks.includes(id);
       b.setAttribute('aria-pressed',String(saved));
-      b.setAttribute('aria-label',`${saved?'Remove bookmark for':'Bookmark'} paragraph ${id}`);
+      b.setAttribute('aria-label',`${saved?'Remove bookmark for':'Bookmark'} ${refLabel(D.paragraphs[id-1])}`);
       $('.bookmark-label',b).textContent=saved?'Saved':'Save paragraph';
     });
   }
   function renderReader() {
-    const s = D.sections[state.section];
-    $('#section-eyebrow').textContent = `SCENE ${String(state.section+1).padStart(2,'0')} / ${String(D.sections.length).padStart(2,'0')} · §${pad(s.start)}—${pad(s.end)}`;
+    const s = D.sections[state.section], chapter=D.chapters[s.chapter-1];
+    $('#section-eyebrow').textContent = `CHAPTER ${chapter.roman} · SCENE ${s.scene} / ${chapter.lastSection-chapter.firstSection+1} · §${pad(s.start-chapter.start+1)}—${pad(s.end-chapter.start+1)}`;
     $('#section-title').textContent = s.title;
     $('#section-description').textContent = s.description;
-    $('#section-folio').textContent = String(state.section+1).padStart(2,'0');
+    $('#section-folio').textContent = String(s.scene).padStart(2,'0');
     const names = {language:'Language',reading:'Reading',context:'Context'};
-    $('#paragraphs').innerHTML = D.paragraphs.filter(p => p.id >= s.start && p.id <= s.end).map(p => `<article class="paragraph-pair" id="p${p.id}" data-pair="${p.id}" aria-label="Paragraph ${p.id}, original and plain English"><div class="passage passage-original"><div class="passage-heading"><span class="para-ref">§ ${pad(p.id)}</span><span class="mobile-column-label">ORIGINAL</span><button class="bookmark-button original-bookmark" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} paragraph ${p.id}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div><p class="text" lang="en">${originalMarkup(p)}</p>${p.notes.length ? `<div class="note-list original-notes">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div><div class="passage passage-modern"><div class="passage-heading"><span class="para-ref">§ ${pad(p.id)}</span><button class="bookmark-button" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} paragraph ${p.id}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div><p class="text" lang="en">${escape(p.modern)}</p>${p.notes.length ? `<div class="note-list">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div></article>`).join('');
+    $('#paragraphs').innerHTML = D.paragraphs.filter(p => p.id >= s.start && p.id <= s.end).map(p => `<article class="paragraph-pair" id="p${p.id}" data-pair="${p.id}" aria-label="${refLabel(p)}, original and plain English"><div class="passage passage-original"><div class="passage-heading"><span class="para-ref">§ ${pad(p.localId)}</span><span class="mobile-column-label">ORIGINAL</span><button class="bookmark-button original-bookmark" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div><p class="text" lang="en">${originalMarkup(p)}</p>${p.notes.length ? `<div class="note-list original-notes">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div><div class="passage passage-modern"><div class="passage-heading"><span class="para-ref">§ ${pad(p.localId)}</span><button class="bookmark-button" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div><p class="text" lang="en">${escape(p.modern)}</p>${p.adaptation==='already-clear'?'<p class="clear-wording">Original wording is already clear.</p>':''}${p.notes.length ? `<div class="note-list">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div></article>${scheduleAfter(p)}`).join('');
     const done = state.completed.includes(state.section);
     $('#section-end-copy').textContent = done ? 'Scene complete. Revisit it any time.' : `${s.end-s.start+1} paragraphs in this scene. Finished reading? Save your progress below.`;
     $('#prev-section').disabled = state.section === 0;
     $('#complete-section').textContent = state.section === D.sections.length-1 ? 'Mark read & take the quiz →' : `${done ? 'Continue to next scene' : 'Mark read & continue'} →`;
+    $('#chapter-practice').dataset.chapterPractice=chapter.number;
+    $('#chapter-practice').textContent=`Practice Chapter ${chapter.roman} →`;
     syncSettings();
     observer?.disconnect();
     if ('IntersectionObserver' in window) {
@@ -116,12 +133,19 @@
         const entry = entries.filter(e => e.isIntersecting).sort((a,b) => a.boundingClientRect.top-b.boundingClientRect.top)[0];
         if (entry && state.view === 'read') { state.lastParagraph = Number(entry.target.dataset.pair); clearTimeout(saveTimer); saveTimer = setTimeout(save, 300); }
       }, {rootMargin:'-100px 0px -55% 0px',threshold:0});
-      $$('.paragraph-pair').forEach(el => observer.observe(el));
+      $$('.paragraph-pair[data-pair]').forEach(el => observer.observe(el));
     }
   }
+  function scheduleAfter(p) {
+    const block=chapterOf(p).blocks.find(b=>b.after===p.localId);
+    if(!block)return '';
+    const modern=[['Get out of bed','6:00','a.m.'],['Exercise with dumbbells; practise climbing walls','6:15–6:30','a.m.'],['Study electricity and other subjects','7:15–8:15','a.m.'],['Work','8:30 a.m.–4:30 p.m.',''],['Play baseball and other sports','4:30–5:00','p.m.'],['Practise speaking clearly and carrying myself confidently','5:00–6:00','p.m.'],['Study inventions that people need','7:00–9:00','p.m.']];
+    const table=(rows,title)=>`<table class="source-table"><caption>${title}</caption><tbody>${rows.map(row=>`<tr>${row.map(cell=>`<td>${escape(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    return `<article class="paragraph-pair schedule-pair" aria-label="Gatsby's childhood schedule"><div class="passage passage-original">${table(block.rows,'Original schedule · after §110')}</div><div class="passage passage-modern">${table(modern,'The schedule in plain English')}</div></article>`;
+  }
   function renderReview() {
-    $('#review-view').innerHTML = intro('THE CAST & THE CLUES · CHAPTER 01','Keep the story straight.','Meet the people, follow the clues, and check every observation against the original text.')+
-      `<div class="intro-banner"><span>Meet the characters before reading. Save the plot clues for after Chapter I.</span><span class="tiny-pill">Chapter I only</span></div><div class="card-grid">${D.characters.map((c,i) => `<article class="study-card"><span class="character-number">0${i+1} / THE CHARACTERS</span><h2 lang="en">${escape(c.name)}</h2><div class="character-role">${escape(c.role)}</div><p>${escape(c.description)}</p>${evidence(c.evidence)}</article>`).join('')}</div><section class="study-section"><h2>Five clues to bring to class</h2><div class="clue-list">${D.clues.map((c,i)=>`<article class="clue-card"><span class="clue-number">0${i+1}</span><div><h3>${escape(c.title)}</h3><p>${escape(c.text)}</p>${evidence(c.evidence)}</div></article>`).join('')}</div></section><section class="study-section"><h2>Practice a short written answer</h2><p class="muted" style="margin-bottom:16px">Think first, then expand a question for a sample answer. Your wording can differ; support it with evidence.</p>${D.shortAnswers.map(s=>`<details class="short-answer"><summary lang="en">${escape(s.question)}</summary><p class="sample" lang="en">${escape(s.sample)}</p><p>${escape(s.explanation)}</p>${evidence(s.evidence)}</details>`).join('')}</section>`;
+    world.render();
+    $('#review-view').insertAdjacentHTML('beforeend',`<section class="study-section"><h2>More close-reading practice · Chapter I</h2><p class="muted world-method">Revisit the opening chapter’s clues and try a short response in your own words.</p><details class="short-answer"><summary>Five clues from Chapter I</summary><div class="clue-list">${D.clues.map((c,i)=>`<article class="clue-card"><span class="clue-number">0${i+1}</span><div><h3>${escape(c.title)}</h3><p>${escape(c.text)}</p>${evidence(c.evidence)}</div></article>`).join('')}</div></details>${D.shortAnswers.map(s=>`<details class="short-answer"><summary>${escape(s.question)}</summary><p class="sample">${escape(s.sample)}</p><p>${escape(s.explanation)}</p>${evidence(s.evidence)}</details>`).join('')}</section>`);
   }
   function renderQuiz() { practice.render(); }
   function wordFromKey(key) {
@@ -134,7 +158,7 @@
     return (sentences.find(s=>s.includes(term)) || p.original).trim();
   }
   function renderVocab() {
-    const head = intro('YOUR POCKET GLOSSARY','Words worth keeping.','Explore 284 definitions, save useful words, and practice recalling their meanings in context.');
+    const head = intro('YOUR POCKET GLOSSARY','Words worth keeping.',`Explore ${glossary.length} definitions across all nine chapters, save useful words, and practice recalling their meanings in context.`);
     const tabs = `<div class="vocab-tabs" role="group" aria-label="Vocabulary collection"><button class="secondary-button" data-vocab-tab="saved" aria-pressed="${vocabTab==='saved'}">My saved words (${state.words.length})</button><button class="secondary-button" data-vocab-tab="all" aria-pressed="${vocabTab==='all'}">Explore all ${glossary.length} words</button></div>`;
     if (vocabTab === 'all') {
       $('#vocab-view').innerHTML = head + tabs + `<label class="glossary-search"><span>Find a word or definition</span><input id="glossary-search" type="search" placeholder="Try “vulnerable” or “hope”…" value="${escape(glossaryQuery)}"></label><p class="muted glossary-count" id="glossary-count" role="status"></p><div class="glossary-grid" id="glossary-results"></div>`;
@@ -142,7 +166,7 @@
       return;
     }
     if (!state.words.length) {
-      $('#vocab-view').innerHTML = head+tabs+'<div class="empty-state"><span class="empty-symbol">Aa</span><h2>Your next new word is waiting.</h2><p>Tap a highlighted word while reading, or explore all 284 definitions. Save a word to practice it here.</p><div class="empty-actions"><button class="primary-button" data-vocab-tab="all">Explore the word list →</button><button class="secondary-button" data-go="read">Back to reading →</button></div></div>'; return;
+      $('#vocab-view').innerHTML = head+tabs+'<div class="empty-state"><span class="empty-symbol">Aa</span><h2>Your next new word is waiting.</h2><p>Tap a highlighted word while reading, or explore the full word list. Save a word to practice it here.</p><div class="empty-actions"><button class="primary-button" data-vocab-tab="all">Explore the word list →</button><button class="secondary-button" data-go="read">Back to reading →</button></div></div>'; return;
     }
     $('#vocab-view').innerHTML = head+tabs+`<div class="vocab-toolbar"><p class="muted">${state.words.length} saved word${state.words.length===1?'':'s'} · Stored in this browser</p><button class="secondary-button" id="hide-meanings" aria-pressed="${vocabHidden}">${vocabHidden?'Show all meanings':'Hide meanings & practice'}</button></div><div class="vocab-grid">${state.words.map(key=>{
       const {paragraph:p,word:w} = wordFromKey(key); const hidden = vocabHidden && !revealed.has(key);
@@ -153,7 +177,7 @@
     const query = C.normalize(glossaryQuery);
     const words = glossary.filter(({w}) => C.normalize(`${w.term} ${w.meaning}`).includes(query));
     $('#glossary-count').textContent = `${words.length} word ${words.length===1?'entry':'entries'}${query ? ' found' : ' · Select a word for its context and save it to practice'}`;
-    $('#glossary-results').innerHTML = words.length ? words.map(({p,w})=>`<button class="glossary-word" data-word="${escape(w.term)}" data-paragraph="${p.id}"><strong>${escape(w.term)} <span aria-hidden="true">${state.words.includes(`${p.id}|${w.term}`)?'✓':'＋'}</span></strong><span>${escape(w.meaning)}</span><small>§${pad(p.id)} · View context & save →</small></button>`).join('') : '<p class="muted">No matching words. Try a shorter word or a different definition.</p>';
+    $('#glossary-results').innerHTML = words.length ? words.map(({p,w})=>`<button class="glossary-word" data-word="${escape(w.term)}" data-paragraph="${p.id}"><strong>${escape(w.term)} <span aria-hidden="true">${state.words.includes(`${p.id}|${w.term}`)?'✓':'＋'}</span></strong><span>${escape(w.meaning)}</span><small>${refLabel(p)} · View context & save →</small></button>`).join('') : '<p class="muted">No matching words. Try a shorter word or a different definition.</p>';
   }
   function renderView() {
     observer?.disconnect();
@@ -161,9 +185,10 @@
     $$('.main-tabs [data-view]').forEach(b=>{const active=b.dataset.view===state.view;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
     if(state.view==='read')renderReader();else if(state.view==='review')renderReview();else if(state.view==='quiz')renderQuiz();else renderVocab();
     renderSidebar();syncSettings();
-    document.title = `${{read:'Read',review:'Characters & clues',quiz:'Practice library',vocab:'Vocabulary'}[state.view]} · Gatsby, clearer.`;
+    document.title = `${{read:'Read',review:'Character relationships',quiz:'Practice library',vocab:'Vocabulary'}[state.view]} · Gatsby, clearer.`;
   }
   const practice = window.GatsbyPracticeUI.create({data:D.practice,legacy:saved?.quiz,escape,evidence,toast,onChange:renderSidebar});
+  const world = window.GatsbyRelationships.create({data:D.world,escape,evidence});
   function closeMenu() { $('.sidebar').classList.remove('open');$('#menu-button').setAttribute('aria-expanded','false'); }
   function go(view, section = state.section, paragraph = null, overview = false) {
     state.view=view;state.section=section;
@@ -193,20 +218,22 @@
   function syncWordButton(){const has=state.words.includes(currentWord.key);$('#save-word').textContent=has?'✓ Saved · Remove word':'＋ Save to my vocabulary';$('#save-word').setAttribute('aria-pressed',String(has));}
   function searchResults(){
     const query=$('#search-input').value.trim();const matches=C.search(D.paragraphs,query);
-    $('#search-results').innerHTML=!query?'<p class="search-status">Try “Gatsby,” “green light,” or “irony.” Search covers the entire chapter, notes, and definitions.</p>':!matches.length?'<p class="search-status">No matches in this chapter. Try another word or a shorter phrase.</p>':`<p class="search-status">${matches.length} matching paragraph${matches.length===1?'':'s'}${matches.length>30?' · Showing the first 30. Refine your search for more specific results.':''}</p>${matches.slice(0,30).map(p=>{
+    $('#search-results').innerHTML=!query?'<p class="search-status">Try “Gatsby,” “green light,” or “irony.” Search covers the entire book, notes, and definitions.</p>':!matches.length?'<p class="search-status">No matches in the book. Try another word or a shorter phrase.</p>':`<p class="search-status">${matches.length} matching paragraph${matches.length===1?'':'s'}${matches.length>30?' · Showing the first 30. Refine your search for more specific results.':''}</p>${matches.slice(0,30).map(p=>{
       const fields=[p.original,p.modern,...p.notes.map(n=>n.text),...p.vocab.map(v=>`${v.term} — ${v.meaning}`)];
       const field=fields.find(x=>C.normalize(x).includes(C.normalize(query)))||p.original;
       const at=C.normalize(field).indexOf(C.normalize(query));const start=Math.max(0,at-50);const snippet=(start?'…':'')+field.slice(start,start+190)+(field.length>start+190?'…':'');
-      return `<button class="search-result" data-evidence="${p.id}"><span>§${pad(p.id)} · ${escape(D.sections[C.locateSection(p.id,D.sections)].title)}</span><p>${escape(snippet)}</p></button>`;
+      return `<button class="search-result" data-evidence="${p.id}"><span>${refLabel(p)} · ${escape(D.sections[C.locateSection(p.id,D.sections)].title)}</span><p>${escape(snippet)}</p></button>`;
     }).join('')}`;
   }
   function openSearch() {$('#search-dialog').showModal();searchResults();$('#search-input').focus();}
   function renderBookmarks(){
-    $('#bookmark-list').innerHTML=state.bookmarks.length?state.bookmarks.slice().sort((a,b)=>a-b).map(id=>{const p=D.paragraphs.find(p=>p.id===id);return `<div class="bookmark-row"><button class="bookmark-item" data-evidence="${id}"><span>§${pad(id)} · ${escape(D.sections[C.locateSection(id,D.sections)].title)}</span><p>${escape(p.original.slice(0,140))}${p.original.length>140?'…':''}</p></button><button class="icon-button" data-remove-bookmark="${id}" aria-label="Remove bookmark for paragraph ${id}">×</button></div>`;}).join(''):'<p class="muted">No saved passages yet. Select “Save paragraph” beside any paragraph to find it here later.</p>';
+    $('#bookmark-list').innerHTML=state.bookmarks.length?state.bookmarks.slice().sort((a,b)=>a-b).map(id=>{const p=D.paragraphs.find(p=>p.id===id);return `<div class="bookmark-row"><button class="bookmark-item" data-evidence="${id}"><span>${refLabel(p)} · ${escape(D.sections[C.locateSection(id,D.sections)].title)}</span><p>${escape(p.original.slice(0,140))}${p.original.length>140?'…':''}</p></button><button class="icon-button" data-remove-bookmark="${id}" aria-label="Remove bookmark for ${refLabel(p)}">×</button></div>`;}).join(''):'<p class="muted">No saved passages yet. Select “Save paragraph” beside any paragraph to find it here later.</p>';
   }
   function openBookmarks(){ renderBookmarks(); $('#bookmarks-dialog').showModal(); }
   function applyHash(){
     const hash=location.hash.slice(1);const match=hash.match(/^read(?:\/(\d+))?(?:\/(\d+))?$/);
+    const chapterLink=hash.match(/^chapter\/(\d+)(?:\/(\d+))?$/);
+    if(chapterLink){const p=D.paragraphs.find(p=>p.chapter===Number(chapterLink[1])&&p.localId===Number(chapterLink[2]||1));if(p){state.view='read';state.section=C.locateSection(p.id,D.sections);return p.id;}}
     if(match){const section=Number(match[1]||1)-1;if(section>=0&&section<D.sections.length)state.section=section;state.view='read';const id=Number(match[2]);if(D.paragraphs.some(p=>p.id===id)){state.section=C.locateSection(id,D.sections);return id;}}
     else if(hash.startsWith('quiz/')){state.view='quiz';practice.openLink(hash.slice(5));}
     else if(['review','quiz','vocab'].includes(hash)){state.view=hash;if(hash==='quiz')practice.showHub();}
@@ -214,6 +241,9 @@
   }
   document.addEventListener('click',event=>{
     const el=event.target.closest('button,a');if(!el)return;
+    if(world.onClick(el)){event.preventDefault();renderReview();return;}
+    if(el.matches('[data-chapter]')){const c=D.chapters[Number(el.dataset.chapter)-1];go('read',c.firstSection,c.start);return;}
+    if(el.matches('[data-chapter-practice]')){go('quiz');practice.openLink(`chapter-${el.dataset.chapterPractice}`);return;}
     if(practice.onClick(el)){closeMenu();return;}
     if(el.matches('[data-source-chapter]')){practice.openEvidence(Number(el.dataset.sourceChapter),Number(el.dataset.sourceParagraph));return;}
     if(el.matches('[data-vocab-tab]')){vocabTab=el.dataset.vocabTab;renderVocab();return;}
@@ -240,14 +270,14 @@
   $('#menu-button').addEventListener('click',()=>{const open=$('.sidebar').classList.toggle('open');$('#menu-button').setAttribute('aria-expanded',String(open));});
   document.addEventListener('click',e=>{if($('.sidebar').classList.contains('open')&&!e.target.closest('.sidebar')&&!e.target.closest('#menu-button'))closeMenu();});
   $('#prev-section').addEventListener('click',()=>{if(state.section>0)go('read',state.section-1);});
-  $('#complete-section').addEventListener('click',()=>{if(!state.completed.includes(state.section))state.completed.push(state.section);if(state.section<D.sections.length-1)go('read',state.section+1);else{go('quiz');toast('Chapter complete. See what you remember.');}});
+  $('#complete-section').addEventListener('click',()=>{if(!state.completed.includes(state.section))state.completed.push(state.section);if(state.section<D.sections.length-1)go('read',state.section+1);else{go('quiz');toast('Book complete. See what you remember.');}});
   $('#search-button').addEventListener('click',openSearch);$('#search-input').addEventListener('input',searchResults);
   $('#bookmarks-button').addEventListener('click',openBookmarks);
   $('#resume-reading').addEventListener('click',()=>go('read',state.section,state.lastParagraph && C.locateSection(state.lastParagraph,D.sections)===state.section ? state.lastParagraph : D.sections[state.section].start));
   $('#view-saved-words').addEventListener('click',()=>{$('#word-dialog').close();vocabTab='saved';go('vocab');});
   $('#save-word').addEventListener('click',()=>{if(!currentWord)return;const has=state.words.includes(currentWord.key);state.words=has?state.words.filter(k=>k!==currentWord.key):[...state.words,currentWord.key];syncWordButton();renderSidebar();if(state.view==='vocab')renderVocab();save();toast(has?'Word removed from your vocabulary':'Word saved to your vocabulary');});
   document.addEventListener('input',e=>{if(e.target.id==='glossary-search'){glossaryQuery=e.target.value;renderGlossaryResults();}});
-  document.addEventListener('change',e=>{if(e.target.matches('input[name=practice-answer]'))practice.selectAnswer(Number(e.target.value));});
+  document.addEventListener('change',e=>{if(e.target.matches('[data-chapter-select]')){const c=D.chapters[Number(e.target.value)-1];go('read',c.firstSection,c.start);}if(e.target.id==='world-person'){world.selectPerson(e.target.value);renderReview();}if(e.target.matches('input[name=practice-answer]'))practice.selectAnswer(Number(e.target.value));});
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.target.matches('input,textarea,[contenteditable]')&&!$('dialog[open]')){e.preventDefault();openSearch();}if(e.key==='Escape')closeMenu();});
   $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}));
   window.addEventListener('hashchange',()=>{const id=applyHash();renderView();if(id)requestAnimationFrame(()=>focusParagraph(id));});

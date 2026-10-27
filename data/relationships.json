@@ -1,0 +1,722 @@
+{
+  "people": [
+    {
+      "id": "nick",
+      "name": "Nick Carraway",
+      "role": "Narrator · neighbor · cousin",
+      "description": "A Midwesterner working in bonds. He connects the East Egg and West Egg circles, grows close to Gatsby, and eventually returns West.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 1
+        }
+      ]
+    },
+    {
+      "id": "gatsby",
+      "name": "Jay Gatsby",
+      "role": "James Gatz · dreamer",
+      "description": "A wealthy West Egg host who has reinvented himself. His hope of recovering his past with Daisy drives the novel.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 6
+        }
+      ]
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy Buchanan",
+      "role": "Nick’s cousin · Tom’s wife",
+      "description": "Gatsby’s former love. Her divided feelings and attachment to the life she shares with Tom shape the central conflict.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 263
+        }
+      ]
+    },
+    {
+      "id": "tom",
+      "name": "Tom Buchanan",
+      "role": "Daisy’s husband · old money",
+      "description": "Nick’s college acquaintance. He has an affair with Myrtle, challenges Gatsby, and later identifies Gatsby as the car’s owner to Wilson.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 152
+        }
+      ]
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan Baker",
+      "role": "Golfer · Daisy’s friend",
+      "description": "She tells Nick about Daisy and Gatsby’s past, helps arrange their reunion, and becomes romantically involved with Nick.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "id": "myrtle",
+      "name": "Myrtle Wilson",
+      "role": "George’s wife · Tom’s lover",
+      "description": "She wants a life beyond the garage and the valley of ashes. Her affair with Tom ends in a fatal collision with Gatsby’s car.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 28
+        }
+      ]
+    },
+    {
+      "id": "george",
+      "name": "George Wilson",
+      "role": "Garage owner · Myrtle’s husband",
+      "description": "An exhausted mechanic. After Myrtle’s death he searches for the car’s owner; the novel connects that search to Gatsby’s death and his own.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 113
+        }
+      ]
+    },
+    {
+      "id": "wolfshiem",
+      "name": "Meyer Wolfshiem",
+      "role": "Gatsby’s business partner",
+      "description": "He describes taking Gatsby into business after the war. His friendship has limits: he refuses to become involved after Gatsby’s death.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 85
+        }
+      ]
+    },
+    {
+      "id": "henry",
+      "name": "Henry C. Gatz",
+      "role": "Gatsby’s father",
+      "description": "He comes from Minnesota for his son’s funeral and proudly shows Nick evidence of Gatsby’s childhood ambitions.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 35
+        }
+      ]
+    },
+    {
+      "id": "cody",
+      "name": "Dan Cody",
+      "role": "Gatsby’s early employer",
+      "description": "The wealthy yachtsman gives the young James Gatz years of experience around wealth. Gatsby does not receive the inheritance Cody intended for him.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 15
+        }
+      ]
+    },
+    {
+      "id": "catherine",
+      "name": "Catherine",
+      "role": "Myrtle’s sister",
+      "description": "She attends the New York apartment party. At the inquest she denies Myrtle’s affair and protects her sister’s reputation.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 2
+        }
+      ]
+    },
+    {
+      "id": "owl",
+      "name": "Owl Eyes",
+      "role": "Party guest · funeral attendee",
+      "description": "The unnamed guest with owl-like spectacles notices Gatsby’s real books. He is one of the few guests who appears at the funeral.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 123
+        }
+      ]
+    },
+    {
+      "id": "klipspringer",
+      "name": "Ewing Klipspringer",
+      "role": "The boarder · pianist",
+      "description": "A frequent guest who seems to live at Gatsby’s house. After Gatsby dies, he phones about his tennis shoes.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 69
+        }
+      ]
+    },
+    {
+      "id": "michaelis",
+      "name": "Michaelis",
+      "role": "Neighbor · witness",
+      "description": "He runs the restaurant near Wilson’s garage, witnesses the aftermath of Myrtle’s death, and stays with George during the night.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 65
+        }
+      ]
+    },
+    {
+      "id": "pammy",
+      "name": "Pammy Buchanan",
+      "role": "Tom and Daisy’s daughter",
+      "description": "The Buchanans’ young daughter appears briefly with her nurse. Her presence makes Daisy’s established family life visible to Gatsby.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 48
+        }
+      ]
+    },
+    {
+      "id": "ella",
+      "name": "Ella Kaye",
+      "role": "Dan Cody’s associate",
+      "description": "A newspaper woman connected with Cody. Nick says Cody’s remaining fortune goes to her; the exact legal arrangement stays unexplained.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 15
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "family",
+      "title": "Family & marriage"
+    },
+    {
+      "id": "romance",
+      "title": "Romance & affairs"
+    },
+    {
+      "id": "friendship",
+      "title": "Friends & social ties"
+    },
+    {
+      "id": "business",
+      "title": "Business & mentorship"
+    },
+    {
+      "id": "conflict",
+      "title": "Conflict & consequences"
+    }
+  ],
+  "edges": [
+    {
+      "id": "nick-daisy-family",
+      "a": "nick",
+      "b": "daisy",
+      "type": "family",
+      "title": "Distant cousins",
+      "description": "Daisy is Nick’s second cousin once removed. Their family connection brings him into the Buchanan home.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 15
+        }
+      ]
+    },
+    {
+      "id": "tom-daisy-family",
+      "a": "tom",
+      "b": "daisy",
+      "type": "family",
+      "title": "Husband and wife",
+      "description": "Their marriage survives the confrontation with Gatsby. Nick later describes them retreating together into money and carelessness.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 15
+        },
+        {
+          "chapter": 7,
+          "paragraph": 408
+        },
+        {
+          "chapter": 9,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "id": "tom-pammy-family",
+      "a": "tom",
+      "b": "pammy",
+      "type": "family",
+      "title": "Father and daughter",
+      "description": "Pammy belongs to the Buchanan household. Daisy calls attention to the child’s resemblance to herself rather than her father.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 57
+        },
+        {
+          "chapter": 7,
+          "paragraph": 58
+        }
+      ]
+    },
+    {
+      "id": "daisy-pammy-family",
+      "a": "daisy",
+      "b": "pammy",
+      "type": "family",
+      "title": "Mother and daughter",
+      "description": "Daisy introduces her daughter; the scene interrupts Gatsby’s imagined future with her.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 39
+        },
+        {
+          "chapter": 7,
+          "paragraph": 48
+        },
+        {
+          "chapter": 7,
+          "paragraph": 60
+        }
+      ]
+    },
+    {
+      "id": "gatsby-henry-family",
+      "a": "gatsby",
+      "b": "henry",
+      "type": "family",
+      "title": "Son and father",
+      "description": "Henry Gatz comes to the funeral and remembers Jimmy’s ambition. Gatsby had bought his father a house.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 35
+        },
+        {
+          "chapter": 9,
+          "paragraph": 47
+        },
+        {
+          "chapter": 9,
+          "paragraph": 107
+        }
+      ]
+    },
+    {
+      "id": "myrtle-catherine-family",
+      "a": "myrtle",
+      "b": "catherine",
+      "type": "family",
+      "title": "Sisters",
+      "description": "Myrtle invites Catherine to the apartment. Catherine later denies the affair at the inquest.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 47
+        },
+        {
+          "chapter": 9,
+          "paragraph": 2
+        }
+      ]
+    },
+    {
+      "id": "george-myrtle-family",
+      "a": "george",
+      "b": "myrtle",
+      "type": "family",
+      "title": "Husband and wife",
+      "description": "They have been married twelve years. Myrtle despises their limited circumstances; George discovers she has another life.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 68
+        },
+        {
+          "chapter": 8,
+          "paragraph": 69
+        },
+        {
+          "chapter": 7,
+          "paragraph": 309
+        }
+      ]
+    },
+    {
+      "id": "gatsby-daisy-romance",
+      "a": "gatsby",
+      "b": "daisy",
+      "type": "romance",
+      "title": "Past love; an unequal reunion",
+      "description": "They fell in love before the war. Reunited, Gatsby demands that Daisy erase her love for Tom; she says that she loved both men.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 133
+        },
+        {
+          "chapter": 4,
+          "paragraph": 135
+        },
+        {
+          "chapter": 5,
+          "paragraph": 87
+        },
+        {
+          "chapter": 7,
+          "paragraph": 263
+        },
+        {
+          "chapter": 7,
+          "paragraph": 269
+        }
+      ]
+    },
+    {
+      "id": "tom-myrtle-romance",
+      "a": "tom",
+      "b": "myrtle",
+      "type": "romance",
+      "title": "An affair marked by violence",
+      "description": "Tom secretly takes Myrtle to New York. His control becomes physical when he breaks her nose.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 18
+        },
+        {
+          "chapter": 2,
+          "paragraph": 28
+        },
+        {
+          "chapter": 2,
+          "paragraph": 127
+        }
+      ]
+    },
+    {
+      "id": "nick-jordan-romance",
+      "a": "nick",
+      "b": "jordan",
+      "type": "romance",
+      "title": "Attraction and separation",
+      "description": "Nick’s curiosity becomes a romantic involvement. They part after the deaths, with anger and unresolved feeling.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 159
+        },
+        {
+          "chapter": 4,
+          "paragraph": 166
+        },
+        {
+          "chapter": 9,
+          "paragraph": 137
+        },
+        {
+          "chapter": 9,
+          "paragraph": 145
+        }
+      ]
+    },
+    {
+      "id": "nick-gatsby-friendship",
+      "a": "nick",
+      "b": "gatsby",
+      "type": "friendship",
+      "title": "Neighbors; a friendship tested",
+      "description": "Nick arranges Daisy’s visit, takes Gatsby’s side after his death, and tries to bring people to his funeral.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 155
+        },
+        {
+          "chapter": 9,
+          "paragraph": 3
+        },
+        {
+          "chapter": 9,
+          "paragraph": 11
+        }
+      ]
+    },
+    {
+      "id": "nick-tom-friendship",
+      "a": "nick",
+      "b": "tom",
+      "type": "friendship",
+      "title": "College acquaintances, then estrangement",
+      "description": "Nick knows Tom from college. Their final encounter leaves Nick unable to forgive him.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 15
+        },
+        {
+          "chapter": 9,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "id": "jordan-daisy-friendship",
+      "a": "jordan",
+      "b": "daisy",
+      "type": "friendship",
+      "title": "Friends from Louisville",
+      "description": "Jordan recalls Daisy’s younger years and carries Gatsby’s request for a reunion to Nick.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 135
+        },
+        {
+          "chapter": 4,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "id": "george-michaelis-friendship",
+      "a": "george",
+      "b": "michaelis",
+      "type": "friendship",
+      "title": "Neighbors; comfort after the crash",
+      "description": "Michaelis runs the nearby restaurant and stays with the distressed Wilson after Myrtle’s death.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 309
+        },
+        {
+          "chapter": 8,
+          "paragraph": 65
+        }
+      ]
+    },
+    {
+      "id": "gatsby-owl-friendship",
+      "a": "gatsby",
+      "b": "owl",
+      "type": "friendship",
+      "title": "A guest who returns for the funeral",
+      "description": "Owl Eyes examines Gatsby’s library and later arrives at the cemetery. The book does not establish a close personal friendship.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 41
+        },
+        {
+          "chapter": 3,
+          "paragraph": 50
+        },
+        {
+          "chapter": 9,
+          "paragraph": 123
+        },
+        {
+          "chapter": 9,
+          "paragraph": 129
+        }
+      ]
+    },
+    {
+      "id": "gatsby-klipspringer-friendship",
+      "a": "gatsby",
+      "b": "klipspringer",
+      "type": "friendship",
+      "title": "A guest who takes more than he gives",
+      "description": "The “boarder” plays piano for Gatsby and Daisy. His later call concerns forgotten shoes rather than the funeral.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 7
+        },
+        {
+          "chapter": 5,
+          "paragraph": 137
+        },
+        {
+          "chapter": 9,
+          "paragraph": 69
+        }
+      ]
+    },
+    {
+      "id": "gatsby-wolfshiem-business",
+      "a": "gatsby",
+      "b": "wolfshiem",
+      "type": "business",
+      "title": "Business partners after the war",
+      "description": "Wolfshiem says he put Gatsby into business. Tom accuses their drugstores of selling illegal alcohol; Gatsby does not deny the association.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 85
+        },
+        {
+          "chapter": 9,
+          "paragraph": 90
+        },
+        {
+          "chapter": 7,
+          "paragraph": 283
+        },
+        {
+          "chapter": 7,
+          "paragraph": 284
+        }
+      ]
+    },
+    {
+      "id": "gatsby-cody-business",
+      "a": "gatsby",
+      "b": "cody",
+      "type": "business",
+      "title": "Employer and formative mentor",
+      "description": "Gatsby serves Cody in several roles for five years and learns the habits of wealth. He never receives the promised legacy.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 12
+        },
+        {
+          "chapter": 6,
+          "paragraph": 13
+        },
+        {
+          "chapter": 6,
+          "paragraph": 15
+        }
+      ]
+    },
+    {
+      "id": "cody-ella-business",
+      "a": "cody",
+      "b": "ella",
+      "type": "business",
+      "title": "An association and an inheritance",
+      "description": "Ella Kaye comes aboard Cody’s yacht shortly before his death. His remaining fortune goes to her; Nick does not explain how.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 11
+        },
+        {
+          "chapter": 6,
+          "paragraph": 13
+        },
+        {
+          "chapter": 6,
+          "paragraph": 15
+        }
+      ]
+    },
+    {
+      "id": "tom-george-business",
+      "a": "tom",
+      "b": "george",
+      "type": "business",
+      "title": "Car dealings and dangerous information",
+      "description": "Tom discusses selling a car to Wilson. Later, he admits identifying Gatsby as the owner of the car that killed Myrtle.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 10
+        },
+        {
+          "chapter": 9,
+          "paragraph": 150
+        },
+        {
+          "chapter": 9,
+          "paragraph": 152
+        }
+      ]
+    },
+    {
+      "id": "tom-gatsby-conflict",
+      "a": "tom",
+      "b": "gatsby",
+      "type": "conflict",
+      "title": "Rivals for Daisy and status",
+      "description": "Tom challenges Gatsby’s background and business at the Plaza. Gatsby’s money cannot give him Tom’s established social position.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 263
+        },
+        {
+          "chapter": 7,
+          "paragraph": 283
+        },
+        {
+          "chapter": 7,
+          "paragraph": 284
+        }
+      ]
+    },
+    {
+      "id": "daisy-myrtle-conflict",
+      "a": "daisy",
+      "b": "myrtle",
+      "type": "conflict",
+      "title": "The fatal collision",
+      "description": "According to Gatsby’s account, Daisy was driving when his car struck Myrtle. Gatsby intends to take the blame. The women do not have an established personal rivalry.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 396
+        },
+        {
+          "chapter": 7,
+          "paragraph": 397
+        }
+      ]
+    },
+    {
+      "id": "george-gatsby-conflict",
+      "a": "george",
+      "b": "gatsby",
+      "type": "conflict",
+      "title": "A mistaken pursuit ends in death",
+      "description": "Wilson searches for the car’s owner. Shots are heard; Gatsby is found at the pool and Wilson’s body nearby. Nick does not witness the shooting itself.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 107
+        },
+        {
+          "chapter": 8,
+          "paragraph": 111
+        },
+        {
+          "chapter": 8,
+          "paragraph": 112
+        },
+        {
+          "chapter": 8,
+          "paragraph": 113
+        },
+        {
+          "chapter": 9,
+          "paragraph": 152
+        }
+      ]
+    }
+  ]
+}

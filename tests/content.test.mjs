@@ -9,13 +9,21 @@ const context = {window:{}};
 vm.runInNewContext(readFileSync(new URL('../dist/content.js',import.meta.url),'utf8'),context);
 const data = JSON.parse(JSON.stringify(context.window.GATSBY));
 
-test('complete chapter keeps all 152 source paragraphs in source order',()=>{
-  assert.deepEqual(data.paragraphs.map(p=>p.id),Array.from({length:152},(_,i)=>i+1));
-  const digest = createHash('sha256').update(data.paragraphs.map(p=>p.original).join('\n')).digest('hex');
-  assert.equal(digest,data.meta.originalSha256);
-  assert.match(data.paragraphs[0].original,/In my younger and more vulnerable years/);
-  assert.match(data.paragraphs.at(-1).original,/alone again in the unquiet darkness\.$/);
+test('complete novel keeps all 1609 paragraphs and every original chapter boundary',()=>{
+  assert.deepEqual(data.paragraphs.map(p=>p.id),Array.from({length:1609},(_,i)=>i+1));
+  const first=data.paragraphs.filter(p=>p.chapter===1);
+  assert.equal(createHash('sha256').update(first.map(p=>p.original).join('\n')).digest('hex'),data.meta.originalSha256);
+  assert.equal(createHash('sha256').update(data.paragraphs.map(p=>p.original).join('\n')).digest('hex'),data.meta.bookSha256);
+  assert.deepEqual(data.chapters.map(c=>c.end-c.start+1),[152,137,171,170,153,135,415,113,163]);
+  assert.match(data.paragraphs.at(-1).original,/borne back ceaselessly into the past/);
   assert.deepEqual(data.sections.flatMap(s=>Array.from({length:s.end-s.start+1},(_,i)=>s.start+i)),data.paragraphs.map(p=>p.id));
+  for(const c of data.chapters){
+    const ps=data.paragraphs.filter(p=>p.chapter===c.number);
+    assert.deepEqual(ps.map(p=>p.localId),Array.from({length:ps.length},(_,i)=>i+1));
+    assert.equal(data.sections[c.firstSection].start,c.start);
+    assert.equal(data.sections[c.lastSection].end,c.end);
+    for(const p of ps)if(p.chapter>1&&p.original.length>220)assert.equal(p.adaptation,'simplified');
+  }
 });
 test('every adaptation, annotation and question has usable source references',()=>{
   for(const p of data.paragraphs){
@@ -41,20 +49,21 @@ test('quiz scores zero, partial, full and wrong-answer-only rounds correctly',()
   assert.equal(core.score(data.quiz,answers,[q.id]).total,1);
 });
 test('corrupted saved state cannot invent progress, vocabulary, scores or content',()=>{
-  const raw={view:'bad',section:999,font:100,bookmarks:[1,1,999],completed:[0,0,99],words:['bad'],quiz:{queue:[1,1,'nonsense'],answers:{1:99},index:900}};
+  const raw={view:'bad',section:999,font:100,bookmarks:[1,1,99999],completed:[0,0,99],words:['bad'],quiz:{queue:[1,1,'nonsense'],answers:{1:99},index:900}};
   const clean=core.cleanState(raw,data);
   assert.equal(clean.view,'read');assert.equal(clean.section,0);assert.equal(clean.font,18);
   assert.deepEqual(clean.bookmarks,[1]);assert.deepEqual(clean.completed,[0]);assert.deepEqual(clean.words,[]);
   assert.equal(clean.quiz.index,0);assert.deepEqual(clean.quiz.answers,{});
   assert.equal(core.completedParagraphs([0,0,999],data.sections),12);
-  assert.equal(core.completedParagraphs(data.sections.map((_,i)=>i),data.sections),152);
+  assert.equal(core.completedParagraphs(data.sections.map((_,i)=>i),data.sections),1609);
 });
-test('search spans the whole chapter, both English versions, and English annotations',()=>{
+test('search spans the whole novel, both English versions, and English annotations',()=>{
   assert.ok(core.search(data.paragraphs,'  GREEN LIGHT  ').some(p=>p.id===152));
   assert.equal(core.locateSection(152,data.sections),7);
   assert.equal(core.locateSection(1,data.sections),0);
   assert.equal(core.search(data.paragraphs,'unquiet darkness')[0].id,152);
   assert.equal(core.search(data.paragraphs,'').length,0);
+  assert.ok(core.search(data.paragraphs,'borne back ceaselessly').some(p=>p.chapter===9&&p.localId===163));
   assert.ok(core.search(data.paragraphs,data.paragraphs[0].modern.slice(0,25)).some(p=>p.id===1));
   const noted=data.paragraphs.find(p=>p.notes.length>0);
   assert.ok(core.search(data.paragraphs,noted.notes[0].text.slice(0,8)).some(p=>p.id===noted.id));
@@ -63,7 +72,7 @@ test('search spans the whole chapter, both English versions, and English annotat
 test('all shipped study content and interface text stay in English',()=>{
   // Check every nested field, including definitions, hints and feedback.
   assert.doesNotMatch(JSON.stringify(data), /[\u3400-\u9fff]/u);
-  for (const file of ['index.html','app.js','chapter-one-original.html']) {
+  for (const file of ['index.html','app.js','relationships.js','chapter-one-original.html','book-original.html']) {
     const source=readFileSync(new URL(`../dist/${file}`,import.meta.url),'utf8');
     assert.doesNotMatch(source, /[\u3400-\u9fff]/u, file);
   }
@@ -73,5 +82,35 @@ test('English edition preserves existing saved progress, bookmarks and vocabular
   const word=`${data.paragraphs[0].id}|${data.paragraphs[0].vocab[0].term}`;
   const prior={view:'vocab',section:3,lastParagraph:60,completed:[0,1],bookmarks:[3,152],words:[word],mode:'original',notes:false,font:20,theme:'dark',quiz:{queue:[1,2],answers:{1:1},index:1}};
   assert.deepEqual(core.cleanState(prior,data),prior);
-  assert.equal(data.paragraphs.reduce((n,p)=>n+p.vocab.length,0),284);
+  assert.equal(data.paragraphs.filter(p=>p.chapter===1).reduce((n,p)=>n+p.vocab.length,0),284);
+});
+
+test('new chapters have distinct saved passages while legacy state keeps the same IDs',()=>{
+  const p=data.paragraphs.find(p=>p.chapter===9&&p.localId===1);
+  assert.notEqual(p.id,1);
+  const state=core.cleanState({section:data.chapters[8].firstSection,bookmarks:[1,p.id],lastParagraph:p.id,completed:[0,data.chapters[8].firstSection]},data);
+  assert.deepEqual(state.bookmarks,[1,p.id]);assert.equal(state.lastParagraph,p.id);
+  assert.equal(core.locateSection(p.id,data.sections),data.chapters[8].firstSection);
+});
+test('whole-book connections have known people, categories and valid chapter-local evidence',()=>{
+  const w=data.world,ids=new Set(w.people.map(p=>p.id)),types=new Set(w.types.map(t=>t.id));
+  assert.equal(w.people.length,16);assert.equal(ids.size,16);assert.equal(w.edges.length,23);assert.equal(types.size,5);
+  assert.equal(new Set(w.edges.map(e=>e.id)).size,w.edges.length);
+  for(const e of w.edges){assert.ok(ids.has(e.a)&&ids.has(e.b));assert.ok(types.has(e.type));}
+  for(const item of [...w.people,...w.edges]){
+    assert.ok(item.evidence.length);
+    for(const r of item.evidence)assert.ok(data.paragraphs.some(p=>p.chapter===r.chapter&&p.localId===r.paragraph));
+  }
+  assert.ok(w.edges.some(e=>e.a==='daisy'&&e.b==='myrtle'&&e.evidence.some(r=>r.chapter===7&&r.paragraph===397)));
+  assert.ok(w.edges.some(e=>e.a==='gatsby'&&e.b==='henry'&&e.type==='family'));
+});
+test('the complete original preserves the schedule, verse breaks and letters',()=>{
+  const blocks=data.chapters[8].blocks;
+  assert.equal(blocks.length,1);assert.equal(blocks[0].after,110);assert.equal(blocks[0].rows.length,7);
+  assert.equal(blocks[0].rows[0][0],'Rise from bed');
+  const original=readFileSync(new URL('../dist/book-original.html',import.meta.url),'utf8');
+  for(let chapter=1;chapter<=9;chapter++)assert.ok(original.includes(`id="chapter-${chapter}"`));
+  assert.equal((original.match(/<tr>/g)||[]).length,7);
+  assert.ok(data.paragraphs.some(p=>p.originalHtml.includes('<br>')));
+  assert.ok(data.paragraphs.some(p=>p.chapter===9&&p.original.includes('Dear Mr. Carraway')));
 });
