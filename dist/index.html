@@ -7,8 +7,8 @@
   <meta name="description" content="Read all nine chapters of The Great Gatsby with parallel plain English, a whole-book character relationship map, vocabulary, bookmarks, and 126 practice questions.">
   <title>Gatsby, clearer. · Complete novel reading companion</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./content.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=1.4.1">
+  <script src="./content.js?v=1.4.1" defer></script>
   <script src="./practice-content.js" defer></script>
   <script src="./core.js" defer></script>
   <script src="./practice.js" defer></script>
@@ -16,14 +16,14 @@
   <script src="./relationships.js" defer></script>
   <script src="./narration-core.js" defer></script>
   <script src="./narration.js" defer></script>
-  <script src="./app.js" defer></script>
+  <script src="./app.js?v=1.4.1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <aside class="sidebar" aria-label="Chapter navigation">
     <a class="brand" href="#read" aria-label="Gatsby, clearer. home"><span class="brand-mark">g<span>·</span></span><span>Gatsby, clearer.<small>A LITTLE HELP BETWEEN THE LINES</small></span></a>
     <div class="book-label"><span class="eyebrow">YOUR READING COMPANION</span><h2>The Great Gatsby</h2><p>F. Scott Fitzgerald · 1925</p></div>
-    <label class="chapter-picker" id="sidebar-chapter-picker">READ ANY CHAPTER<select id="chapter-select" data-chapter-select aria-label="Choose a reading chapter"></select></label>
+    <section class="sidebar-reading-chapters" id="sidebar-reading-chapters" aria-labelledby="sidebar-chapters-title"><div class="sidebar-chapters-heading"><span class="eyebrow" id="sidebar-chapters-title">READ · ALL 9 CHAPTERS</span></div><nav id="sidebar-chapter-nav" class="sidebar-chapter-nav" aria-label="Reading chapters 1 through 9"></nav></section>
     <div class="chapter-label"><span id="sidebar-scope">CHAPTER 01</span><span class="tiny-pill" id="sidebar-scope-count">8 scenes</span></div>
     <nav id="scene-nav" class="scene-nav" aria-label="Chapter I scenes"></nav>
     <nav id="practice-nav" class="scene-nav" aria-label="Practice chapters" hidden></nav>
@@ -49,12 +49,14 @@
         <button class="utility-button" id="theme-button" title="Switch color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14A8 8 0 0 1 10 5a8 8 0 1 0 9 9Z"/></svg><span id="theme-label">Dark mode</span></button>
       </div>
     </header>
+    <section id="reading-chapter-bar" class="reading-chapter-bar" aria-labelledby="reading-chapters-title" hidden><div class="reading-chapter-bar-heading"><span class="eyebrow" id="reading-chapters-title">CHAPTERS 1–9</span><span id="reading-chapter-current"></span></div><nav id="reader-chapter-nav" class="reader-chapter-nav" aria-label="Choose a chapter to read"></nav></section>
     <main id="main" tabindex="-1">
       <div id="read-view" class="view">
         <section class="book-hero" aria-labelledby="book-title">
           <div class="hero-copy"><p class="eyebrow"><span class="green-dot"></span> ALL NINE CHAPTERS · YOUR GUIDE BETWEEN THE LINES</p><h1 id="book-title">The Great <em>Gatsby</em><span class="title-period">.</span></h1><p class="hero-subtitle">The original story. A little easier to understand.</p><p class="hero-description">Read the complete novel alongside plain English. Follow the connections between its characters, collect new words, and practice chapter by chapter.</p><div class="hero-actions"><button class="primary-button" id="resume-reading">Start reading <span aria-hidden="true">→</span></button><button class="secondary-button" data-go="quiz">Choose practice <span aria-hidden="true">↗</span></button></div><div class="hero-meta"><span>1,609 paired paragraphs</span><i></i><span>Male AI narration & definitions</span><i></i><span>No account needed</span></div></div>
           <div class="bay-art" aria-hidden="true"><div class="art-stars">·<span>✦</span>·</div><div class="art-light"></div><div class="art-beam"></div><div class="art-horizon"></div><div class="art-wave w1"></div><div class="art-wave w2"></div><div class="art-wave w3"></div><small>A LIGHT ACROSS THE BAY</small></div>
         </section>
+        <section class="chapter-library" aria-labelledby="chapters-title"><div class="chapter-library-heading"><h2 id="chapters-title">The complete novel. Choose a chapter.</h2><p>All 9 chapters · Original + plain English</p></div><div class="chapter-grid" id="chapter-grid"></div></section>
         <section class="study-tools" aria-labelledby="tools-title">
           <div class="tools-heading"><h2 id="tools-title">Make more of every page.</h2><span>Read · Connect · Practice · Remember</span></div>
           <div class="feature-grid">
@@ -64,11 +66,11 @@
             <button class="feature-card" data-open-bookmarks><span class="feature-icon" aria-hidden="true">04</span><strong>Bookmarks & progress <span aria-hidden="true">↗</span></strong><span>Save any paragraph. Your place and reading progress stay here.</span><span class="feature-cta">Open your bookmarks →</span></button>
           </div>
         </section>
-        <section class="chapter-library" aria-labelledby="chapters-title"><div class="chapter-library-heading"><h2 id="chapters-title">The complete novel. Choose a chapter.</h2><p>All 9 chapters · Original + plain English</p></div><div class="chapter-grid" id="chapter-grid"></div></section>
+
         <div class="reading-tip"><span class="tip-icon" aria-hidden="true">↔</span><p><strong>Read the original. Compare when you need a hand.</strong><span>Tap a highlighted word for its English meaning. Use “Save paragraph” to bookmark a passage, or select Listen to hear it read aloud.</span></p><button class="tip-example" data-word="vulnerable" data-paragraph="1">Try “vulnerable” ↗</button></div>
         <section class="narration-intro" aria-labelledby="listen-title"><span class="narration-symbol" aria-hidden="true">♫</span><div><p class="eyebrow">LISTEN AS YOU READ</p><h2 id="listen-title">Every paragraph. A natural male voice.</h2><p>Select <strong>Listen to original</strong> or <strong>Listen to plain English</strong> beside a passage. Pause, replay, or choose your pace.</p><p class="narration-download">Michael · American English · Kokoro AI. First use may download about 120 MB; the voice pack stays in this browser.</p></div><button class="secondary-button" data-narrate="1" data-narration-kind="original" data-narration-demo aria-pressed="false"><span aria-hidden="true">▶</span> <span class="listen-label">Try the male voice</span></button></section>
         <section class="reader" aria-label="Original text and plain-English reading">
-          <div class="chapter-jump"><label>READING CHAPTER<select id="reader-chapter-select" data-chapter-select aria-label="Switch chapter in the reader"></select></label><span id="current-chapter-progress"></span></div>
+          <div class="chapter-jump"><strong id="reader-chapter-name"></strong><span id="current-chapter-progress"></span></div>
           <div class="reader-toolbar"><div class="reading-control"><span class="control-label">READING LAYOUT</span><div class="mode-switch" role="group" aria-label="Reading layout"><button data-mode="parallel" class="active" aria-pressed="true">Side by side</button><button data-mode="original" aria-pressed="false">Original only</button><button data-mode="modern" aria-pressed="false">Plain English only</button></div></div><div class="reader-options"><button id="notes-toggle" class="setting-button" aria-pressed="true"><span class="toggle-track"><span></span></span><span id="notes-label">Notes on</span></button><button id="font-button" class="setting-button" aria-label="Change text size, currently standard"><span aria-hidden="true">Aa</span><span id="font-label">Text size: standard</span></button><button class="setting-button" data-open-bookmarks>My bookmarks <span id="reader-bookmark-count">0</span></button></div></div>
           <div class="section-heading"><div><p class="eyebrow" id="section-eyebrow"></p><h2 id="section-title"></h2><p id="section-description"></p></div><span class="section-folio" id="section-folio"></span></div>
           <div class="column-headings"><span><span class="column-dot"></span> ORIGINAL TEXT <small>Fitzgerald, 1925</small></span><span><span class="column-dot modern-dot"></span> IN PLAIN ENGLISH <small>Paragraph by paragraph</small></span></div>

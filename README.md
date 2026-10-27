@@ -10,7 +10,7 @@ An all-English companion to *The Great Gatsby*: **all nine chapters, 1,609 align
 
 ## Read any chapter
 
-Choose from nine chapter cards on the reading page, the sidebar chapter selector, or the selector above the reader. Every chapter has a continuous set of scenes, original text, a paragraph-aligned reading aid, and a direct link to its practice set.
+Chapters 1–9 are listed as direct buttons in the sidebar and in a persistent chapter bar above the reading area, including on phones. Click any chapter to start reading it. The complete chapter cards also appear before the study tools. Every chapter has a continuous set of scenes, original text, a paragraph-aligned reading aid, and a direct link to its practice set.
 
 | Chapter | Paragraphs | Scenes |
 | --- | ---: | ---: |
@@ -140,7 +140,7 @@ A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 29 a
 
 Tests cover narration text coverage, male voice selection, chunk limits, stale-result protection, preview integrity, safe playback speeds, complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
 
-Browser checks cover all nine reading selectors, the last paragraph, the schedule, five relationship filters, map selection, evidence-to-reader navigation, cross-chapter bookmarks after refresh, whole-book search, corresponding chapter practice, and widths of 320, 390, 768, and 1024 pixels. See [full-novel verification](docs/validation/full-novel.md) and [practice verification](docs/validation/practice-library.md).
+Browser checks cover all nine direct chapter buttons, the last paragraph, the schedule, five relationship filters, map selection, evidence-to-reader navigation, cross-chapter bookmarks after refresh, whole-book search, corresponding chapter practice, and widths of 320, 390, 768, and 1024 pixels. See [full-novel verification](docs/validation/full-novel.md) and [practice verification](docs/validation/practice-library.md).
 
 ## Privacy and license
 

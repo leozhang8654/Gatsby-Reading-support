@@ -33,12 +33,13 @@
   function bookmarkIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg>'; }
   function chapterOf(p) { return D.chapters[p.chapter-1]; }
   function refLabel(p) { return `Chapter ${chapterOf(p).roman} · §${pad(p.localId)}`; }
-  function chapterOptions(current) { return D.chapters.map(c=>`<option value="${c.number}" ${c.number===current?'selected':''}>Chapter ${c.roman} · ${escape(c.title)}</option>`).join(''); }
   function renderChapters() {
     const current=D.sections[state.section].chapter;
-    $('#chapter-grid').innerHTML=D.chapters.map(c=>`<button class="chapter-card" data-chapter="${c.number}" aria-current="${c.number===current}"><b>${c.roman}</b><span>Chapter ${c.roman}<small>${escape(c.title)}</small><small>${c.end-c.start+1} paragraphs · ${c.lastSection-c.firstSection+1} scenes →</small></span></button>`).join('');
-    $('#chapter-select').innerHTML=chapterOptions(current);
-    $('#reader-chapter-select').innerHTML=chapterOptions(current);
+    $('#chapter-grid').innerHTML=D.chapters.map(c=>`<button class="chapter-card" data-chapter="${c.number}" aria-current="${c.number===current}"><b>${c.roman}</b><span>Chapter ${c.number}<small>${escape(c.title)}</small><small>${c.end-c.start+1} paragraphs · ${c.lastSection-c.firstSection+1} scenes →</small></span></button>`).join('');
+    $('#sidebar-chapter-nav').innerHTML=D.chapters.map(c=>`<button class="sidebar-chapter-button" data-chapter="${c.number}" aria-current="${c.number===current?'page':'false'}" aria-label="Read Chapter ${c.number}: ${escape(c.title)}">Chapter ${c.number}</button>`).join('');
+    $('#reader-chapter-nav').innerHTML=D.chapters.map(c=>`<button class="reader-chapter-button" data-chapter="${c.number}" aria-current="${c.number===current?'page':'false'}" aria-label="Read Chapter ${c.number}: ${escape(c.title)}"><span class="chapter-word">Chapter</span><span>${c.number}</span></button>`).join('');
+    $('#reading-chapter-current').textContent=`Now reading: ${current} / 9`;
+    $('#reader-chapter-name').textContent=`Chapter ${current} · ${D.chapters[current-1].title}`;
     const c=D.chapters[current-1],read=C.completedParagraphs(state.completed.filter(i=>D.sections[i].chapter===current),D.sections);
     $('#current-chapter-progress').textContent=`${read} / ${c.end-c.start+1} paragraphs marked read in Chapter ${c.roman}`;
   }
@@ -51,7 +52,8 @@
     $('#scene-nav').hidden=isPractice;
     $('#practice-nav').hidden=!isPractice;
     $('#sidebar-scope').textContent=isPractice?'PRACTICE · ALL CHAPTERS':`CHAPTER ${D.chapters[chapter-1].roman}`;
-    $('#sidebar-chapter-picker').hidden=isPractice;
+    $('#sidebar-reading-chapters').hidden=isPractice;
+    $('#reading-chapter-bar').hidden=state.view!=='read';
     $('#sidebar-scope-count').textContent=isPractice?'126 questions':`${chapterSections.length} scenes`;
     if(isPractice){
       const current=practice.activeSetId();
@@ -181,6 +183,7 @@
     $('#glossary-results').innerHTML = words.length ? words.map(({p,w})=>`<button class="glossary-word" data-word="${escape(w.term)}" data-paragraph="${p.id}"><strong>${escape(w.term)} <span aria-hidden="true">${state.words.includes(`${p.id}|${w.term}`)?'✓':'＋'}</span></strong><span>${escape(w.meaning)}</span><small>${refLabel(p)} · View context & save →</small></button>`).join('') : '<p class="muted">No matching words. Try a shorter word or a different definition.</p>';
   }
   function renderView() {
+    document.documentElement.classList.toggle('reading-active',state.view==='read');
     narration.stop();
     observer?.disconnect();
     $$('.view').forEach(el=>el.hidden=el.id!==`${state.view}-view`);
@@ -280,7 +283,7 @@
   $('#view-saved-words').addEventListener('click',()=>{$('#word-dialog').close();vocabTab='saved';go('vocab');});
   $('#save-word').addEventListener('click',()=>{if(!currentWord)return;const has=state.words.includes(currentWord.key);state.words=has?state.words.filter(k=>k!==currentWord.key):[...state.words,currentWord.key];syncWordButton();renderSidebar();if(state.view==='vocab')renderVocab();save();toast(has?'Word removed from your vocabulary':'Word saved to your vocabulary');});
   document.addEventListener('input',e=>{if(e.target.id==='glossary-search'){glossaryQuery=e.target.value;renderGlossaryResults();}});
-  document.addEventListener('change',e=>{if(e.target.matches('[data-chapter-select]')){const c=D.chapters[Number(e.target.value)-1];go('read',c.firstSection,c.start);}if(e.target.id==='world-person'){world.selectPerson(e.target.value);renderReview();}if(e.target.matches('input[name=practice-answer]'))practice.selectAnswer(Number(e.target.value));});
+  document.addEventListener('change',e=>{if(e.target.id==='world-person'){world.selectPerson(e.target.value);renderReview();}if(e.target.matches('input[name=practice-answer]'))practice.selectAnswer(Number(e.target.value));});
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.target.matches('input,textarea,[contenteditable]')&&!$('dialog[open]')){e.preventDefault();openSearch();}if(e.key==='Escape')closeMenu();});
   $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}));
   window.addEventListener('hashchange',()=>{const id=applyHash();renderView();if(id)requestAnimationFrame(()=>focusParagraph(id));});
