@@ -2,6 +2,7 @@
   'use strict';
   const D = window.GATSBY;
   const C = window.GatsbyCore;
+  const narration = window.GatsbyNarration;
   const $ = (selector, parent = document) => parent.querySelector(selector);
   const $$ = (selector, parent = document) => [...parent.querySelectorAll(selector)];
   const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -119,7 +120,7 @@
     $('#section-description').textContent = s.description;
     $('#section-folio').textContent = String(s.scene).padStart(2,'0');
     const names = {language:'Language',reading:'Reading',context:'Context'};
-    $('#paragraphs').innerHTML = D.paragraphs.filter(p => p.id >= s.start && p.id <= s.end).map(p => `<article class="paragraph-pair" id="p${p.id}" data-pair="${p.id}" aria-label="${refLabel(p)}, original and plain English"><div class="passage passage-original"><div class="passage-heading"><span class="para-ref">§ ${pad(p.localId)}</span><span class="mobile-column-label">ORIGINAL</span><button class="bookmark-button original-bookmark" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div><p class="text" lang="en">${originalMarkup(p)}</p>${p.notes.length ? `<div class="note-list original-notes">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div><div class="passage passage-modern"><div class="passage-heading"><span class="para-ref">§ ${pad(p.localId)}</span><button class="bookmark-button" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div><p class="text" lang="en">${escape(p.modern)}</p>${p.adaptation==='already-clear'?'<p class="clear-wording">Original wording is already clear.</p>':''}${p.notes.length ? `<div class="note-list">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div></article>${scheduleAfter(p)}`).join('');
+    $('#paragraphs').innerHTML = D.paragraphs.filter(p => p.id >= s.start && p.id <= s.end).map(p => `<article class="paragraph-pair" id="p${p.id}" data-pair="${p.id}" aria-label="${refLabel(p)}, original and plain English"><div class="passage passage-original"><div class="passage-heading"><span class="para-ref">§ ${pad(p.localId)}</span><span class="mobile-column-label">ORIGINAL</span><button class="bookmark-button original-bookmark" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div>${narration.button(p,'original')}<p class="text" lang="en">${originalMarkup(p)}</p>${p.notes.length ? `<div class="note-list original-notes">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div><div class="passage passage-modern"><div class="passage-heading"><span class="para-ref">§ ${pad(p.localId)}</span><button class="bookmark-button" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div>${narration.button(p,'modern')}<p class="text" lang="en">${escape(p.modern)}</p>${p.adaptation==='already-clear'?'<p class="clear-wording">Original wording is already clear.</p>':''}${p.notes.length ? `<div class="note-list">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div></article>${scheduleAfter(p)}`).join('');
     const done = state.completed.includes(state.section);
     $('#section-end-copy').textContent = done ? 'Scene complete. Revisit it any time.' : `${s.end-s.start+1} paragraphs in this scene. Finished reading? Save your progress below.`;
     $('#prev-section').disabled = state.section === 0;
@@ -141,7 +142,7 @@
     if(!block)return '';
     const modern=[['Get out of bed','6:00','a.m.'],['Exercise with dumbbells; practise climbing walls','6:15–6:30','a.m.'],['Study electricity and other subjects','7:15–8:15','a.m.'],['Work','8:30 a.m.–4:30 p.m.',''],['Play baseball and other sports','4:30–5:00','p.m.'],['Practise speaking clearly and carrying myself confidently','5:00–6:00','p.m.'],['Study inventions that people need','7:00–9:00','p.m.']];
     const table=(rows,title)=>`<table class="source-table"><caption>${title}</caption><tbody>${rows.map(row=>`<tr>${row.map(cell=>`<td>${escape(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-    return `<article class="paragraph-pair schedule-pair" aria-label="Gatsby's childhood schedule"><div class="passage passage-original">${table(block.rows,'Original schedule · after §110')}</div><div class="passage passage-modern">${table(modern,'The schedule in plain English')}</div></article>`;
+    return `<article class="paragraph-pair schedule-pair" data-schedule="${p.id}" aria-label="Gatsby's childhood schedule"><div class="passage passage-original">${narration.button(p,'table-original')}${table(block.rows,'Original schedule · after §110')}</div><div class="passage passage-modern">${narration.button(p,'table-modern')}${table(modern,'The schedule in plain English')}</div></article>`;
   }
   function renderReview() {
     world.render();
@@ -180,6 +181,7 @@
     $('#glossary-results').innerHTML = words.length ? words.map(({p,w})=>`<button class="glossary-word" data-word="${escape(w.term)}" data-paragraph="${p.id}"><strong>${escape(w.term)} <span aria-hidden="true">${state.words.includes(`${p.id}|${w.term}`)?'✓':'＋'}</span></strong><span>${escape(w.meaning)}</span><small>${refLabel(p)} · View context & save →</small></button>`).join('') : '<p class="muted">No matching words. Try a shorter word or a different definition.</p>';
   }
   function renderView() {
+    narration.stop();
     observer?.disconnect();
     $$('.view').forEach(el=>el.hidden=el.id!==`${state.view}-view`);
     $$('.main-tabs [data-view]').forEach(b=>{const active=b.dataset.view===state.view;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
@@ -241,6 +243,7 @@
   }
   document.addEventListener('click',event=>{
     const el=event.target.closest('button,a');if(!el)return;
+    if(narration.onClick(el))return;
     if(world.onClick(el)){event.preventDefault();renderReview();return;}
     if(el.matches('[data-chapter]')){const c=D.chapters[Number(el.dataset.chapter)-1];go('read',c.firstSection,c.start);return;}
     if(el.matches('[data-chapter-practice]')){go('quiz');practice.openLink(`chapter-${el.dataset.chapterPractice}`);return;}
@@ -253,7 +256,7 @@
     if(el.matches('[data-go]')){go(el.dataset.go);return;}
     if(el.matches('[data-section]')){go('read',Number(el.dataset.section));return;}
     if(el.matches('[data-evidence]')){const id=Number(el.dataset.evidence);$$('dialog[open]').forEach(d=>d.close());go('read',C.locateSection(id,D.sections),id);return;}
-    if(el.matches('[data-mode]')){state.mode=el.dataset.mode;syncSettings();save();return;}
+    if(el.matches('[data-mode]')){narration.stop();state.mode=el.dataset.mode;syncSettings();save();return;}
     if(el.matches('[data-word]')){openWord(Number(el.dataset.paragraph),el.dataset.word);return;}
     if(el.matches('[data-bookmark]')){const id=Number(el.dataset.bookmark),has=state.bookmarks.includes(id);state.bookmarks=has?state.bookmarks.filter(x=>x!==id):[...state.bookmarks,id];syncBookmarks();renderSidebar();save();toast(has?'Bookmark removed':'Paragraph saved. Find it in My bookmarks.');return;}
     if(el.matches('[data-remove-bookmark]')){state.bookmarks=state.bookmarks.filter(id=>id!==Number(el.dataset.removeBookmark));renderBookmarks();renderSidebar();syncBookmarks();save();return;}

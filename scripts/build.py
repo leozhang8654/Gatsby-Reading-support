@@ -10,6 +10,13 @@ ROOT = Path(__file__).resolve().parents[1]
 def read(name):
     return json.loads((ROOT / 'data' / name).read_text())
 
+# The WASM binary and glue must match the exact browser bundle. Mismatched
+# ONNX Runtime releases load successfully but fail at first inference.
+provenance = json.loads((ROOT/'dist/vendor/provenance.json').read_text())
+for vendor in provenance['files']:
+    raw = (ROOT/'dist/vendor'/vendor['path']).read_bytes()
+    assert len(raw) == vendor['bytes'] and hashlib.sha256(raw).hexdigest() == vendor['sha256'], 'Voice runtime checksum changed'
+
 paragraphs = read('chapter-one.json')
 meta = read('source.json')
 sections = read('sections.json')

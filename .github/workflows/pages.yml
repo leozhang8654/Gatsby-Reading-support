@@ -26,6 +26,9 @@ jobs:
           node --check dist/practice.js
           node --check dist/practice-ui.js
           node --check dist/relationships.js
+          node --check dist/narration-core.js
+          node --check dist/narration.js
+          node --check dist/narration-worker.js
           node --test tests/*.test.mjs
           git diff --exit-code -- dist/content.js dist/practice-content.js dist/chapter-one-original.html dist/book-original.html
       - name: Configure Pages

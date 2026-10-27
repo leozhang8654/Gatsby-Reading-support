@@ -4,7 +4,7 @@ Read closely. Connect the whole story.
 
 [Read the complete novel](https://leozhang8654.github.io/gatsby-chapter-one/) · [Explore character relationships](https://leozhang8654.github.io/gatsby-chapter-one/#review) · [Choose your practice](https://leozhang8654.github.io/gatsby-chapter-one/#quiz)
 
-An all-English companion to *The Great Gatsby*: **all nine chapters, 1,609 aligned original and plain-English paragraphs, a whole-book relationship map, and 126 practice questions**.
+An all-English companion to *The Great Gatsby*: **all nine chapters, 1,609 aligned original and plain-English paragraphs, a whole-book relationship map, male AI narration for every paragraph, and 126 practice questions**.
 
 ![The whole-book character relationship map](docs/screenshots/relationships.png)
 
@@ -33,6 +33,20 @@ The first chapter’s original text, adaptations, definitions, paragraph IDs, an
 A readable [complete original edition without JavaScript](https://leozhang8654.github.io/gatsby-chapter-one/book-original.html) is also included. Chapter links such as `#chapter/9/110` open a particular paragraph in the parallel reader; existing `#read/…` links still work.
 
 ![All nine chapters are available in the reader](docs/screenshots/reading-tools.png)
+
+## Listen to every paragraph
+
+Each original and plain-English paragraph has a visible **Listen** button. Narration uses **Michael**, the American English male preset in [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M), an Apache 2.0 open-weight model. This is neural speech; the site does not substitute a system voice.
+
+A persistent player shows the chapter, paragraph, text version, and generation/playback progress. Pause, resume, replay from the beginning, stop, or choose 0.75×–1.5× playback. Changing passages replaces the previous audio; changing reading scenes, tabs, or layout stops it. The Chapter IX schedule can also be read aloud in either version.
+
+The first paragraph of each chapter has prepared original and plain-English audio for a quick start. Other passages are generated on the visitor’s device. First use can download about **120 MB** (92.4 MB model plus browser runtime and voice data); reading alone does not download it. Model files are cached by the browser; complete generated passages use a bounded 48 MiB audio cache. Private browsing, quota restrictions, or clearing browser data can remove caches. No paid speech API or key is required.
+
+Long paragraphs are split at punctuation or word boundaries into bounded model inputs, preserving every word through the ending. Generation happens in a worker so the reader remains usable. Playback can begin while later parts are prepared. Speed depends on the device; slower devices may pause to prepare the next part.
+
+Narration needs HTTPS or a localhost server and a current browser with WebAssembly and workers. Voice files are fetched from Hugging Face; narration text stays on the device. Only the preset male voice is used. The unmodified browser library and matching runtime files are bundled in `dist/vendor/`, with source URLs, versions, checksums, and licenses. See [voice credits](https://leozhang8654.github.io/gatsby-chapter-one/voice-credits.html) and [narration verification](docs/validation/narration.md).
+
+![Visible paragraph narration and persistent controls](docs/screenshots/narration.png)
 
 ## Follow the whole-book relationships
 
@@ -77,7 +91,7 @@ Paragraph numbers restart in each chapter and are not printed page numbers. Deco
 
 ## Run locally
 
-Static HTML, CSS, and JavaScript with no third-party runtime dependencies. Requires Python 3 and Node.js 20 or later. No dependency installation is needed.
+Static HTML, CSS, and JavaScript with no front-end framework or dependency installation required for normal builds. Requires Python 3 and Node.js 20 or later. No dependency installation is needed.
 
 ```sh
 npm run build
@@ -99,6 +113,9 @@ Open [the local site](http://127.0.0.1:4173/).
 | `data/source.json` | Version and source checksums |
 | `scripts/import_book.py` | Import the established Gutenberg HTML source |
 | `scripts/build.py` | Validate data and generate browser bundles and original editions |
+| `dist/narration-core.js`, `narration-worker.js`, `narration.js` | Text chunking, on-device speech, caching, and playback controls |
+| `dist/audio/` | Prepared chapter openings, keyed by exact text checksum |
+| `dist/vendor/` | Unmodified, pinned browser voice runtime and license notices |
 | `dist/relationships.js` | Interactive map, character focus, category filters, and evidence cards |
 | `dist/practice.js` | Question selection, scoring, saved-state validation, and migration |
 | `dist/practice-ui.js` | Practice library, feedback, and shared evidence dialog |
@@ -106,11 +123,22 @@ Open [the local site](http://127.0.0.1:4173/).
 
 After editing source data, rebuild and commit generated files too. The build verifies all 1,609 paragraphs, aligned adaptations, continuous scenes, exact source checksums, source HTML wording, vocabulary occurrences, and evidence references. The original Chapter I checksum is independently retained.
 
+### Regenerate optional opening audio
+
+Normal builds use the committed MP3 previews. To regenerate changed openings, install the authoring packages into the ignored working directory, then run the generator (requires `ffmpeg`):
+
+```sh
+npm install --prefix work/narration --ignore-scripts kokoro-js@1.2.1 @huggingface/transformers@3.8.1
+node scripts/generate_voice_previews.mjs work/narration
+```
+
+Previews are keyed by the normalized passage’s SHA-256. A changed passage cannot accidentally use old narration. The generator uses the same male actor, synthesis pace, and chunking policy as the browser.
+
 ## Publish and verify
 
-A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 21 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
+A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 29 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
 
-Tests cover complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
+Tests cover narration text coverage, male voice selection, chunk limits, stale-result protection, preview integrity, safe playback speeds, complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
 
 Browser checks cover all nine reading selectors, the last paragraph, the schedule, five relationship filters, map selection, evidence-to-reader navigation, cross-chapter bookmarks after refresh, whole-book search, corresponding chapter practice, and widths of 320, 390, 768, and 1024 pixels. See [full-novel verification](docs/validation/full-novel.md) and [practice verification](docs/validation/practice-library.md).
 
@@ -118,4 +146,4 @@ Browser checks cover all nine reading selectors, the last paragraph, the schedul
 
 Study records stay in this browser’s localStorage and are not uploaded or synchronized. No accounts, analytics, or online AI calls. Google Fonts supplies typefaces with system-font fallbacks; hosting processes normal web requests.
 
-Code and new supporting content use the MIT license. See the source notice for the public-domain original and transcription. The MIT license does not claim exclusive rights to the novel.
+The reader’s own code and new supporting content use the MIT license. Bundled third-party voice/runtime files retain the licenses listed in the voice credits. See the source notice for the public-domain original and transcription. The MIT license does not claim exclusive rights to the novel.
