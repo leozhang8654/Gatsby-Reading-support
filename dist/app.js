@@ -115,14 +115,28 @@
       $('.bookmark-label',b).textContent=saved?'Saved':'Save paragraph';
     });
   }
+  function paragraphBookmark(p,kind,compact=false) {
+    const saved=state.bookmarks.includes(p.id);
+    return `<button class="bookmark-button${kind==='original'&&!compact?' original-bookmark':''}" data-bookmark="${p.id}" aria-pressed="${saved}" aria-label="${saved?'Remove bookmark for':'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${saved?'Saved':'Save paragraph'}</span></button>`;
+  }
+  function renderColumn(group,kind) {
+    const names={language:'Language',reading:'Reading',context:'Context'};
+    return group.map((p,index)=>{
+      const reference=`§ ${pad(p.localId)}`;
+      const tools=index?`<details class="turn-tools"><summary aria-label="${refLabel(p)} · ${kind==='original'?'Original':'Plain English'} tools">${reference}<span aria-hidden="true">⌄</span></summary><div class="turn-tools-panel">${narration.button(p,kind)}${paragraphBookmark(p,kind,true)}</div></details>`:`<div class="passage-heading"><span class="para-ref">${reference}${group.length>1?`–${pad(group.at(-1).localId)}`:''}</span>${kind==='original'?'<span class="mobile-column-label">ORIGINAL</span>':''}${paragraphBookmark(p,kind)}</div>${narration.button(p,kind)}`;
+      const notes=p.notes.length?`<div class="note-list${kind==='original'?' original-notes':''}">${p.notes.map(n=>`<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>`:'';
+      return `<div class="reading-fragment${index?' dialogue-continuation':''}" ${kind==='original'?`id="p${p.id}" data-pair="${p.id}"`:`data-modern-pair="${p.id}"`} data-fragment="${p.id}" data-text-kind="${kind}">${tools}<p class="text" lang="en">${kind==='original'?originalMarkup(p):escape(p.modern)}</p>${kind==='modern'&&p.adaptation==='already-clear'?'<p class="clear-wording">Original wording is already clear.</p>':''}${notes}</div>`;
+    }).join('');
+  }
   function renderReader() {
     const s = D.sections[state.section], chapter=D.chapters[s.chapter-1];
     $('#section-eyebrow').textContent = `CHAPTER ${chapter.roman} · SCENE ${s.scene} / ${chapter.lastSection-chapter.firstSection+1} · §${pad(s.start-chapter.start+1)}—${pad(s.end-chapter.start+1)}`;
     $('#section-title').textContent = s.title;
     $('#section-description').textContent = s.description;
     $('#section-folio').textContent = String(s.scene).padStart(2,'0');
-    const names = {language:'Language',reading:'Reading',context:'Context'};
-    $('#paragraphs').innerHTML = D.paragraphs.filter(p => p.id >= s.start && p.id <= s.end).map(p => `<article class="paragraph-pair" id="p${p.id}" data-pair="${p.id}" aria-label="${refLabel(p)}, original and plain English"><div class="passage passage-original"><div class="passage-heading"><span class="para-ref">§ ${pad(p.localId)}</span><span class="mobile-column-label">ORIGINAL</span><button class="bookmark-button original-bookmark" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div>${narration.button(p,'original')}<p class="text" lang="en">${originalMarkup(p)}</p>${p.notes.length ? `<div class="note-list original-notes">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div><div class="passage passage-modern"><div class="passage-heading"><span class="para-ref">§ ${pad(p.localId)}</span><button class="bookmark-button" data-bookmark="${p.id}" aria-pressed="${state.bookmarks.includes(p.id)}" aria-label="${state.bookmarks.includes(p.id) ? 'Remove bookmark for' : 'Bookmark'} ${refLabel(p)}">${bookmarkIcon()}<span class="bookmark-label">${state.bookmarks.includes(p.id)?'Saved':'Save paragraph'}</span></button></div>${narration.button(p,'modern')}<p class="text" lang="en">${escape(p.modern)}</p>${p.adaptation==='already-clear'?'<p class="clear-wording">Original wording is already clear.</p>':''}${p.notes.length ? `<div class="note-list">${p.notes.map(n => `<div class="reading-note"><span class="note-kind">${names[n.kind]}</span>${escape(n.text)}</div>`).join('')}</div>` : ''}</div></article>${scheduleAfter(p)}`).join('');
+    const selected=D.paragraphs.filter(p=>p.id>=s.start&&p.id<=s.end);
+    const groups=C.groupParagraphs(selected,chapter.blocks.map(b=>chapter.start+b.after-1));
+    $('#paragraphs').innerHTML=groups.map(group=>`<article class="paragraph-pair paragraph-group" style="--fragment-count:${group.length}" data-group-start="${group[0].id}" data-group-end="${group.at(-1).id}" aria-label="${refLabel(group[0])}${group.length>1?` through §${pad(group.at(-1).localId)}`:''}, original and plain English"><div class="passage passage-original">${renderColumn(group,'original')}</div><div class="passage passage-modern">${renderColumn(group,'modern')}</div></article>${scheduleAfter(group.at(-1))}`).join('');
     const done = state.completed.includes(state.section);
     $('#section-end-copy').textContent = done ? 'Scene complete. Revisit it any time.' : `${s.end-s.start+1} paragraphs in this scene. Finished reading? Save your progress below.`;
     $('#prev-section').disabled = state.section === 0;
@@ -134,9 +148,9 @@
     if ('IntersectionObserver' in window) {
       observer = new IntersectionObserver(entries => {
         const entry = entries.filter(e => e.isIntersecting).sort((a,b) => a.boundingClientRect.top-b.boundingClientRect.top)[0];
-        if (entry && state.view === 'read') { state.lastParagraph = Number(entry.target.dataset.pair); clearTimeout(saveTimer); saveTimer = setTimeout(save, 300); }
+        if (entry && state.view === 'read') { state.lastParagraph = Number(entry.target.dataset.fragment); clearTimeout(saveTimer); saveTimer = setTimeout(save, 300); }
       }, {rootMargin:'-100px 0px -55% 0px',threshold:0});
-      $$('.paragraph-pair[data-pair]').forEach(el => observer.observe(el));
+      $$('.reading-fragment[data-fragment]').forEach(el => observer.observe(el));
     }
   }
   function scheduleAfter(p) {
@@ -194,7 +208,7 @@
   const practice = window.GatsbyPracticeUI.create({data:D.practice,legacy:saved?.quiz,escape,evidence,toast,onChange:renderSidebar});
   const world = window.GatsbyRelationships.create({data:D.world,escape,evidence});
   function closeMenu() { $('.sidebar').classList.remove('open');$('#menu-button').setAttribute('aria-expanded','false'); }
-  function go(view, section = state.section, paragraph = null, overview = false, quiet = false) {
+  function go(view, section = state.section, paragraph = null, overview = false, quiet = false, readingKind = 'original') {
     state.view=view;state.section=section;
     if(view==='quiz')practice.showHub();
     if(paragraph)state.lastParagraph=paragraph;
@@ -203,15 +217,20 @@
     closeMenu();renderView();
     requestAnimationFrame(()=>{
       if(overview)window.scrollTo({top:0,behavior:'instant'});
-      else if(paragraph&&view==='read')focusParagraph(paragraph,quiet);
+      else if(paragraph&&view==='read')focusParagraph(paragraph,quiet,readingKind);
       else if(view==='read')$('.section-heading').scrollIntoView({block:'start'});
       else window.scrollTo({top:0,behavior:'instant'});
       if(!paragraph&&!quiet)$('#main').focus({preventScroll:true});
     });
   }
-  function focusParagraph(id,quiet=false) {
-    $$('.paragraph-pair.is-focused').forEach(el=>el.classList.remove('is-focused'));
-    const el=$(`#p${id}`);if(el){el.classList.add('is-focused');el.scrollIntoView({block:'start'});if(!quiet){el.setAttribute('tabindex','-1');el.focus({preventScroll:true});}}
+  function focusParagraph(id,quiet=false,kind='original') {
+    $$('.reading-fragment.is-focused').forEach(el=>el.classList.remove('is-focused'));
+    const modern=state.mode==='modern'||(state.mode==='parallel'&&kind==='modern');
+    const el=$(modern?`[data-modern-pair="${id}"]`:`#p${id}`);
+    if(el){
+      $$(`[data-fragment="${id}"]`).forEach(p=>p.classList.add('is-focused'));
+      el.scrollIntoView({block:'start'});if(!quiet){el.setAttribute('tabindex','-1');el.focus({preventScroll:true});}
+    }
   }
   function openWord(id, term) {
     const p=D.paragraphs.find(p=>p.id===id), w=p?.vocab.find(w=>w.term===term);if(!w)return;
@@ -245,7 +264,7 @@
   }
   document.addEventListener('click',event=>{
     const el=event.target.closest('button,a');if(!el)return;
-    if(narration.onClick(el))return;
+    if(narration.onClick(el)){el.closest('.turn-tools')?.removeAttribute('open');return;}
     if(world.onClick(el)){event.preventDefault();renderReview();return;}
     if(el.matches('[data-chapter]')){const c=D.chapters[Number(el.dataset.chapter)-1];go('read',c.firstSection,c.start);narration.chapterChanged(c.number);return;}
     if(el.matches('[data-chapter-practice]')){go('quiz');practice.openLink(`chapter-${el.dataset.chapterPractice}`);return;}
@@ -260,7 +279,7 @@
     if(el.matches('[data-evidence]')){const id=Number(el.dataset.evidence);$$('dialog[open]').forEach(d=>d.close());go('read',C.locateSection(id,D.sections),id);return;}
     if(el.matches('[data-mode]')){state.mode=el.dataset.mode;syncSettings();save();return;}
     if(el.matches('[data-word]')){openWord(Number(el.dataset.paragraph),el.dataset.word);return;}
-    if(el.matches('[data-bookmark]')){const id=Number(el.dataset.bookmark),has=state.bookmarks.includes(id);state.bookmarks=has?state.bookmarks.filter(x=>x!==id):[...state.bookmarks,id];syncBookmarks();renderSidebar();save();toast(has?'Bookmark removed':'Paragraph saved. Find it in My bookmarks.');return;}
+    if(el.matches('[data-bookmark]')){el.closest('.turn-tools')?.removeAttribute('open');const id=Number(el.dataset.bookmark),has=state.bookmarks.includes(id);state.bookmarks=has?state.bookmarks.filter(x=>x!==id):[...state.bookmarks,id];syncBookmarks();renderSidebar();save();toast(has?'Bookmark removed':'Paragraph saved. Find it in My bookmarks.');return;}
     if(el.matches('[data-remove-bookmark]')){state.bookmarks=state.bookmarks.filter(id=>id!==Number(el.dataset.removeBookmark));renderBookmarks();renderSidebar();syncBookmarks();save();return;}
     if(el.matches('[data-remove-word]')){state.words=state.words.filter(key=>key!==el.dataset.removeWord);renderVocab();renderSidebar();save();toast('Word removed from your vocabulary');return;}
     if(el.matches('[data-reveal-word]')){revealed.add(el.dataset.revealWord);renderVocab();return;}
@@ -270,7 +289,7 @@
     if(el.closest('.brand')){event.preventDefault();go('read',0,null,true);}
   });
   $('#notes-toggle').addEventListener('click',()=>{state.notes=!state.notes;
-    $$('#paragraphs [data-pair]').forEach(pair=>{const p=D.paragraphs[Number(pair.dataset.pair)-1];$('.passage-original .text',pair).innerHTML=originalMarkup(p);});
+    $$('#paragraphs [data-pair]').forEach(pair=>{const p=D.paragraphs[Number(pair.dataset.pair)-1];$('.text',pair).innerHTML=originalMarkup(p);});
     syncSettings();save();});
   $('#font-button').addEventListener('click',()=>{state.font=state.font===22?18:state.font+2;syncSettings();save();toast(`Text size: ${fontName()}`);});
   $('#theme-button').addEventListener('click',()=>{state.theme=state.theme==='light'?'dark':'light';syncSettings();save();});
@@ -289,7 +308,7 @@
   $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}));
   window.addEventListener('hashchange',()=>{const id=applyHash();renderView();if(id)requestAnimationFrame(()=>focusParagraph(id));});
   window.addEventListener('pagehide',()=>{clearTimeout(saveTimer);save();practice.save();});
-  narration.attachReader({getChapter:()=>D.sections[state.section].chapter,onPosition:(id,table)=>{if(state.view!=='read')return;const section=C.locateSection(id,D.sections);if(state.section!==section)go('read',section,id,false,true);else focusParagraph(id,true);if(table)requestAnimationFrame(()=>document.querySelector(`[data-schedule="${id}"]`)?.scrollIntoView({block:'start'}));}});
+  narration.attachReader({getChapter:()=>D.sections[state.section].chapter,onPosition:(id,table,kind)=>{if(state.view!=='read')return;const section=C.locateSection(id,D.sections);if(state.section!==section)go('read',section,id,false,true,kind);else focusParagraph(id,true,kind);if(table)requestAnimationFrame(()=>document.querySelector(`[data-schedule="${id}"]`)?.scrollIntoView({block:'start'}));}});
   const initialId=applyHash();renderView();
   if(initialId)requestAnimationFrame(()=>focusParagraph(initialId));
   else if(!location.hash&&state.view==='read'&&state.lastParagraph&&C.locateSection(state.lastParagraph,D.sections)===state.section&&state.lastParagraph>D.sections[state.section].start)requestAnimationFrame(()=>focusParagraph(state.lastParagraph));

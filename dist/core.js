@@ -5,6 +5,19 @@
   function locateSection(id, sections) {
     return sections.findIndex(section => id >= section.start && id <= section.end);
   }
+  function groupParagraphs(paragraphs,breakAfter=[]) {
+    const boundaries=new Set(breakAfter),groups=[];
+    const verse=p=>/<br\s*\/?\s*>/i.test(p.originalHtml||'');
+    const dialogue=p=>/^[“"‘]/u.test(p.original.trim())&&!verse(p);
+    const length=p=>Math.max(p.original.length,p.modern.length);
+    for(let i=0;i<paragraphs.length;i++){
+      const p=paragraphs[i],group=groups.at(-1),last=group?.at(-1),next=paragraphs[i+1];
+      const bridge=group?.some(dialogue)&&p.original.length<=180&&next&&dialogue(next);
+      if(group&&group.length<8&&last.chapter===p.chapter&&last.id+1===p.id&&!boundaries.has(last.id)&&!verse(last)&&!verse(p)&&(dialogue(p)||bridge)&&group.reduce((n,p)=>n+length(p),0)+length(p)<=1800)group.push(p);
+      else groups.push([p]);
+    }
+    return groups;
+  }
   function search(paragraphs, query) {
     const q = normalize(query);
     if (!q) return [];
@@ -48,7 +61,7 @@
   function completedParagraphs(completed, sections) {
     return unique(completed).reduce((total, index) => total + (sections[index] ? sections[index].end - sections[index].start + 1 : 0), 0);
   }
-  const api = {normalize, locateSection, search, score, cleanState, completedParagraphs};
+  const api = {normalize, groupParagraphs, locateSection, search, score, cleanState, completedParagraphs};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.GatsbyCore = api;
 })(typeof window !== 'undefined' ? window : globalThis);

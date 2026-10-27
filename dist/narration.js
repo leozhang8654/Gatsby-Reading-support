@@ -77,7 +77,7 @@
     });
     document.querySelectorAll('.is-speaking').forEach(el=>el.classList.remove('is-speaking'));
     if(!session)return;
-    if(segment)document.querySelector(segment.table?`[data-schedule="${segment.id}"]`:`[data-pair="${segment.id}"]`)?.classList.add('is-speaking');
+    if(segment)document.querySelectorAll(segment.table?`[data-schedule="${segment.id}"]`:`[data-fragment="${segment.id}"]`).forEach(el=>el.classList.add('is-speaking'));
     $('#narration-label').textContent=`Chapter ${session.track.chapter} · ${kindName(session.track.kind)}${segment?` · §${String(segment.localId).padStart(3,'0')}`:''}`;
     $('#narration-toggle').textContent=session.wantsPlay?'Ⅱ Pause':'▶ Play';
     $('#narration-toggle').setAttribute('aria-pressed',String(session.wantsPlay));
@@ -92,7 +92,7 @@
     const segment=currentSegment();if(!session||!segment)return;
     const key=`${session.track.chapter}:${segment.key}`;
     if(key===lastFollow&&!force)return;lastFollow=key;
-    if(settings.follow)reader?.onPosition(segment.id,segment.table);
+    if(settings.follow)reader?.onPosition(segment.id,segment.table,session.track.kind);
   }
   async function unlock(){
     if(audio.dataset.unlocked)return;

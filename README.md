@@ -24,7 +24,7 @@ Chapters 1–9 are listed as direct buttons in the sidebar and as chapter cards 
 | VIII | 113 | 8 |
 | IX | 163 | 10 |
 
-Switch between side-by-side, original-only, and plain-English-only layouts. **Notes off** hides both reading notes and inline vocabulary highlights/definition buttons, leaving the original text and formatting intact. Notes on restores both. The preference is saved and applies across chapters. On phones, the original appears above its adaptation. Poems, songs, letters, italics, and Gatsby’s childhood schedule are retained in the original; the schedule also has a plain-English counterpart. Short passages that are already clear retain the original wording and are explicitly labeled.
+Switch between side-by-side, original-only, and plain-English-only layouts. **Notes off** hides both reading notes and inline vocabulary highlights/definition buttons, leaving the original text and formatting intact. Notes on restores both. The preference is saved and applies across chapters. On phones, each reading block shows the original above its adaptation. Consecutive dialogue turns and short connecting narration share a paragraph block, with normal line breaks and aligned columns on wider screens. Small paragraph numbers open each turn’s Listen and Save controls, so short replies do not repeat large cards or toolbars. Source paragraph numbers, evidence links, bookmarks, and audio timings stay unchanged. Poems, songs, letters, italics, and Gatsby’s childhood schedule are retained in the original; the schedule also has a plain-English counterpart. Short passages that are already clear retain the original wording and are explicitly labeled.
 
 Search now covers the **whole book**, both English versions, notes, and vocabulary. Results and bookmarks display chapter-local paragraph references. Reading progress tracks the whole novel and the selected chapter. The glossary offers **342 source-checked definitions**, including selected terms from every chapter. Save words, open their context, and hide meanings to practise recall.
 
@@ -33,6 +33,8 @@ The first chapter’s original text, adaptations, definitions, paragraph IDs, an
 A readable [complete original edition without JavaScript](https://leozhang8654.github.io/gatsby-chapter-one/book-original.html) is also included. Chapter links such as `#chapter/9/110` open a particular paragraph in the parallel reader; existing `#read/…` links still work.
 
 ![All nine chapters are available in the reader](docs/screenshots/reading-tools.png)
+
+![Dialogue flows inside a shared reading paragraph](docs/screenshots/dialogue-reading.png)
 
 ## Listen to the complete book
 
@@ -148,9 +150,9 @@ An optional `--cache-host your-ssh-alias` runs the cache helper over SSH; copy `
 
 ## Publish and verify
 
-A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 31 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
+A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 34 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
 
-Tests cover all 18 complete MP3 checksums, exact audio-to-text coverage, paragraph timelines, chapter progression, offline byte-range responses, continuous-listening defaults, safe playback speeds, complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
+Tests cover dialogue grouping without lost or reordered paragraphs, verse/table boundaries, all 18 complete MP3 checksums, exact audio-to-text coverage, paragraph timelines, chapter progression, offline byte-range responses, continuous-listening defaults, safe playback speeds, complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
 
 **For browser playback checks, select Mute audio before starting and verify that the audio element is muted. Never run audible tests without the user asking.**
 

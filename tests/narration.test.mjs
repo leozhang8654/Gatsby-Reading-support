@@ -88,7 +88,7 @@ test('playback uses complete chapter files and exposes English controls without 
   assert.doesNotMatch(speech,/speechSynthesis|new Worker|KokoroTTS|onnx|generateSpeech/);
   for(const id of ['book-play-chapter','book-save-all','book-download','narration-seek','narration-continuous','narration-follow','narration-download'])assert.ok(page.includes(`id="${id}"`));
   for(const file of ['narration-core.js','audiobook-core.js','narration.js','sw.js'])assert.doesNotMatch(read('dist/'+file),/[\u3400-\u9fff]/u);
-  assert.match(read('dist/app.js'),/narration\.button\(p,'original'\)/);assert.match(read('dist/app.js'),/narration\.button\(p,'modern'\)/);
+  assert.match(read('dist/app.js'),/renderColumn\(group,'original'\)/);assert.match(read('dist/app.js'),/renderColumn\(group,'modern'\)/);assert.match(read('dist/app.js'),/narration\.button\(p,kind\)/);
 });
 test('authoring inputs preserve endings, and the schedule states morning and afternoon times',()=>{
   for(const p of data.paragraphs)for(const field of ['original','modern'])assert.equal(C.split(p[field],360).join(' '),C.normalize(p[field]));

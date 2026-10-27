@@ -114,3 +114,32 @@ test('the complete original preserves the schedule, verse breaks and letters',()
   assert.ok(data.paragraphs.some(p=>p.originalHtml.includes('<br>')));
   assert.ok(data.paragraphs.some(p=>p.chapter===9&&p.original.includes('Dear Mr. Carraway')));
 });
+
+test('the short conversation in Chapter I shares its surrounding prose block',()=>{
+  const groups=core.groupParagraphs(data.paragraphs.filter(p=>p.chapter===1));
+  const conversation=groups.find(g=>g.some(p=>p.localId===38));
+  assert.deepEqual(conversation.map(p=>p.localId),[34,35,36,37,38,39,40,41]);
+  assert.ok(conversation.some(p=>p.original==='“Never.”'));
+});
+test('reading groups preserve every source paragraph in order across all scenes',()=>{
+  for(const scene of data.sections){
+    const selected=data.paragraphs.filter(p=>p.id>=scene.start&&p.id<=scene.end),chapter=data.chapters[scene.chapter-1];
+    const groups=core.groupParagraphs(selected,chapter.blocks.map(b=>chapter.start+b.after-1));
+    assert.deepEqual(groups.flat().map(p=>p.id),selected.map(p=>p.id));
+    for(const group of groups){
+      assert.ok(group.length>=1&&group.length<=8);
+      assert.ok(group.every(p=>p.chapter===scene.chapter));
+      for(const p of group)assert.equal(p,selected.find(source=>source.id===p.id));
+    }
+  }
+});
+test('poetry and the childhood schedule retain their positions outside dialogue groups',()=>{
+  for(const scene of data.sections){
+    const chapter=data.chapters[scene.chapter-1],breaks=chapter.blocks.map(b=>chapter.start+b.after-1);
+    const groups=core.groupParagraphs(data.paragraphs.filter(p=>p.id>=scene.start&&p.id<=scene.end),breaks);
+    for(const group of groups){
+      if(group.some(p=>/<br\s*\/?\s*>/i.test(p.originalHtml)))assert.equal(group.length,1);
+      for(const id of breaks)if(group.some(p=>p.id===id))assert.equal(group.at(-1).id,id);
+    }
+  }
+});
