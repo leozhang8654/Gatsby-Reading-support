@@ -16,6 +16,18 @@
       if(group&&group.length<8&&last.chapter===p.chapter&&last.id+1===p.id&&!boundaries.has(last.id)&&!verse(last)&&!verse(p)&&(dialogue(p)||bridge)&&group.reduce((n,p)=>n+length(p),0)+length(p)<=1800)group.push(p);
       else groups.push([p]);
     }
+    // Keep short replies from becoming lone blocks at a scene or group edge.
+    const adjoining=(a,b)=>a&&b&&a.chapter===b.chapter&&a.id+1===b.id&&!boundaries.has(a.id);
+    for(let i=0;i<groups.length;i++){
+      const group=groups[i];if(group.length!==1||!dialogue(group[0])||group[0].original.length>300)continue;
+      const previous=groups[i-1],next=groups[i+1];
+      if(previous&&adjoining(previous.at(-1),group[0])){
+        if(previous.length<8){previous.push(group[0]);groups.splice(i,1);i--;}
+        else group.unshift(previous.pop());
+      }else if(next&&adjoining(group[0],next[0])){
+        group.push(next.shift());if(!next.length)groups.splice(i+1,1);
+      }
+    }
     return groups;
   }
   function search(paragraphs, query) {

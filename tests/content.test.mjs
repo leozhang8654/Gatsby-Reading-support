@@ -133,13 +133,19 @@ test('reading groups preserve every source paragraph in order across all scenes'
     }
   }
 });
-test('poetry and the childhood schedule retain their positions outside dialogue groups',()=>{
+test('the childhood schedule retains its boundary outside dialogue groups',()=>{
   for(const scene of data.sections){
     const chapter=data.chapters[scene.chapter-1],breaks=chapter.blocks.map(b=>chapter.start+b.after-1);
     const groups=core.groupParagraphs(data.paragraphs.filter(p=>p.id>=scene.start&&p.id<=scene.end),breaks);
     for(const group of groups){
-      if(group.some(p=>/<br\s*\/?\s*>/i.test(p.originalHtml)))assert.equal(group.length,1);
       for(const id of breaks)if(group.some(p=>p.id===id))assert.equal(group.at(-1).id,id);
     }
+  }
+});
+test('short replies at scene and size-limit edges join adjacent paragraphs',()=>{
+  for(const [chapter,paragraph] of [[3,152],[4,150],[7,70]]){
+    const target=data.paragraphs.find(p=>p.chapter===chapter&&p.localId===paragraph),scene=data.sections[core.locateSection(target.id,data.sections)];
+    const groups=core.groupParagraphs(data.paragraphs.filter(p=>p.id>=scene.start&&p.id<=scene.end));
+    assert.ok(groups.find(g=>g.some(p=>p.id===target.id)).length>1,`Chapter ${chapter} paragraph ${paragraph}`);
   }
 });

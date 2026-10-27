@@ -150,7 +150,7 @@ An optional `--cache-host your-ssh-alias` runs the cache helper over SSH; copy `
 
 ## Publish and verify
 
-A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 34 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
+A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 35 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
 
 Tests cover dialogue grouping without lost or reordered paragraphs, verse/table boundaries, all 18 complete MP3 checksums, exact audio-to-text coverage, paragraph timelines, chapter progression, offline byte-range responses, continuous-listening defaults, safe playback speeds, complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
 

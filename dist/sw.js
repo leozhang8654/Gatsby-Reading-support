@@ -1,7 +1,7 @@
 /* Complete chapter downloads and the reading shell remain usable offline. */
-importScripts('./audiobook-core.js?v=1.5.2');
+importScripts('./audiobook-core.js?v=1.5.3');
 const A=self.GatsbyAudiobookCore,SHELL='gatsby-shell-'+A.RELEASE;
-const files=['./','./index.html','./favicon.svg','./styles.css?v=1.5.2','./content.js?v=1.5.2','./practice-content.js','./core.js?v=1.5.2','./practice.js','./practice-ui.js','./relationships.js','./narration-core.js?v=1.5.2','./audiobook-core.js?v=1.5.2','./narration.js?v=1.5.2','./app.js?v=1.5.2','./audiobook-manifest.json?v=1.5.2'];
+const files=['./','./index.html','./favicon.svg','./styles.css?v=1.5.3','./content.js?v=1.5.3','./practice-content.js','./core.js?v=1.5.3','./practice.js','./practice-ui.js','./relationships.js','./narration-core.js?v=1.5.3','./audiobook-core.js?v=1.5.3','./narration.js?v=1.5.3','./app.js?v=1.5.3','./audiobook-manifest.json?v=1.5.3'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll(files)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('gatsby-shell-')&&key!==SHELL).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
