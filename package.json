@@ -1,6 +1,6 @@
 {
   "name": "gatsby-chapter-one",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "private": true,
   "description": "A complete, paragraph-aligned English reading companion for The Great Gatsby.",
   "scripts": {

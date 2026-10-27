@@ -7,17 +7,17 @@
   <meta name="description" content="Read all nine chapters of The Great Gatsby with parallel plain English, a whole-book character relationship map, vocabulary, bookmarks, and 126 practice questions.">
   <title>Gatsby, clearer. · Complete novel reading companion</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=1.5.0">
-  <script src="./content.js?v=1.5.0" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=1.5.1">
+  <script src="./content.js?v=1.5.1" defer></script>
   <script src="./practice-content.js" defer></script>
   <script src="./core.js" defer></script>
   <script src="./practice.js" defer></script>
   <script src="./practice-ui.js" defer></script>
   <script src="./relationships.js" defer></script>
-  <script src="./narration-core.js?v=1.5.0" defer></script>
-  <script src="./audiobook-core.js?v=1.5.0" defer></script>
-  <script src="./narration.js?v=1.5.0" defer></script>
-  <script src="./app.js?v=1.5.0" defer></script>
+  <script src="./narration-core.js?v=1.5.1" defer></script>
+  <script src="./audiobook-core.js?v=1.5.1" defer></script>
+  <script src="./narration.js?v=1.5.1" defer></script>
+  <script src="./app.js?v=1.5.1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -50,7 +50,6 @@
         <button class="utility-button" id="theme-button" title="Switch color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14A8 8 0 0 1 10 5a8 8 0 1 0 9 9Z"/></svg><span id="theme-label">Dark mode</span></button>
       </div>
     </header>
-    <section id="reading-chapter-bar" class="reading-chapter-bar" aria-labelledby="reading-chapters-title" hidden><div class="reading-chapter-bar-heading"><span class="eyebrow" id="reading-chapters-title">CHAPTERS 1–9</span><span id="reading-chapter-current"></span></div><nav id="reader-chapter-nav" class="reader-chapter-nav" aria-label="Choose a chapter to read"></nav></section>
     <main id="main" tabindex="-1">
       <div id="read-view" class="view">
         <section class="book-hero" aria-labelledby="book-title">
@@ -68,11 +67,19 @@
           </div>
         </section>
 
-        <div class="reading-tip"><span class="tip-icon" aria-hidden="true">↔</span><p><strong>Read the original. Compare when you need a hand.</strong><span>Tap a highlighted word for its English meaning. Use “Save paragraph” to bookmark a passage, or select Listen to hear it read aloud.</span></p><button class="tip-example" data-word="vulnerable" data-paragraph="1">Try “vulnerable” ↗</button></div>
-        <section id="audiobook-library" class="narration-intro audiobook-library" aria-labelledby="listen-title"><div><p class="eyebrow">THE COMPLETE AUDIOBOOK · MICHAEL, MALE NARRATOR</p><h2 id="listen-title">Press play. Stay in the story.</h2><p>Full chapters are recorded in advance. Listen continuously through the book, jump to any paragraph, or download chapters before you go.</p><div class="book-audio-options"><label>Text version<select id="book-version"><option value="original">Original text</option><option value="modern">Plain English</option></select></label><label class="book-mute"><input type="checkbox" id="book-muted">Mute audio</label><span id="book-chapter-info">Complete chapter audio · No live speech generation</span></div><div class="book-audio-actions"><button class="primary-button" id="book-play-chapter">▶ Play this chapter</button><button class="secondary-button" id="book-resume" hidden>Resume listening</button><a class="secondary-button" id="book-download" download>↓ Download MP3</a><button class="secondary-button" id="book-save-chapter">Save this chapter offline</button><button class="secondary-button" id="book-save-all">Save all 9 chapters offline</button></div><p class="book-total-size" id="book-total-size"></p><p id="book-library-status" role="status" aria-live="polite">Auto-continue is on by default. The next chapter preloads while you listen.</p></div></section>
         <section class="reader" aria-label="Original text and plain-English reading">
           <div class="chapter-jump"><strong id="reader-chapter-name"></strong><span id="current-chapter-progress"></span></div>
           <div class="reader-toolbar"><div class="reading-control"><span class="control-label">READING LAYOUT</span><div class="mode-switch" role="group" aria-label="Reading layout"><button data-mode="parallel" class="active" aria-pressed="true">Side by side</button><button data-mode="original" aria-pressed="false">Original only</button><button data-mode="modern" aria-pressed="false">Plain English only</button></div></div><div class="reader-options"><button id="notes-toggle" class="setting-button" aria-pressed="true"><span class="toggle-track"><span></span></span><span id="notes-label">Notes on</span></button><button id="font-button" class="setting-button" aria-label="Change text size, currently standard"><span aria-hidden="true">Aa</span><span id="font-label">Text size: standard</span></button><button class="setting-button" data-open-bookmarks>My bookmarks <span id="reader-bookmark-count">0</span></button></div></div>
+          <div id="audiobook-library" class="chapter-audio-toolbar" aria-label="Chapter audio">
+            <button class="primary-button" id="book-play-chapter">▶ Play this chapter</button>
+            <select id="book-version" aria-label="Audiobook text version"><option value="original">Original text</option><option value="modern">Plain English</option></select>
+            <a class="secondary-button" id="book-download" download>↓ Download MP3</a>
+            <details class="audio-more"><summary class="secondary-button">Audio options</summary><div class="audio-options-panel">
+              <span id="book-chapter-info"></span><label class="book-mute"><input type="checkbox" id="book-muted">Mute audio</label>
+              <div class="audio-extra-actions"><button class="secondary-button" id="book-resume" hidden>Resume listening</button><button class="secondary-button" id="book-save-chapter">Save this chapter offline</button><button class="secondary-button" id="book-save-all">Save all 9 chapters offline</button></div>
+              <p class="book-total-size" id="book-total-size"></p><p id="book-library-status" role="status" aria-live="polite">Auto-continue is on by default. The next chapter preloads while you listen.</p>
+            </div></details>
+          </div>
           <div class="section-heading"><div><p class="eyebrow" id="section-eyebrow"></p><h2 id="section-title"></h2><p id="section-description"></p></div><span class="section-folio" id="section-folio"></span></div>
           <div class="column-headings"><span><span class="column-dot"></span> ORIGINAL TEXT <small>Fitzgerald, 1925</small></span><span><span class="column-dot modern-dot"></span> IN PLAIN ENGLISH <small>Paragraph by paragraph</small></span></div>
           <div id="paragraphs" class="paragraphs"></div>

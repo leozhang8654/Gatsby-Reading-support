@@ -1,3 +1,5 @@
+> Historical verification for release 1.4.1. In release 1.5.1, the user requested removal of the sticky chapter strip. All nine chapters remain as individual buttons in Contents and home-page cards. See [compact reader verification](compact-reader.md).
+
 # Direct reading chapter navigation
 
 Version 1.4.1 · 2026-10-26.

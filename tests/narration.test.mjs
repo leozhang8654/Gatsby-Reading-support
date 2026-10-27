@@ -11,7 +11,7 @@ vm.runInNewContext(read('dist/content.js'),context);
 const data=context.window.GATSBY,manifest=JSON.parse(read('dist/audiobook-manifest.json'));
 const hash=text=>createHash('sha256').update(text).digest('hex');
 test('the finished audiobook contains both versions of all nine chapters',()=>{
-  assert.equal(manifest.version,'1.5.0');assert.equal(manifest.voiceId,'am_michael');assert.equal(manifest.tracks.length,18);
+  assert.equal(manifest.version,data.meta.version);assert.equal(manifest.voiceId,'am_michael');assert.equal(manifest.tracks.length,18);
   for(let chapter=1;chapter<=9;chapter++)for(const kind of ['original','modern'])assert.ok(A.trackFor(manifest,chapter,kind));
   assert.equal(manifest.sourceSha256,JSON.parse(read('data/book-source.json')).paragraphsSha256);
   assert.equal(readdirSync(new URL('../dist/audio/books',import.meta.url)).filter(n=>n.endsWith('.mp3')).length,18);

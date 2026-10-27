@@ -10,7 +10,7 @@ An all-English companion to *The Great Gatsby*: **all nine chapters, 1,609 align
 
 ## Read any chapter
 
-Chapters 1–9 are listed as direct buttons in the sidebar and in a persistent chapter bar above the reading area, including on phones. Click any chapter to start reading it. The complete chapter cards also appear before the study tools. Every chapter has a continuous set of scenes, original text, a paragraph-aligned reading aid, and a direct link to its practice set.
+Chapters 1–9 are listed as direct buttons in the sidebar and as chapter cards on the home page. On phones, open Contents to see the same nine individual chapter buttons. Click any chapter to start reading it. The complete chapter cards also appear before the study tools. Every chapter has a continuous set of scenes, original text, a paragraph-aligned reading aid, and a direct link to its practice set.
 
 | Chapter | Paragraphs | Scenes |
 | --- | ---: | ---: |
@@ -24,7 +24,7 @@ Chapters 1–9 are listed as direct buttons in the sidebar and in a persistent c
 | VIII | 113 | 8 |
 | IX | 163 | 10 |
 
-Switch between side-by-side, original-only, and plain-English-only layouts. On phones, the original appears above its adaptation. Poems, songs, letters, italics, and Gatsby’s childhood schedule are retained in the original; the schedule also has a plain-English counterpart. Short passages that are already clear retain the original wording and are explicitly labeled.
+Switch between side-by-side, original-only, and plain-English-only layouts. **Notes off** hides both reading notes and inline vocabulary highlights/definition buttons, leaving the original text and formatting intact. Notes on restores both. The preference is saved and applies across chapters. On phones, the original appears above its adaptation. Poems, songs, letters, italics, and Gatsby’s childhood schedule are retained in the original; the schedule also has a plain-English counterpart. Short passages that are already clear retain the original wording and are explicitly labeled.
 
 Search now covers the **whole book**, both English versions, notes, and vocabulary. Results and bookmarks display chapter-local paragraph references. Reading progress tracks the whole novel and the selected chapter. The glossary offers **342 source-checked definitions**, including selected terms from every chapter. Save words, open their context, and hide meanings to practise recall.
 
@@ -38,7 +38,7 @@ A readable [complete original edition without JavaScript](https://leozhang8654.g
 
 **Every chapter is already generated: 18 finished tracks, about 9 hours across both text versions.** The original and plain-English versions each have nine complete chapter MP3s, narrated by **Michael**, the American English male preset in [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M). Visitors play finished audio with no voice-model download, speech generation, or speech API key.
 
-Select **Listen to the book** on the home page or **Play Chapter** in the audio library. **Auto-continue is on by default**: playback runs through paragraphs and into the next chapter in the same text version. The next complete chapter downloads ahead while the current chapter plays. Long paragraphs remain part of one chapter file, so there are no speech-generation waits between their parts. Ordinary streaming can still buffer on a slow connection.
+Select **Listen to the book** on the home page or **Play Chapter** in the compact reading toolbar. Audio options contains Resume listening, mute, and offline downloads. The introductory reading/audio cards and sticky chapter strip have been removed to keep the reading area clear. **Auto-continue is on by default**: playback runs through paragraphs and into the next chapter in the same text version. The next complete chapter downloads ahead while the current chapter plays. Long paragraphs remain part of one chapter file, so there are no speech-generation waits between their parts. Ordinary streaming can still buffer on a slow connection.
 
 Every paragraph has **Listen from here** buttons for the original and plain-English text. These seek within the finished chapter. The fixed player includes a chapter timeline, previous/next chapter, restart, pause/resume, stop, 0.75×–1.5× speed, Auto-continue, Follow text, and Mute. Audio keeps playing when browsing study tabs or changing the reading layout. The current passage highlights as it plays, including the Chapter IX childhood schedule. Listening position, speed, and preferences are saved in this browser; **Resume listening** returns to the saved place.
 
@@ -48,7 +48,7 @@ Complete MP3 downloads are checked against the manifest’s size and SHA-256. Th
 
 The audio is AI-generated with a preset male voice. Source, model and voice checksums, preparation settings, and paragraph timing information are recorded in [audio provenance](data/audiobook-source.json), the [audio manifest](dist/audiobook-manifest.json), and [voice credits](https://leozhang8654.github.io/gatsby-chapter-one/voice-credits.html). Paragraph timings come from the speech model’s token durations and are approximate; the MP3 itself is continuous. See [audiobook verification](docs/validation/narration.md).
 
-![Complete chapter audio, automatic continuation, and download controls](docs/screenshots/narration.png)
+![Compact chapter playback and offline download options](docs/screenshots/audiobook-library.png)
 
 ## Follow the whole-book relationships
 
@@ -154,7 +154,7 @@ Tests cover all 18 complete MP3 checksums, exact audio-to-text coverage, paragra
 
 **For browser playback checks, select Mute audio before starting and verify that the audio element is muted. Never run audible tests without the user asking.**
 
-Browser checks cover all nine direct chapter buttons, the last paragraph, the schedule, five relationship filters, map selection, evidence-to-reader navigation, cross-chapter bookmarks after refresh, whole-book search, corresponding chapter practice, and widths of 320, 390, 768, and 1024 pixels. See [full-novel verification](docs/validation/full-novel.md) and [practice verification](docs/validation/practice-library.md).
+Browser checks cover all nine chapter buttons in Contents, Notes off/on with vocabulary suppression and restoration, the last paragraph, the schedule, five relationship filters, map selection, evidence-to-reader navigation, cross-chapter bookmarks after refresh, whole-book search, corresponding chapter practice, and widths of 320, 390, 768, and 1024 pixels. See [full-novel verification](docs/validation/full-novel.md) and [practice verification](docs/validation/practice-library.md).
 
 ## Privacy and license
 

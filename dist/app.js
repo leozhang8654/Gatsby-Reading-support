@@ -37,8 +37,6 @@
     const current=D.sections[state.section].chapter;
     $('#chapter-grid').innerHTML=D.chapters.map(c=>`<button class="chapter-card" data-chapter="${c.number}" aria-current="${c.number===current}"><b>${c.roman}</b><span>Chapter ${c.number}<small>${escape(c.title)}</small><small>${c.end-c.start+1} paragraphs · ${c.lastSection-c.firstSection+1} scenes →</small></span></button>`).join('');
     $('#sidebar-chapter-nav').innerHTML=D.chapters.map(c=>`<button class="sidebar-chapter-button" data-chapter="${c.number}" aria-current="${c.number===current?'page':'false'}" aria-label="Read Chapter ${c.number}: ${escape(c.title)}">Chapter ${c.number}</button>`).join('');
-    $('#reader-chapter-nav').innerHTML=D.chapters.map(c=>`<button class="reader-chapter-button" data-chapter="${c.number}" aria-current="${c.number===current?'page':'false'}" aria-label="Read Chapter ${c.number}: ${escape(c.title)}"><span class="chapter-word">Chapter</span><span>${c.number}</span></button>`).join('');
-    $('#reading-chapter-current').textContent=`Now reading: ${current} / 9`;
     $('#reader-chapter-name').textContent=`Chapter ${current} · ${D.chapters[current-1].title}`;
     const c=D.chapters[current-1],read=C.completedParagraphs(state.completed.filter(i=>D.sections[i].chapter===current),D.sections);
     narration.refreshLibrary?.();
@@ -54,7 +52,6 @@
     $('#practice-nav').hidden=!isPractice;
     $('#sidebar-scope').textContent=isPractice?'PRACTICE · ALL CHAPTERS':`CHAPTER ${D.chapters[chapter-1].roman}`;
     $('#sidebar-reading-chapters').hidden=isPractice;
-    $('#reading-chapter-bar').hidden=state.view!=='read';
     $('#sidebar-scope-count').textContent=isPractice?'126 questions':`${chapterSections.length} scenes`;
     if(isPractice){
       const current=practice.activeSetId();
@@ -82,6 +79,7 @@
     for (const mode of ['original','modern']) reader.classList.toggle(`mode-${mode}`, state.mode === mode);
     $$('[data-mode]').forEach(b => {b.classList.toggle('active', b.dataset.mode === state.mode); b.setAttribute('aria-pressed', String(b.dataset.mode === state.mode));});
     $('#notes-toggle').setAttribute('aria-pressed', String(state.notes));
+    $('#notes-toggle').setAttribute('aria-label',state.notes?'Hide notes and vocabulary highlights':'Show notes and vocabulary highlights');
     $('#font-button').setAttribute('aria-label', `Change text size, currently ${fontName()}`);
     $('#font-label').textContent = `Text size: ${fontName()}`;
     $('#notes-label').textContent = state.notes ? 'Notes on' : 'Notes off';
@@ -89,6 +87,7 @@
     $('#theme-button').setAttribute('aria-label', `Switch to ${state.theme === 'dark' ? 'light' : 'dark'} mode`);
   }
   function originalMarkup(p) {
+    if(!state.notes)return p.originalHtml;
     const template = document.createElement('template');
     template.innerHTML = p.originalHtml;
     const nodes = []; const walker = document.createTreeWalker(template.content, NodeFilter.SHOW_TEXT);
@@ -270,7 +269,9 @@
     if(el.id==='source-button'||el.id==='about-footer'){event.preventDefault();$('#about-dialog').showModal();return;}
     if(el.closest('.brand')){event.preventDefault();go('read',0,null,true);}
   });
-  $('#notes-toggle').addEventListener('click',()=>{state.notes=!state.notes;syncSettings();save();});
+  $('#notes-toggle').addEventListener('click',()=>{state.notes=!state.notes;
+    $$('#paragraphs [data-pair]').forEach(pair=>{const p=D.paragraphs[Number(pair.dataset.pair)-1];$('.passage-original .text',pair).innerHTML=originalMarkup(p);});
+    syncSettings();save();});
   $('#font-button').addEventListener('click',()=>{state.font=state.font===22?18:state.font+2;syncSettings();save();toast(`Text size: ${fontName()}`);});
   $('#theme-button').addEventListener('click',()=>{state.theme=state.theme==='light'?'dark':'light';syncSettings();save();});
   $('#menu-button').addEventListener('click',()=>{const open=$('.sidebar').classList.toggle('open');$('#menu-button').setAttribute('aria-expanded',String(open));});

@@ -15,6 +15,6 @@ for spec in inputs['tracks']:
  assert all(a['end']==b['start'] for a,b in zip(track['segments'],track['segments'][1:]))
  tracks.append(track)
 assert len(tracks)==18
-manifest={'version':'1.5.0','voice':'Michael','voiceId':'am_michael','language':'en-US','model':'Kokoro-82M v1.0','sourceSha256':json.loads((R/'data/book-source.json').read_text())['paragraphsSha256'],'tracks':tracks}
+manifest={'version':json.loads((R/'data/source.json').read_text())['version'],'voice':'Michael','voiceId':'am_michael','language':'en-US','model':'Kokoro-82M v1.0','sourceSha256':json.loads((R/'data/book-source.json').read_text())['paragraphsSha256'],'tracks':tracks}
 (R/'dist/audiobook-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,separators=(',',':'))+'\n')
 print('Assembled',len(tracks),'tracks;',round(sum(t['duration'] for t in tracks)/3600,2),'hours;',round(sum(t['bytes'] for t in tracks)/1024**2,1),'MiB')
