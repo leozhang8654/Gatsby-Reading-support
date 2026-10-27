@@ -4,12 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f5ef">
-  <meta name="description" content="Read The Great Gatsby, Chapter I, with the complete original text, plain-English paragraphs, English notes, vocabulary, bookmarks, and an 18-question practice quiz.">
+  <meta name="description" content="Read The Great Gatsby, Chapter I, with the complete original text, plain-English paragraphs, English notes, vocabulary, bookmarks, and 126 practice questions across all nine chapters.">
   <title>Gatsby, clearer. · Chapter I reading companion</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <script src="./content.js" defer></script>
+  <script src="./practice-content.js" defer></script>
   <script src="./core.js" defer></script>
+  <script src="./practice.js" defer></script>
+  <script src="./practice-ui.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -17,11 +20,12 @@
   <aside class="sidebar" aria-label="Chapter navigation">
     <a class="brand" href="#read" aria-label="Gatsby, clearer. home"><span class="brand-mark">g<span>·</span></span><span>Gatsby, clearer.<small>A LITTLE HELP BETWEEN THE LINES</small></span></a>
     <div class="book-label"><span class="eyebrow">YOUR READING COMPANION</span><h2>The Great Gatsby</h2><p>F. Scott Fitzgerald · 1925</p></div>
-    <div class="chapter-label"><span>CHAPTER 01</span><span class="tiny-pill">8 scenes</span></div>
+    <div class="chapter-label"><span id="sidebar-scope">CHAPTER 01</span><span class="tiny-pill" id="sidebar-scope-count">8 scenes</span></div>
     <nav id="scene-nav" class="scene-nav" aria-label="Chapter I scenes"></nav>
+    <nav id="practice-nav" class="scene-nav" aria-label="Practice chapters" hidden></nav>
     <div class="sidebar-bottom">
       <button class="bookmark-link" id="bookmarks-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg> My bookmarks <span id="bookmark-count">0</span></button>
-      <div class="progress-label"><span>Chapter progress</span><strong id="progress-label">0%</strong></div>
+      <div class="progress-label"><span id="progress-heading">Chapter progress</span><strong id="progress-label">0%</strong></div>
       <progress id="reading-progress" max="152" value="0" aria-label="Paragraphs marked as read"></progress>
       <p id="progress-detail">Finish a scene, then select “Mark read & continue.”</p>
       <a class="source-link" href="#about" id="source-button">About this edition <span aria-hidden="true">↗</span></a>
@@ -33,7 +37,7 @@
       <nav class="main-tabs" aria-label="Study tools">
         <button data-view="read" class="active" aria-current="page">Read <small>Original + plain English</small></button>
         <button data-view="review">Characters & clues <small>People, themes & evidence</small></button>
-        <button data-view="quiz">Practice quiz <span class="count-badge">18</span><small>Check your understanding</small></button>
+        <button data-view="quiz">Practice <span class="count-badge">126</span><small>9 chapters · 6 skills</small></button>
         <button data-view="vocab">Vocabulary <span id="vocab-count" class="count-badge">0</span><small>Explore & save words</small></button>
       </nav>
       <div class="header-actions">
@@ -44,14 +48,14 @@
     <main id="main" tabindex="-1">
       <div id="read-view" class="view">
         <section class="book-hero" aria-labelledby="book-title">
-          <div class="hero-copy"><p class="eyebrow"><span class="green-dot"></span> CHAPTER I · YOUR GUIDE BETWEEN THE LINES</p><h1 id="book-title">The Great <em>Gatsby</em><span class="title-period">.</span></h1><p class="hero-subtitle">The original story. A little easier to understand.</p><p class="hero-description">Read every paragraph alongside plain English. Explore the characters, collect new words, and put your understanding to the test.</p><div class="hero-actions"><button class="primary-button" id="resume-reading">Start reading <span aria-hidden="true">→</span></button><button class="secondary-button" data-go="quiz">Take the quiz <span aria-hidden="true">↗</span></button></div><div class="hero-meta"><span>152 paired paragraphs</span><i></i><span>English notes & definitions</span><i></i><span>No account needed</span></div></div>
+          <div class="hero-copy"><p class="eyebrow"><span class="green-dot"></span> CHAPTER I · YOUR GUIDE BETWEEN THE LINES</p><h1 id="book-title">The Great <em>Gatsby</em><span class="title-period">.</span></h1><p class="hero-subtitle">The original story. A little easier to understand.</p><p class="hero-description">Read Chapter I alongside plain English. Explore its characters, collect new words, and practice all nine chapters of the novel.</p><div class="hero-actions"><button class="primary-button" id="resume-reading">Start reading <span aria-hidden="true">→</span></button><button class="secondary-button" data-go="quiz">Take the quiz <span aria-hidden="true">↗</span></button></div><div class="hero-meta"><span>152 paired paragraphs</span><i></i><span>English notes & definitions</span><i></i><span>No account needed</span></div></div>
           <div class="bay-art" aria-hidden="true"><div class="art-stars">·<span>✦</span>·</div><div class="art-light"></div><div class="art-beam"></div><div class="art-horizon"></div><div class="art-wave w1"></div><div class="art-wave w2"></div><div class="art-wave w3"></div><small>A LIGHT ACROSS THE BAY</small></div>
         </section>
         <section class="study-tools" aria-labelledby="tools-title">
-          <div class="tools-heading"><h2 id="tools-title">Make more of every page.</h2><span>Everything you need for Chapter I</span></div>
+          <div class="tools-heading"><h2 id="tools-title">Make more of every page.</h2><span>Chapter I reading · Whole-book practice</span></div>
           <div class="feature-grid">
             <button class="feature-card" data-go="review"><span class="feature-icon" aria-hidden="true">01</span><strong>Characters & clues <span aria-hidden="true">↗</span></strong><span>Meet 5 characters, follow 5 key clues, and try 3 short answers.</span><span class="feature-cta">Explore the study guide →</span></button>
-            <button class="feature-card" data-go="quiz"><span class="feature-icon" aria-hidden="true">02</span><strong>18-question quiz <span aria-hidden="true">↗</span></strong><span>Get an explanation and source evidence after every answer.</span><span class="feature-cta">Test your understanding →</span></button>
+            <button class="feature-card" data-go="quiz"><span class="feature-icon" aria-hidden="true">02</span><strong>Practice library <span aria-hidden="true">↗</span></strong><span>126 questions: all 9 chapters, whole-book review, 6 skills, and missed questions.</span><span class="feature-cta">Choose your practice →</span></button>
             <button class="feature-card" data-glossary><span class="feature-icon" aria-hidden="true">03</span><strong>Vocabulary builder <span aria-hidden="true">↗</span></strong><span>Browse 284 definitions, save words, and hide meanings to practice.</span><span class="feature-cta">Explore the word list →</span></button>
             <button class="feature-card" data-open-bookmarks><span class="feature-icon" aria-hidden="true">04</span><strong>Bookmarks & progress <span aria-hidden="true">↗</span></strong><span>Save any paragraph. Your place and reading progress stay here.</span><span class="feature-cta">Open your bookmarks →</span></button>
           </div>
@@ -68,13 +72,14 @@
       <div id="review-view" class="view" hidden></div>
       <div id="quiz-view" class="view" hidden></div>
       <div id="vocab-view" class="view" hidden></div>
-      <footer class="page-footer"><span>Gatsby, clearer. <span class="footer-dot">·</span> One chapter, a little clearer.</span><button class="text-button" id="about-footer">Sources & adaptation notes ↗</button></footer>
+      <footer class="page-footer"><span>Gatsby, clearer. <span class="footer-dot">·</span> Read closely. Connect the whole story.</span><button class="text-button" id="about-footer">Sources & adaptation notes ↗</button></footer>
     </main>
   </div>
   <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title"><div class="dialog-title"><h2 id="search-title">Find a passage in Chapter I</h2><button class="icon-button close-dialog" aria-label="Close search">×</button></div><label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search-input" aria-label="Search chapter text, notes and definitions" type="search" placeholder="Search original text, plain English, or notes…" autocomplete="off"></label><div id="search-results" aria-live="polite"></div></dialog>
   <dialog id="word-dialog" class="word-dialog" aria-labelledby="word-term"><div class="dialog-title"><span class="eyebrow">A WORD, MADE CLEARER</span><button class="icon-button close-dialog" aria-label="Close definition">×</button></div><h2 id="word-term"></h2><p id="word-meaning"></p><p class="muted" id="word-context"></p><button class="primary-button" id="save-word">＋ Save to my vocabulary</button><button class="secondary-button" id="view-saved-words">Open my vocabulary →</button></dialog>
-  <dialog id="about-dialog" class="about-dialog" aria-labelledby="about-title"><div class="dialog-title"><span class="eyebrow">ABOUT THIS EDITION</span><button class="icon-button close-dialog" aria-label="Close edition notes">×</button></div><h2 id="about-title">Every paragraph. A clearer way in.</h2><p>This site includes all 152 paragraphs of Chapter I of F. Scott Fitzgerald’s <em>The Great Gatsby</em> (1925), in their original order. Paragraph numbers help you find passages; they are not printed page numbers.</p><p>Original text: <a href="https://www.gutenberg.org/ebooks/64317" target="_blank" rel="noopener noreferrer">Project Gutenberg, eBook #64317 ↗</a>. The original novel is in the public domain in the USA. Classroom editions may differ in spelling, punctuation, and paragraph breaks. <a href="./source-license.txt" target="_blank" rel="noopener noreferrer">Read the source license ↗</a></p><p>The AI-assisted plain-English adaptation follows the original paragraph by paragraph, preserving events, attitudes, and uncertainty. It is a reading aid, not an original quotation or a word-for-word translation. English notes distinguish language explanations, context, and interpretations.</p><p>Character cards, notes, and exercises use Chapter I only. The original practice questions are study aids, not your teacher’s actual quiz. Literary interpretations offer a reading supported by the text.</p><p>Progress, bookmarks, saved words, and quiz answers are stored in this browser. No account is required, and study records are not uploaded or automatically synced between browsers.</p><a class="secondary-button" id="repo-link" href="https://github.com/leozhang8654/gatsby-chapter-one" target="_blank" rel="noopener noreferrer">View the source on GitHub ↗</a></dialog>
+  <dialog id="about-dialog" class="about-dialog" aria-labelledby="about-title"><div class="dialog-title"><span class="eyebrow">ABOUT THIS EDITION</span><button class="icon-button close-dialog" aria-label="Close edition notes">×</button></div><h2 id="about-title">Every paragraph. A clearer way in.</h2><p>This site includes all 152 paragraphs of Chapter I of F. Scott Fitzgerald’s <em>The Great Gatsby</em> (1925), in their original order. Paragraph numbers help you find passages; they are not printed page numbers.</p><p>Original text: <a href="https://www.gutenberg.org/ebooks/64317" target="_blank" rel="noopener noreferrer">Project Gutenberg, eBook #64317 ↗</a>. The original novel is in the public domain in the USA. Classroom editions may differ in spelling, punctuation, and paragraph breaks. <a href="./source-license.txt" target="_blank" rel="noopener noreferrer">Read the source license ↗</a></p><p>The AI-assisted plain-English adaptation follows the original paragraph by paragraph, preserving events, attitudes, and uncertainty. It is a reading aid, not an original quotation or a word-for-word translation. English notes distinguish language explanations, context, and interpretations.</p><p>The parallel reader, character cards, and reading notes cover Chapter I. Practice covers all nine chapters, with separate chapter sets, whole-book reviews, and skill sets. Whole-book and skill sets include later plot details. The original practice questions are study aids, not your teacher’s actual quiz. Literary interpretations offer a reading supported by the text.</p><p>Progress, bookmarks, saved words, and quiz answers are stored in this browser. No account is required, and study records are not uploaded or automatically synced between browsers.</p><a class="secondary-button" id="repo-link" href="https://github.com/leozhang8654/gatsby-chapter-one" target="_blank" rel="noopener noreferrer">View the source on GitHub ↗</a></dialog>
   <dialog id="bookmarks-dialog" aria-labelledby="bookmarks-title"><div class="dialog-title"><h2 id="bookmarks-title">Your saved passages</h2><button class="icon-button close-dialog" aria-label="Close bookmarks">×</button></div><div id="bookmark-list"></div></dialog>
+  <dialog id="evidence-dialog" class="source-evidence-dialog" aria-labelledby="evidence-heading"><div class="dialog-title"><span class="eyebrow">ORIGINAL TEXT · CHECK THE EVIDENCE</span><button class="icon-button close-dialog" aria-label="Close source passage">×</button></div><h2 id="evidence-heading"></h2><div id="evidence-passage"></div><p class="muted">The cited paragraph appears with its surrounding text. Paragraph numbers refer to this site’s source edition, not printed page numbers.</p><a class="secondary-button" id="evidence-source" href="https://www.gutenberg.org/cache/epub/64317/pg64317-images.html" target="_blank" rel="noopener noreferrer">Read this chapter at Project Gutenberg ↗</a></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <noscript><div class="noscript-note">Enable JavaScript for the reading companion, or read the <a href="./chapter-one-original.html">complete original Chapter I</a>.</div></noscript>
 </body>

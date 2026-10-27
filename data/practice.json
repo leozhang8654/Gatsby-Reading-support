@@ -1,0 +1,3016 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "roman": "I",
+      "title": "Meet the narrator",
+      "description": "Nick, the Buchanans, and a light across the bay."
+    },
+    {
+      "number": 2,
+      "roman": "II",
+      "title": "The valley & the city",
+      "description": "The Wilsons, a New York apartment, and a troubled afternoon."
+    },
+    {
+      "number": 3,
+      "roman": "III",
+      "title": "A party at Gatsby’s",
+      "description": "An invitation, a mysterious host, and the people around him."
+    },
+    {
+      "number": 4,
+      "roman": "IV",
+      "title": "Stories and connections",
+      "description": "Gatsby’s account of his past and Jordan’s recollections."
+    },
+    {
+      "number": 5,
+      "roman": "V",
+      "title": "The reunion",
+      "description": "An afternoon visit and the distance between a dream and reality."
+    },
+    {
+      "number": 6,
+      "roman": "VI",
+      "title": "Inventing Jay Gatsby",
+      "description": "A new identity, Dan Cody, and the desire to repeat the past."
+    },
+    {
+      "number": 7,
+      "roman": "VII",
+      "title": "The confrontation",
+      "description": "A hot day, a journey to the city, and choices with consequences."
+    },
+    {
+      "number": 8,
+      "roman": "VIII",
+      "title": "The last wait",
+      "description": "Memories, loyalty, and the end of the summer."
+    },
+    {
+      "number": 9,
+      "roman": "IX",
+      "title": "After the dream",
+      "description": "Who remains, what Nick learns, and the novel’s closing image."
+    }
+  ],
+  "skills": [
+    {
+      "id": "plot",
+      "title": "Plot & close reading",
+      "description": "Track actions, details, causes, and consequences."
+    },
+    {
+      "id": "characters",
+      "title": "Characters & relationships",
+      "description": "Connect people, motives, loyalties, and conflicts."
+    },
+    {
+      "id": "setting",
+      "title": "Setting & chronology",
+      "description": "Follow places, seasons, and the order of events."
+    },
+    {
+      "id": "language",
+      "title": "Vocabulary & language",
+      "description": "Read words, comparisons, and tone in context."
+    },
+    {
+      "id": "themes",
+      "title": "Themes & symbolism",
+      "description": "Explore wealth, ambition, the past, and recurring images."
+    },
+    {
+      "id": "inference",
+      "title": "Evidence & narration",
+      "description": "Separate observations, claims, rumors, and interpretations."
+    }
+  ],
+  "chapterOneSkills": [
+    "plot",
+    "setting",
+    "plot",
+    "plot",
+    "setting",
+    "characters",
+    "characters",
+    "plot",
+    "plot",
+    "characters",
+    "inference",
+    "plot",
+    "plot",
+    "characters",
+    "inference",
+    "inference",
+    "themes",
+    "themes"
+  ],
+  "questions": [
+    {
+      "id": 19,
+      "chapter": 2,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "Where is the valley of ashes located?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "Across the ocean from New York.",
+        "Between West Egg and New York.",
+        "Beyond Louisville.",
+        "Inside Gatsby’s estate."
+      ],
+      "answer": 1,
+      "explanation": "Nick places the ash-covered area about halfway along the route from West Egg to New York, where road and railroad meet.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What are Doctor T. J. Eckleburg’s eyes physically part of?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "An old advertisement for an eye doctor.",
+        "A portrait in Wilson’s home.",
+        "A sculpture in Gatsby’s garden.",
+        "A living man watching the train."
+      ],
+      "answer": 0,
+      "explanation": "Nick describes enormous painted eyes and spectacles originally put there by an oculist to advertise his practice. Symbolic readings should begin with that physical detail.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 2
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What business does George Wilson run?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "A bank on Fifth Avenue.",
+        "A hotel in West Egg.",
+        "A shop selling expensive dresses.",
+        "A garage that repairs, buys, and sells cars."
+      ],
+      "answer": 3,
+      "explanation": "The sign identifies George B. Wilson’s garage and its repair and car-trading business.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 7
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What does Myrtle ask to buy during the taxi ride?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "A boat for the bay.",
+        "A painting for the garage.",
+        "A dog for the apartment.",
+        "A horse for Tom’s stables."
+      ],
+      "answer": 2,
+      "explanation": "Myrtle interrupts the ride to ask for a dog, explaining that she wants one for the apartment.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 30
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "chapter": 2,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "Why does Myrtle ride in a separate train car from Tom and Nick?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "The other train car is going to a different city.",
+        "Tom wants to avoid offending the East Egg passengers who might see them.",
+        "She has refused to visit New York.",
+        "George is sitting beside Tom."
+      ],
+      "answer": 1,
+      "explanation": "Nick explicitly connects the separate car to Tom’s concern for the sensibilities of East Egg acquaintances. It is an effort at outward discretion.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 28
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "chapter": 2,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "On which street does the cab stop at the apartment building?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "158th Street.",
+        "42nd Street.",
+        "Wall Street.",
+        "Main Street in West Egg."
+      ],
+      "answer": 0,
+      "explanation": "Nick names 158th Street as the place where the cab stops and Myrtle enters the apartment building.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 49
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "chapter": 2,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "What limitation does Nick admit about his account of the apartment party?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "He never enters the apartment.",
+        "He learns everything from a newspaper.",
+        "He is asleep for the entire afternoon.",
+        "His drunkenness gives the events a hazy quality."
+      ],
+      "answer": 3,
+      "explanation": "Nick says this is only the second time he has been drunk and describes the events as dim and hazy. That admission limits the precision of his recollection.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 52
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "chapter": 2,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "What does “hauteur” suggest about Myrtle’s behavior in the apartment?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "A habit of speaking honestly.",
+        "A feeling of quiet gratitude.",
+        "An air of proud superiority.",
+        "A sudden loss of hearing."
+      ],
+      "answer": 2,
+      "explanation": "The new dress is accompanied by exaggerated gestures and affected behavior. In this context, hauteur means an arrogant, superior manner.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 56
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "chapter": 2,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Who says Daisy’s supposed Catholicism prevents a divorce?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "George Wilson.",
+        "Catherine.",
+        "Nick’s father.",
+        "Jordan."
+      ],
+      "answer": 1,
+      "explanation": "Catherine gives the explanation. Nick immediately says Daisy is not Catholic, identifying the story as a lie.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 91
+        },
+        {
+          "chapter": 2,
+          "paragraph": 97
+        },
+        {
+          "chapter": 2,
+          "paragraph": 98
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "chapter": 2,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "How should readers treat Catherine’s account of Daisy’s religion?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "As a claim the narrator directly contradicts.",
+        "As an established fact confirmed by Daisy.",
+        "As a statement made by Gatsby.",
+        "As a detail the narrator cannot comment on."
+      ],
+      "answer": 0,
+      "explanation": "Catherine’s explanation is immediately followed by Nick’s correction that Daisy is not Catholic. Speaker and source matter.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 97
+        },
+        {
+          "chapter": 2,
+          "paragraph": 98
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "chapter": 2,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What does Tom do after Myrtle repeatedly says Daisy’s name?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "He leaves silently with Nick.",
+        "He asks Daisy to join the party.",
+        "He apologizes to George.",
+        "He breaks Myrtle’s nose with his open hand."
+      ],
+      "answer": 3,
+      "explanation": "After Myrtle insists on repeating the name, Nick reports Tom striking her and breaking her nose.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 125
+        },
+        {
+          "chapter": 2,
+          "paragraph": 126
+        },
+        {
+          "chapter": 2,
+          "paragraph": 127
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "chapter": 2,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "Which interpretation of Myrtle’s change of clothes is best supported?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "She loses all interest in possessions.",
+        "She proves that everyone at the party is wealthy.",
+        "She performs a higher social status through dress and behavior.",
+        "She becomes the legal owner of Tom’s property."
+      ],
+      "answer": 2,
+      "explanation": "Nick links the elaborate dress with a change in personality and increasingly affected behavior. This supports a reading of social performance, not an actual change of class.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 56
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "How does Nick receive his invitation to Gatsby’s party?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Tom brings him a ticket.",
+        "A chauffeur delivers a formal note.",
+        "Daisy phones him from the party.",
+        "He reads an announcement in the newspaper."
+      ],
+      "answer": 1,
+      "explanation": "Gatsby’s chauffeur crosses Nick’s lawn with a formal invitation signed by Gatsby.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 8
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "chapter": 3,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What do the weekly crates of fruit help establish about Gatsby’s parties?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "Their extravagance and large scale.",
+        "That the house is a commercial fruit shop.",
+        "That no guests drink anything.",
+        "That Gatsby grows every ingredient himself."
+      ],
+      "answer": 0,
+      "explanation": "Five crates arriving each Friday and heaps of empty fruit afterward show the resources consumed by the parties.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 2
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "chapter": 3,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "How should readers treat the guests’ claim that Gatsby has killed a man?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "As a confession Gatsby gives Nick.",
+        "As a court verdict reported by the narrator.",
+        "As a fact established by a named eyewitness.",
+        "As an unverified rumor circulating at the party."
+      ],
+      "answer": 3,
+      "explanation": "The guests pass on what somebody supposedly heard and speculate about Gatsby. The conversation does not establish the accusation as fact.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 30
+        },
+        {
+          "chapter": 3,
+          "paragraph": 35
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "chapter": 3,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What surprises the man with owl-eyed glasses in the library?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "The books all belong to Nick.",
+        "The room has no bookshelves.",
+        "The books are real rather than cardboard props.",
+        "Every shelf is completely empty."
+      ],
+      "answer": 2,
+      "explanation": "He inspects an actual volume and expresses surprise that the books have real pages.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 45
+        },
+        {
+          "chapter": 3,
+          "paragraph": 48
+        },
+        {
+          "chapter": 3,
+          "paragraph": 49
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "chapter": 3,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What shared experience begins Nick’s conversation with the man who turns out to be Gatsby?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Attending the same school as children.",
+        "Military service in France.",
+        "Working together in Wilson’s garage.",
+        "Growing up in Louisville."
+      ],
+      "answer": 1,
+      "explanation": "The man recognizes Nick from the First Division, and they compare their infantry service and memories of France.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 62
+        },
+        {
+          "chapter": 3,
+          "paragraph": 63
+        },
+        {
+          "chapter": 3,
+          "paragraph": 64
+        },
+        {
+          "chapter": 3,
+          "paragraph": 65
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "chapter": 3,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "How does Nick discover that his new acquaintance is Gatsby?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "The man directly identifies himself.",
+        "Jordan writes his name on a card.",
+        "A reporter announces his arrival.",
+        "Nick recognizes him from a newspaper photograph."
+      ],
+      "answer": 0,
+      "explanation": "After Nick says he has not met the host, the man says that he is Gatsby. Nick is surprised.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 71
+        },
+        {
+          "chapter": 3,
+          "paragraph": 73
+        },
+        {
+          "chapter": 3,
+          "paragraph": 74
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "chapter": 3,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "What does “eternal reassurance” convey in Nick’s description of Gatsby’s smile?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "A legal promise to repay money.",
+        "A warning that the party is ending.",
+        "A refusal to pay attention to anyone.",
+        "An unusually strong feeling of being understood and approved of."
+      ],
+      "answer": 3,
+      "explanation": "Nick describes a smile that seems to understand the version of himself he wants others to see. The phrase expresses its powerful emotional effect.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 76
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "chapter": 3,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What has happened to the car outside Gatsby’s drive?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "It has been sold to Nick.",
+        "It has disappeared without a trace.",
+        "It has landed in a ditch and lost a wheel.",
+        "It has safely crossed the bay by boat."
+      ],
+      "answer": 2,
+      "explanation": "Nick sees the damaged coupé in a ditch, with one wheel detached after it left Gatsby’s drive.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 123
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "chapter": 3,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What helps Nick recognize the old rumor about Jordan?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "An argument about the valley of ashes.",
+        "Her lie about leaving a borrowed car in the rain.",
+        "A confession from Gatsby.",
+        "A letter from Daisy’s daughter."
+      ],
+      "answer": 1,
+      "explanation": "The borrowed-car incident brings back Nick’s memory of a suspected rule violation at Jordan’s golf tournament. His account distinguishes allegation from proof.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 159
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "chapter": 3,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "What is problematic about Jordan’s defense of her driving?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "She relies on other people to avoid her mistakes.",
+        "She admits that she never drives.",
+        "She says every road should be closed.",
+        "She claims to be a trained mechanic."
+      ],
+      "answer": 0,
+      "explanation": "Jordan says other people are careful and will keep out of her way. Nick questions what happens if she meets someone equally careless.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 162
+        },
+        {
+          "chapter": 3,
+          "paragraph": 165
+        },
+        {
+          "chapter": 3,
+          "paragraph": 167
+        },
+        {
+          "chapter": 3,
+          "paragraph": 168
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "chapter": 3,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What tension appears in Nick’s response to Jordan’s dishonesty?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "He immediately ends every connection with her.",
+        "He proves she has never lied.",
+        "He refuses to offer any judgment at all.",
+        "He judges her dishonest but quickly excuses and forgets it."
+      ],
+      "answer": 3,
+      "explanation": "Nick makes a strong judgment about Jordan, then says her dishonesty does not matter much to him. This tension complicates his moral self-image.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 160
+        },
+        {
+          "chapter": 3,
+          "paragraph": 161
+        },
+        {
+          "chapter": 3,
+          "paragraph": 171
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "chapter": 3,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "What does Nick clarify about the way his summer is narrated?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "He has already returned to the Midwest before the parties.",
+        "Every event described happens on one evening.",
+        "The three described nights are only part of a busy life that includes work.",
+        "He spends the entire summer at a single party."
+      ],
+      "answer": 2,
+      "explanation": "Nick pauses to explain that the selected nights were casual events amid work and personal concerns across several weeks.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 154
+        },
+        {
+          "chapter": 3,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "chapter": 4,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "Which detail makes Gatsby’s account of a Midwestern background seem inconsistent?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "He says he was born in West Egg.",
+        "He names San Francisco as the place he comes from.",
+        "He says he has never visited Europe.",
+        "He denies ever serving in the army."
+      ],
+      "answer": 1,
+      "explanation": "Gatsby claims wealthy Midwestern parents but answers San Francisco when Nick asks where. The mismatch encourages scrutiny of his story.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 24
+        },
+        {
+          "chapter": 4,
+          "paragraph": 26
+        },
+        {
+          "chapter": 4,
+          "paragraph": 27
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "chapter": 4,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "Which object does Gatsby show Nick as support for his war story?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "A medal from Montenegro.",
+        "A marriage certificate.",
+        "A racing trophy from Louisville.",
+        "A train ticket from Chicago."
+      ],
+      "answer": 0,
+      "explanation": "Gatsby produces a medal whose inscription and appearance impress Nick. It offers support for part of his story rather than proving every claim.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 35
+        },
+        {
+          "chapter": 4,
+          "paragraph": 36
+        },
+        {
+          "chapter": 4,
+          "paragraph": 37
+        },
+        {
+          "chapter": 4,
+          "paragraph": 39
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "chapter": 4,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "According to Gatsby, what is Meyer Wolfshiem known for doing?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Teaching literature at Oxford.",
+        "Building Wilson’s garage.",
+        "Serving as Daisy’s legal guardian.",
+        "Fixing the 1919 World Series."
+      ],
+      "answer": 3,
+      "explanation": "Gatsby tells Nick that Wolfshiem fixed the 1919 World Series. The statement is attributed to Gatsby.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 113
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "chapter": 4,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "What are “human molars,” the material Wolfshiem names for his cuff buttons?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "A type of white flower.",
+        "A polished kind of seashell.",
+        "Human back teeth.",
+        "Small gold coins."
+      ],
+      "answer": 2,
+      "explanation": "Molars are the broad back teeth used for grinding food. Wolfshiem’s unusual claim gives the description a disturbing tone.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 101
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "chapter": 4,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "Where does Jordan’s memory of Daisy and the young officer take place?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "The valley of ashes.",
+        "Louisville.",
+        "West Egg.",
+        "Oxford."
+      ],
+      "answer": 1,
+      "explanation": "Jordan’s account places Daisy’s girlhood and the scene with the officer in Louisville.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 132
+        },
+        {
+          "chapter": 4,
+          "paragraph": 133
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "chapter": 4,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Whom does Jordan identify as the young officer she once saw with Daisy?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Gatsby.",
+        "George Wilson.",
+        "Meyer Wolfshiem.",
+        "Mr. McKee."
+      ],
+      "answer": 0,
+      "explanation": "Jordan connects the officer in her memory with Gatsby. This supplies a history that Nick did not know at the first dinner.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 133
+        },
+        {
+          "chapter": 4,
+          "paragraph": 135
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "chapter": 4,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What expensive gift does Tom give Daisy before their wedding?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "A marble swimming pool.",
+        "A yellow automobile.",
+        "A library of rare books.",
+        "A string of pearls."
+      ],
+      "answer": 3,
+      "explanation": "Jordan recalls Tom giving Daisy a pearl necklace valued at three hundred and fifty thousand dollars before the wedding.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 137
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "chapter": 4,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What does Daisy ask to do with the pearls on the eve of her wedding?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Sell them to pay Nick’s rent.",
+        "Hide them in Gatsby’s library.",
+        "Return them and say she has changed her mind.",
+        "Send them to Jordan as a birthday gift."
+      ],
+      "answer": 2,
+      "explanation": "Distressed and holding a letter, Daisy asks that the pearls be returned and announces that she has changed her mind. She nevertheless marries Tom the next day.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 138
+        },
+        {
+          "chapter": 4,
+          "paragraph": 142
+        },
+        {
+          "chapter": 4,
+          "paragraph": 143
+        },
+        {
+          "chapter": 4,
+          "paragraph": 144
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "chapter": 4,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What reason does Jordan give for Gatsby’s choice of mansion?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "It is close to his university.",
+        "It puts Daisy directly across the bay.",
+        "It is the cheapest house in West Egg.",
+        "It used to belong to his parents."
+      ],
+      "answer": 1,
+      "explanation": "Jordan explicitly connects the location of Gatsby’s house with Daisy’s home across the bay, giving his wealth and geography a personal purpose.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 153
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "chapter": 4,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What does Gatsby want Nick to arrange?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Tea with Daisy at Nick’s house.",
+        "A public debate with Tom at the hotel.",
+        "A meeting with Wilson about a car.",
+        "A golf match against Jordan."
+      ],
+      "answer": 0,
+      "explanation": "Jordan relays Gatsby’s wish that Nick invite Daisy to tea and allow Gatsby to come over.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 155
+        },
+        {
+          "chapter": 4,
+          "paragraph": 156
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "chapter": 4,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "How does Nick learn about Gatsby’s earlier relationship with Daisy?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "From an interview with Daisy’s daughter.",
+        "By witnessing their courtship himself.",
+        "From a diary written by Tom.",
+        "Through Jordan’s recollection and explanation."
+      ],
+      "answer": 3,
+      "explanation": "The account of Daisy’s girlhood, the officer, and the wedding comes from Jordan. Nick is reporting another person’s memories.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 132
+        },
+        {
+          "chapter": 4,
+          "paragraph": 133
+        },
+        {
+          "chapter": 4,
+          "paragraph": 137
+        },
+        {
+          "chapter": 4,
+          "paragraph": 153
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "chapter": 4,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What does the tea request suggest about Gatsby’s elaborate public world?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "He wants Nick to replace Tom in business.",
+        "He is organizing parties solely to sell tickets.",
+        "It serves a private desire to reconnect with Daisy.",
+        "He has lost all interest in Daisy."
+      ],
+      "answer": 2,
+      "explanation": "The mansion’s location and the carefully relayed request connect Gatsby’s public extravagance with his hope of seeing Daisy again.",
+      "evidence": [
+        {
+          "chapter": 4,
+          "paragraph": 153
+        },
+        {
+          "chapter": 4,
+          "paragraph": 155
+        },
+        {
+          "chapter": 4,
+          "paragraph": 156
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "chapter": 5,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "What is the weather like when Daisy is due to visit Nick?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "It is the first frost of winter.",
+        "It is pouring with rain.",
+        "It is snowing heavily.",
+        "It is a dry autumn evening."
+      ],
+      "answer": 1,
+      "explanation": "Nick says that the agreed day begins in pouring rain. The atmosphere accompanies the awkward start of the reunion.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 33
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "chapter": 5,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Who arranges the first private reunion in this chapter?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Nick, by inviting Daisy to his house.",
+        "George, by bringing Daisy to the garage.",
+        "Tom, by hosting a dinner.",
+        "Wolfshiem, by booking a restaurant."
+      ],
+      "answer": 0,
+      "explanation": "Nick’s home provides the meeting place. Gatsby’s preparations and anxiety surround the visit, but Nick is the intermediary.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 33
+        },
+        {
+          "chapter": 5,
+          "paragraph": 38
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "chapter": 5,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What object does Gatsby nearly knock down during the awkward meeting?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "A vase in Wilson’s garage.",
+        "A library ladder.",
+        "A telephone in Tom’s study.",
+        "A clock on the mantelpiece."
+      ],
+      "answer": 3,
+      "explanation": "Gatsby leans against the mantel, tips the clock, and catches it. The small accident makes his nervousness visible.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 63
+        },
+        {
+          "chapter": 5,
+          "paragraph": 64
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "chapter": 5,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "What does Gatsby’s behavior at the start of the reunion reveal?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "He has forgotten who Daisy is.",
+        "He is trying to end the visit immediately for business.",
+        "His confidence gives way to intense nervousness around Daisy.",
+        "He is indifferent to whether Daisy arrives."
+      ],
+      "answer": 2,
+      "explanation": "Gatsby’s strained appearance and the clock mishap contrast with his polished public manner. They support an interpretation of emotional vulnerability.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 58
+        },
+        {
+          "chapter": 5,
+          "paragraph": 63
+        },
+        {
+          "chapter": 5,
+          "paragraph": 64
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "chapter": 5,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "Why does Nick leave Gatsby and Daisy alone for a while?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "To visit Wilson’s garage.",
+        "To give them privacy during the reunion.",
+        "To escort Tom into the house.",
+        "To sell Gatsby’s car."
+      ],
+      "answer": 1,
+      "explanation": "Nick steps outside and gives the two time together. When he returns, their emotional state has changed.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 83
+        },
+        {
+          "chapter": 5,
+          "paragraph": 85
+        },
+        {
+          "chapter": 5,
+          "paragraph": 87
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "chapter": 5,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What can the shift from rain toward sunshine suggest during the reunion?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "A movement from tension toward renewed emotional warmth.",
+        "Proof that the past can literally be restored.",
+        "A warning that Nick has left New York permanently.",
+        "Evidence that Daisy has forgotten Gatsby."
+      ],
+      "answer": 0,
+      "explanation": "The weather changes alongside the mood of the meeting. It can support an emotional parallel without proving that Gatsby’s larger dream will succeed.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 33
+        },
+        {
+          "chapter": 5,
+          "paragraph": 86
+        },
+        {
+          "chapter": 5,
+          "paragraph": 90
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "chapter": 5,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What makes Daisy begin to cry during the tour of Gatsby’s possessions?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "A letter delivered by Tom.",
+        "The destruction of Nick’s furniture.",
+        "A telephone call from Jordan.",
+        "The display of his many beautiful shirts."
+      ],
+      "answer": 3,
+      "explanation": "As Gatsby piles out luxurious shirts, Daisy bends her head into them and cries. Her reaction links the reunion with his material display.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 117
+        },
+        {
+          "chapter": 5,
+          "paragraph": 118
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "chapter": 5,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Whose dock has the green light Gatsby points out?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "George Wilson’s.",
+        "Dan Cody’s.",
+        "Daisy’s.",
+        "Nick’s father’s."
+      ],
+      "answer": 2,
+      "explanation": "Gatsby directly tells Daisy that a green light burns all night at the end of her dock. The identification is now explicit.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 120
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "chapter": 5,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "Why might the green light lose some of its enchantment at this meeting?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "Gatsby has stopped remembering Daisy.",
+        "Daisy’s presence changes the distance and longing it represented.",
+        "The light has physically been destroyed.",
+        "Nick reveals that the lamp never existed."
+      ],
+      "answer": 1,
+      "explanation": "Nick suggests that with Daisy beside Gatsby, the light becomes an ordinary light again. Its earlier significance depended on distance and desire.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 120
+        },
+        {
+          "chapter": 5,
+          "paragraph": 121
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "chapter": 5,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "What does “colossal significance” mean in Nick’s account of the light?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "An enormous personal importance.",
+        "The physical size of a lamp.",
+        "A fixed price for Gatsby’s house.",
+        "A measurement of the bay’s depth."
+      ],
+      "answer": 0,
+      "explanation": "The phrase concerns the emotional meaning Gatsby has given the light, rather than its literal size.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 121
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "chapter": 5,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What does Gatsby ask Klipspringer to do?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Drive Daisy back to Louisville.",
+        "Repair the clock.",
+        "Bring Tom to the mansion.",
+        "Play the piano."
+      ],
+      "answer": 3,
+      "explanation": "Gatsby introduces music by asking Klipspringer to play the piano, despite the man’s hesitation.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 137
+        },
+        {
+          "chapter": 5,
+          "paragraph": 141
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "chapter": 5,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "What limit does Nick place on Gatsby’s reunion with the real Daisy?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "The reunion proves that memory is perfectly accurate.",
+        "Gatsby’s feelings are entirely invented by Nick.",
+        "Daisy may not be able to match the enormous dream Gatsby has created.",
+        "Daisy has already agreed to every future plan."
+      ],
+      "answer": 2,
+      "explanation": "Near the end, Nick reflects that the intensity of Gatsby’s illusion may exceed what any real person can satisfy. This is Nick’s interpretation, not Daisy’s confession.",
+      "evidence": [
+        {
+          "chapter": 5,
+          "paragraph": 151
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "chapter": 6,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What was Gatsby’s legal name before he reinvented himself?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Meyer Carraway.",
+        "James Gatz.",
+        "Dan Cody.",
+        "Henry Buchanan."
+      ],
+      "answer": 1,
+      "explanation": "Nick identifies James Gatz as Gatsby’s original legal name and describes the invention of Jay Gatsby.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 6
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "chapter": 6,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "Where does seventeen-year-old Gatz encounter Dan Cody’s yacht?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "On Lake Superior.",
+        "On the river beside Wilson’s garage.",
+        "In the English Channel.",
+        "On the bay beside Daisy’s home."
+      ],
+      "answer": 0,
+      "explanation": "The encounter takes place on Lake Superior when Cody’s yacht anchors near a dangerous shallow area.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 6
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "chapter": 6,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What first brings Gatz to Cody’s attention?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "He wins a golf tournament.",
+        "He buys the yacht outright.",
+        "He introduces Cody to Daisy.",
+        "He rows out to warn Cody about a dangerous wind."
+      ],
+      "answer": 3,
+      "explanation": "Gatz borrows a rowboat and warns Cody that the wind could damage the yacht. The meeting begins his new career.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 6
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "chapter": 6,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What background does Nick give Gatsby’s parents?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "They are Oxford professors.",
+        "They are wealthy English aristocrats.",
+        "They are unsuccessful farm people.",
+        "They own a large bank in New York."
+      ],
+      "answer": 2,
+      "explanation": "Nick’s account of the farm family contrasts with Gatsby’s earlier story of wealthy parents.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 7
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "chapter": 6,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What happens to the money Cody leaves Gatsby?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Daisy uses it to buy the mansion.",
+        "Gatsby never receives the twenty-five-thousand-dollar legacy.",
+        "Gatsby receives Cody’s entire fortune.",
+        "Nick inherits it instead."
+      ],
+      "answer": 1,
+      "explanation": "Nick states both the amount intended for Gatsby and that he never gets it; the remaining millions go to Ella Kaye.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 15
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "chapter": 6,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What education does Gatsby gain from his time with Cody?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Practical experience serving a wealthy man in several roles.",
+        "A completed degree at Oxford.",
+        "Training as a professional golfer.",
+        "A medical qualification."
+      ],
+      "answer": 0,
+      "explanation": "He works as steward, mate, skipper, secretary, and caretaker. Nick presents this experience as formative even though Gatsby loses the inheritance.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 13
+        },
+        {
+          "chapter": 6,
+          "paragraph": 15
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "chapter": 6,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What does Gatsby’s self-invention suggest?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "He accepts his inherited social role without question.",
+        "He rejects all interest in success or beauty.",
+        "He is simply using a nickname with no larger ambition.",
+        "He tries to replace his given identity with an idealized version of himself."
+      ],
+      "answer": 3,
+      "explanation": "Nick says Gatsby springs from his own conception of himself and remains faithful to that invention. The change is tied to ambition, not just a new label.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 7
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "chapter": 6,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "What social misunderstanding does Nick notice during the horseback visit?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "Nick orders all visitors out of the house.",
+        "Daisy has already organized the dinner.",
+        "Gatsby wants to accept an invitation, but Mr. Sloane does not want him included.",
+        "Gatsby has never been invited anywhere before."
+      ],
+      "answer": 2,
+      "explanation": "Nick explicitly says Gatsby does not see that Mr. Sloane is determined to exclude him. The visitors leave while Gatsby is preparing to join them, exposing the gap between the invitation and the group’s welcome.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 43
+        },
+        {
+          "chapter": 6,
+          "paragraph": 47
+        },
+        {
+          "chapter": 6,
+          "paragraph": 59
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "chapter": 6,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "How does Daisy respond to the broader social world of Gatsby’s party?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "She stops noticing social differences.",
+        "She is offended by West Egg’s raw, unfamiliar energy.",
+        "She declares that every guest is an old friend.",
+        "She insists it is exactly like her childhood home."
+      ],
+      "answer": 1,
+      "explanation": "Nick describes Daisy as appalled by West Egg and its new social world. This response shows that wealth alone has not erased class boundaries.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 96
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "chapter": 6,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What does Gatsby say when Nick tells him he cannot repeat the past?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "He insists that of course he can.",
+        "He immediately abandons Daisy.",
+        "He says he has never wanted to.",
+        "He agrees to sell his mansion that night."
+      ],
+      "answer": 0,
+      "explanation": "Gatsby rejects Nick’s caution and passionately insists that the past can be repeated.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 128
+        },
+        {
+          "chapter": 6,
+          "paragraph": 129
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "chapter": 6,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "What does “incredulously” express in Gatsby’s response about repeating the past?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "Relief that Nick agrees with him.",
+        "A quiet admission of defeat.",
+        "Complete indifference to the question.",
+        "Disbelief at Nick’s suggestion that it is impossible."
+      ],
+      "answer": 3,
+      "explanation": "Gatsby reacts as if Nick has suggested something unbelievable, then asserts that repeating the past is possible.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 128
+        },
+        {
+          "chapter": 6,
+          "paragraph": 129
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "chapter": 6,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "Why does Nick’s account of Gatsby’s early life interrupt the current action?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "It changes the setting of the dinner to Oxford.",
+        "It means Nick witnessed Gatsby’s childhood firsthand.",
+        "It revises the rumors and explains the identity behind his public image.",
+        "It proves every guest’s rumor correct."
+      ],
+      "answer": 2,
+      "explanation": "The background exposes the difference between James Gatz and Jay Gatsby. Nick later frames it as information Gatsby told him, not childhood events he personally witnessed.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 5
+        },
+        {
+          "chapter": 6,
+          "paragraph": 6
+        },
+        {
+          "chapter": 6,
+          "paragraph": 7
+        },
+        {
+          "chapter": 6,
+          "paragraph": 16
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "chapter": 7,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "Why does Gatsby replace his servants?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Nick has asked him to stop employing anyone.",
+        "He wants people who will not gossip about Daisy’s visits.",
+        "He has decided to close the house forever.",
+        "All the servants have gone to college."
+      ],
+      "answer": 1,
+      "explanation": "Gatsby explains that Daisy visits in the afternoons and that he needs servants who will not gossip.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 14
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "chapter": 7,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "What kind of day frames the confrontation in New York?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "An intensely hot summer day.",
+        "A snowy winter morning.",
+        "A cool spring night.",
+        "A rainy November evening."
+      ],
+      "answer": 0,
+      "explanation": "The opening emphasizes oppressive heat and identifies the day as among the hottest of the summer.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 19
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "chapter": 7,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "What does Gatsby mean when he calls Daisy’s voice “full of money”?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "She is literally carrying coins in her mouth.",
+        "She is explaining the stock market.",
+        "Her voice has become too quiet to hear.",
+        "Its charm seems inseparable from wealth and privilege."
+      ],
+      "answer": 3,
+      "explanation": "Nick connects the voice with the sounds of money and the image of a protected golden girl. The phrase links attraction with class.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 104
+        },
+        {
+          "chapter": 7,
+          "paragraph": 105
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "chapter": 7,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What does Gatsby demand that Daisy tell Tom?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "That she wants to move to the Midwest with Nick.",
+        "That she owns Wilson’s garage.",
+        "That she never loved Tom.",
+        "That she has never met Gatsby."
+      ],
+      "answer": 2,
+      "explanation": "Gatsby wants a denial of Daisy’s entire emotional history with Tom, rather than only a choice about the present.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 237
+        },
+        {
+          "chapter": 7,
+          "paragraph": 240
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "chapter": 7,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "How does Daisy’s admission about loving Tom challenge Gatsby’s dream?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "It shows that Nick invented their reunion.",
+        "It refuses the simple version of the past in which she loved only Gatsby.",
+        "It proves that she has never cared for Gatsby.",
+        "It confirms every detail Gatsby has demanded."
+      ],
+      "answer": 1,
+      "explanation": "Daisy says she loved Tom once and loved Gatsby too. Her mixed history conflicts with Gatsby’s demand for an exclusive, unchanged past.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 263
+        },
+        {
+          "chapter": 7,
+          "paragraph": 269
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "chapter": 7,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What illegal activity does Tom accuse Gatsby and Wolfshiem of conducting?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Selling grain alcohol through drugstores.",
+        "Stealing Jordan’s golf equipment.",
+        "Counterfeiting library books.",
+        "Smuggling horses out of West Egg."
+      ],
+      "answer": 0,
+      "explanation": "Tom alleges that the drugstores sold grain alcohol over the counter. The question asks what he accuses them of, keeping the source of the claim clear.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 283
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "chapter": 7,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Whom does Myrtle mistake for Tom’s wife when she watches the car at the garage?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Daisy’s daughter.",
+        "Catherine.",
+        "Nick’s aunt.",
+        "Jordan."
+      ],
+      "answer": 3,
+      "explanation": "Nick explains that Myrtle’s jealous attention is fixed on Jordan, whom she takes to be Tom’s wife.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 162
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "chapter": 7,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "Who does Gatsby say was driving when Myrtle was hit?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Nick.",
+        "Tom.",
+        "Daisy.",
+        "Jordan."
+      ],
+      "answer": 2,
+      "explanation": "In his private account to Nick, Gatsby acknowledges that Daisy was driving and says he intends to take responsibility.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 396
+        },
+        {
+          "chapter": 7,
+          "paragraph": 397
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "chapter": 7,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What does the kitchen scene suggest about Tom and Daisy after the crisis?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "They no longer communicate with each other.",
+        "They have a shared intimacy that leaves Gatsby outside.",
+        "They have invited Gatsby to make their decisions.",
+        "They are calmly announcing a divorce."
+      ],
+      "answer": 1,
+      "explanation": "Nick sees them together over food in an atmosphere of natural intimacy. His description of their seeming to conspire is an interpretation of their closeness.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 408
+        },
+        {
+          "chapter": 7,
+          "paragraph": 409
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "chapter": 7,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What is Gatsby doing outside the Buchanan house at the chapter’s end?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Waiting to make sure Daisy is safe.",
+        "Organizing another large party.",
+        "Repairing Tom’s car.",
+        "Writing to his father."
+      ],
+      "answer": 0,
+      "explanation": "Gatsby remains outside, watching the house in case Daisy needs him. Nick leaves him there.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 413
+        },
+        {
+          "chapter": 7,
+          "paragraph": 414
+        },
+        {
+          "chapter": 7,
+          "paragraph": 415
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "chapter": 7,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "Why does Nick’s phrase about Gatsby watching over “nothing” matter?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "It confirms that the Buchanan house is empty.",
+        "It means Gatsby cannot see the building.",
+        "It proves that Daisy has asked him to leave.",
+        "It suggests that Gatsby does not recognize how isolated his hope has become."
+      ],
+      "answer": 3,
+      "explanation": "The closing judgment follows Nick’s glimpse of Tom and Daisy together. It contrasts Gatsby’s vigil with the connection inside the house.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 409
+        },
+        {
+          "chapter": 7,
+          "paragraph": 415
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "chapter": 7,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "Which reading of the oppressive heat is best supported by this chapter?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "It proves that the setting has moved to the desert.",
+        "It makes all conflict disappear.",
+        "It reinforces the rising pressure and discomfort of the confrontation.",
+        "It directly causes every character to tell the truth."
+      ],
+      "answer": 2,
+      "explanation": "The heat accompanies impatience, strained conversation, and the journey toward confrontation. It can intensify the mood without mechanically explaining every action.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 19
+        },
+        {
+          "chapter": 7,
+          "paragraph": 23
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "chapter": 8,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Why does Gatsby refuse Nick’s suggestion that he go away?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "He has promised to teach Jordan to drive.",
+        "He wants to know what Daisy will do.",
+        "He is waiting for Tom to offer him a job.",
+        "He must attend another party at the mansion."
+      ],
+      "answer": 1,
+      "explanation": "Nick says Gatsby cannot leave Daisy while some last hope about her decision remains.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 7
+        },
+        {
+          "chapter": 8,
+          "paragraph": 8
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "chapter": 8,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "What seasonal change does Nick notice in the morning?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "There is an autumn feeling in the air.",
+        "Spring has just begun.",
+        "The first winter snow has fallen.",
+        "The summer heat has become even more intense."
+      ],
+      "answer": 0,
+      "explanation": "The weather has changed overnight, and Nick notes an autumn flavor in the air. The gardener also anticipates falling leaves.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 31
+        },
+        {
+          "chapter": 8,
+          "paragraph": 32
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "chapter": 8,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "Why does Gatsby ask the gardener not to drain the pool that day?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "He wants to give a swimming lesson to Tom.",
+        "He has sold it to Wilson.",
+        "He needs it for another crowded party.",
+        "He wants to use it after not using it all summer."
+      ],
+      "answer": 3,
+      "explanation": "Gatsby says he has never used the pool all summer and asks that it remain available for that day.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 32
+        },
+        {
+          "chapter": 8,
+          "paragraph": 33
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "chapter": 8,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What does Nick call out to Gatsby before leaving?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "That Tom has invited them both to dinner.",
+        "That Daisy is waiting at the station.",
+        "That Gatsby is worth the whole crowd put together.",
+        "That he wants never to see Gatsby again."
+      ],
+      "answer": 2,
+      "explanation": "Nick’s last compliment sets Gatsby apart from the people surrounding him, despite Nick’s continuing disapproval of much of his conduct.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 45
+        },
+        {
+          "chapter": 8,
+          "paragraph": 46
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "chapter": 8,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "What makes Nick’s compliment complicated rather than unconditional approval?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "He admits that he has never actually met Gatsby.",
+        "He admires something in Gatsby while still disapproving of him.",
+        "He has no criticisms of Gatsby at any point.",
+        "He is quoting Tom’s opinion without comment."
+      ],
+      "answer": 1,
+      "explanation": "Nick recalls both the compliment and his disapproval. The combination shows a judgment that distinguishes Gatsby’s hope from the world around him.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 45
+        },
+        {
+          "chapter": 8,
+          "paragraph": 46
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "chapter": 8,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Who stays with George Wilson through much of the night?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Michaelis.",
+        "Jordan.",
+        "Gatsby’s father.",
+        "Daisy."
+      ],
+      "answer": 0,
+      "explanation": "Michaelis brings coffee, tries to comfort Wilson, and stays with him until dawn.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 65
+        },
+        {
+          "chapter": 8,
+          "paragraph": 106
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "chapter": 8,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What does Wilson associate with the eyes of Doctor T. J. Eckleburg?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "A promise of a new job.",
+        "A secret message from Gatsby.",
+        "Directions to Louisville.",
+        "God watching what people do."
+      ],
+      "answer": 3,
+      "explanation": "As Wilson speaks about God seeing everything, Michaelis notices that he is staring at the billboard’s eyes. The association is Wilson’s.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 102
+        },
+        {
+          "chapter": 8,
+          "paragraph": 103
+        },
+        {
+          "chapter": 8,
+          "paragraph": 104
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "chapter": 8,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "How does Michaelis respond to Wilson’s reading of the eyes?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "He says Gatsby painted them that morning.",
+        "He insists that no billboard exists.",
+        "He reminds him that they are an advertisement.",
+        "He confirms that the billboard literally speaks."
+      ],
+      "answer": 2,
+      "explanation": "Michaelis’s correction separates a physical advertisement from Wilson’s distressed interpretation.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 103
+        },
+        {
+          "chapter": 8,
+          "paragraph": 104
+        },
+        {
+          "chapter": 8,
+          "paragraph": 105
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "chapter": 8,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "What does “clutching at some last hope” suggest about Gatsby?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "He has already forgotten the events of the day.",
+        "He holds desperately to a possibility that is slipping away.",
+        "He has made a firm new business agreement.",
+        "He feels completely indifferent to Daisy."
+      ],
+      "answer": 1,
+      "explanation": "The image of clutching conveys an anxious refusal to let go, rather than calm certainty that his hope will be fulfilled.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 8
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "chapter": 8,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "Where is Gatsby when the fatal events occur?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "At his swimming pool.",
+        "At Nick’s office.",
+        "At the Plaza Hotel.",
+        "At Wilson’s garage."
+      ],
+      "answer": 0,
+      "explanation": "Gatsby goes to the pool with a mattress. After shots are heard, Nick and the servants hurry there and find the fatal aftermath.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 108
+        },
+        {
+          "chapter": 8,
+          "paragraph": 109
+        },
+        {
+          "chapter": 8,
+          "paragraph": 111
+        },
+        {
+          "chapter": 8,
+          "paragraph": 112
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "chapter": 8,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "Whose body is discovered in the grass after Gatsby is found?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Tom Buchanan’s.",
+        "Meyer Wolfshiem’s.",
+        "Michaelis’s.",
+        "George Wilson’s."
+      ],
+      "answer": 3,
+      "explanation": "The gardener finds Wilson’s body nearby, completing the account of the deaths.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 113
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "chapter": 8,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "Why should Nick’s imagined account of Gatsby’s final thoughts be read cautiously?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "Daisy dictates the thoughts to Nick.",
+        "The passage is a police statement signed by Gatsby.",
+        "Nick signals speculation rather than direct access to Gatsby’s mind.",
+        "Gatsby writes those thoughts in a letter Nick reproduces."
+      ],
+      "answer": 2,
+      "explanation": "Nick uses qualifications such as having an idea and perhaps. These mark an imaginative reconstruction of what Gatsby may have felt.",
+      "evidence": [
+        {
+          "chapter": 8,
+          "paragraph": 110
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "chapter": 9,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What does Nick learn when he tries to reach Daisy after Gatsby’s death?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "She is waiting at Wilson’s garage.",
+        "She and Tom have left without leaving an address.",
+        "She is organizing the funeral at the mansion.",
+        "She has moved in with Jordan."
+      ],
+      "answer": 1,
+      "explanation": "The Buchanan household cannot give Nick an address or return date. Their departure frustrates his attempt to reach Daisy.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 4
+        },
+        {
+          "chapter": 9,
+          "paragraph": 5
+        },
+        {
+          "chapter": 9,
+          "paragraph": 6
+        },
+        {
+          "chapter": 9,
+          "paragraph": 7
+        },
+        {
+          "chapter": 9,
+          "paragraph": 8
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "chapter": 9,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Who arrives from the Midwest after reading about Gatsby’s death?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Gatsby’s father, Henry C. Gatz.",
+        "Nick’s father.",
+        "Dan Cody.",
+        "Tom’s college coach."
+      ],
+      "answer": 0,
+      "explanation": "The older man is Gatsby’s father. He explains that he saw the news in a Chicago newspaper and left at once.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 35
+        },
+        {
+          "chapter": 9,
+          "paragraph": 36
+        },
+        {
+          "chapter": 9,
+          "paragraph": 47
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "chapter": 9,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "What is Klipspringer mainly concerned about when he calls Nick?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "Delivering flowers for Daisy.",
+        "Paying for the funeral.",
+        "Explaining Gatsby’s will.",
+        "Getting back a pair of tennis shoes."
+      ],
+      "answer": 3,
+      "explanation": "Klipspringer’s practical concern is the shoes he left at the mansion. His call contrasts with Nick’s efforts to gather mourners.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 69
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "chapter": 9,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Why does Wolfshiem refuse to attend the funeral?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Nick tells him he is unwelcome.",
+        "He is personally arranging Daisy’s return.",
+        "He says he does not want to get mixed up in the affair.",
+        "He has never heard of Gatsby."
+      ],
+      "answer": 2,
+      "explanation": "Despite recalling their close connection, Wolfshiem repeatedly insists that he must stay out of the situation.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 91
+        },
+        {
+          "chapter": 9,
+          "paragraph": 95
+        },
+        {
+          "chapter": 9,
+          "paragraph": 97
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "chapter": 9,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What do Gatsby’s childhood resolves suggest about his early ambitions?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "He intended never to read or save money.",
+        "He deliberately planned self-improvement.",
+        "He had no interest in changing himself.",
+        "He was already wealthy enough to avoid work."
+      ],
+      "answer": 1,
+      "explanation": "The resolves include improving reading, saving money, and treating his parents better. His father sees them as signs of determination.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 110
+        },
+        {
+          "chapter": 9,
+          "paragraph": 115
+        },
+        {
+          "chapter": 9,
+          "paragraph": 116
+        },
+        {
+          "chapter": 9,
+          "paragraph": 117
+        },
+        {
+          "chapter": 9,
+          "paragraph": 120
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "chapter": 9,
+      "skill": "plot",
+      "category": "Plot & close reading",
+      "question": "Which former party guest unexpectedly appears at the cemetery?",
+      "hint": "Look for the action or detail stated in the source passage.",
+      "options": [
+        "The man with owl-eyed glasses.",
+        "Daisy.",
+        "Tom.",
+        "Klipspringer."
+      ],
+      "answer": 0,
+      "explanation": "Nick recognizes the man who inspected Gatsby’s books. His attendance contrasts with the absence of most partygoers.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 123
+        },
+        {
+          "chapter": 9,
+          "paragraph": 124
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "chapter": 9,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What does the contrast between the parties and the funeral reveal?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "Every party guest becomes a close friend.",
+        "Gatsby has never entertained anyone.",
+        "Wealth guarantees support after death.",
+        "Public popularity can exist without lasting loyalty."
+      ],
+      "answer": 3,
+      "explanation": "The mansion’s crowds do not translate into mourners. Nick’s difficulty finding people exposes the shallowness of many connections.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 122
+        },
+        {
+          "chapter": 9,
+          "paragraph": 123
+        },
+        {
+          "chapter": 9,
+          "paragraph": 125
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "chapter": 9,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What does Tom admit telling Wilson about the yellow car?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "That Nick had stolen it.",
+        "That it belonged to Dan Cody.",
+        "That Gatsby owned it.",
+        "That Jordan owned it."
+      ],
+      "answer": 2,
+      "explanation": "Tom admits identifying the owner to Wilson. His claim that Gatsby ran over Myrtle remains different from Gatsby’s earlier account of Daisy driving.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 150
+        },
+        {
+          "chapter": 9,
+          "paragraph": 151
+        },
+        {
+          "chapter": 9,
+          "paragraph": 152
+        },
+        {
+          "chapter": 9,
+          "paragraph": 153
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "chapter": 9,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "What does Nick mean when he calls Tom and Daisy “careless people”?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "They show constant concern for everyone’s safety.",
+        "They damage others and retreat into their wealth.",
+        "They have difficulty remembering street names.",
+        "They are unable to afford household repairs."
+      ],
+      "answer": 1,
+      "explanation": "Nick defines the charge through the damage they leave and their ability to let other people deal with the consequences.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "chapter": 9,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "What decision does Nick make about the East?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "He decides to return to the Midwest.",
+        "He permanently takes over Gatsby’s mansion.",
+        "He moves into the Buchanan house.",
+        "He joins Wolfshiem’s business."
+      ],
+      "answer": 0,
+      "explanation": "Nick’s reflection on the East leads to his decision to go back home. The departure frames the final beach scene.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 134
+        },
+        {
+          "chapter": 9,
+          "paragraph": 136
+        },
+        {
+          "chapter": 9,
+          "paragraph": 159
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "chapter": 9,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What does the final image of boats against a current suggest?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "The novel ends with a literal boat race won by Nick.",
+        "All memories have become irrelevant.",
+        "Gatsby’s exact plan has succeeded for everyone.",
+        "People struggle toward the future while the past keeps pulling them back."
+      ],
+      "answer": 3,
+      "explanation": "The closing image combines forward effort with an opposing pull into the past. It extends Gatsby’s difficulty into a broader reflection.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 161
+        },
+        {
+          "chapter": 9,
+          "paragraph": 162
+        },
+        {
+          "chapter": 9,
+          "paragraph": 163
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "chapter": 9,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "Why does Nick’s criticism of Tom in the last encounter need attribution?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "It is a confession written by Daisy.",
+        "It is an opinion Nick says he does not hold.",
+        "It is the narrator’s moral assessment of Tom’s explanation and conduct.",
+        "It is a verdict handed down by a court."
+      ],
+      "answer": 2,
+      "explanation": "Nick reports Tom’s account and then judges it as careless and confused. The text gives access to Nick’s interpretation, not an official judgment.",
+      "evidence": [
+        {
+          "chapter": 9,
+          "paragraph": 152
+        },
+        {
+          "chapter": 9,
+          "paragraph": 153
+        },
+        {
+          "chapter": 9,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "chapter": 0,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "Which sequence follows the main events of Nick’s summer?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "Reunion at tea, funeral, arrival in West Egg, Plaza confrontation.",
+        "Arrival in West Egg, reunion at tea, Plaza confrontation, funeral.",
+        "Funeral, arrival in West Egg, Plaza confrontation, reunion at tea.",
+        "Plaza confrontation, funeral, reunion at tea, arrival in West Egg."
+      ],
+      "answer": 1,
+      "explanation": "Nick arrives in spring, arranges the reunion, witnesses the later confrontation, and finally organizes the funeral. These events span the novel rather than a single chapter.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 6
+        },
+        {
+          "chapter": 5,
+          "paragraph": 33
+        },
+        {
+          "chapter": 7,
+          "paragraph": 237
+        },
+        {
+          "chapter": 9,
+          "paragraph": 123
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "chapter": 0,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "How does the green light change between Chapters I and V?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "An unexplained distant light becomes explicitly connected to Daisy and Gatsby’s longing.",
+        "A light already explained by Gatsby becomes completely unmentioned.",
+        "A lamp on Nick’s desk becomes a car headlight.",
+        "A symbol of Tom’s childhood becomes a police signal."
+      ],
+      "answer": 0,
+      "explanation": "Chapter I gives Nick’s distant observation without an owner. Chapter V identifies Daisy’s dock and reflects on the significance created by Gatsby’s desire.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 152
+        },
+        {
+          "chapter": 5,
+          "paragraph": 120
+        },
+        {
+          "chapter": 5,
+          "paragraph": 121
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "chapter": 0,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "Which contrast distinguishes Tom’s wealth from Gatsby’s origins?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Both grow up as wealthy brothers in East Egg.",
+        "Gatsby inherits Tom’s family fortune.",
+        "Tom grows up in Gatsby’s North Dakota farm household.",
+        "Tom inherits a wealthy position, while Gatsby invents a new identity from a poor farm background."
+      ],
+      "answer": 3,
+      "explanation": "Nick describes Tom’s family wealth early in the novel. The later account of James Gatz reveals a very different origin and a deliberate self-invention.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 16
+        },
+        {
+          "chapter": 6,
+          "paragraph": 6
+        },
+        {
+          "chapter": 6,
+          "paragraph": 7
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "chapter": 0,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "How do the billboard eyes gain additional meaning later in the novel?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "Daisy admits to having painted them for Gatsby.",
+        "Nick discovers that the advertisement has never existed.",
+        "Wilson reads divine judgment into an image first introduced as an advertisement.",
+        "They turn out to be a real doctor watching every event."
+      ],
+      "answer": 2,
+      "explanation": "The eyes begin as commercial imagery above the ash heaps. Wilson’s later association with God adds a character’s interpretation, which Michaelis questions.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 2
+        },
+        {
+          "chapter": 8,
+          "paragraph": 102
+        },
+        {
+          "chapter": 8,
+          "paragraph": 103
+        },
+        {
+          "chapter": 8,
+          "paragraph": 105
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "chapter": 0,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "Which reading best fits Nick’s changing judgments of Gatsby?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "Nick treats Gatsby and Tom as morally identical throughout.",
+        "Nick can disapprove of Gatsby’s conduct while valuing his capacity for hope.",
+        "Nick never criticizes Gatsby in any chapter.",
+        "Nick accepts every rumor about Gatsby as fact."
+      ],
+      "answer": 1,
+      "explanation": "The opening distinguishes Gatsby’s hope from what Nick scorns, and the later farewell combines disapproval with an unusually strong compliment.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 4
+        },
+        {
+          "chapter": 8,
+          "paragraph": 45
+        },
+        {
+          "chapter": 8,
+          "paragraph": 46
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "chapter": 0,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What connects Gatsby’s wish to repeat the past with the novel’s final image?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "Both explore the difficulty of turning desire for an earlier life into a future reality.",
+        "Both confirm that the past can be restored exactly.",
+        "Both concern only the mechanics of sailing.",
+        "Both show Nick rejecting every form of hope."
+      ],
+      "answer": 0,
+      "explanation": "Gatsby insists that the past can be repeated. The ending presents ongoing striving against the past’s pull, complicating that confidence.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 128
+        },
+        {
+          "chapter": 6,
+          "paragraph": 129
+        },
+        {
+          "chapter": 9,
+          "paragraph": 161
+        },
+        {
+          "chapter": 9,
+          "paragraph": 163
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "chapter": 0,
+      "skill": "inference",
+      "category": "Evidence & narration",
+      "question": "Why must the yellow car’s ownership be distinguished from who was driving it?",
+      "hint": "Separate what the narrator knows from what someone claims or guesses.",
+      "options": [
+        "The owner and driver are explicitly confirmed as Jordan in both accounts.",
+        "Nick says the car never belonged to anyone.",
+        "Tom admits that he personally saw Gatsby driving at the moment of impact.",
+        "Tom’s later statement identifies Gatsby as the owner, while Gatsby says Daisy drove during the accident."
+      ],
+      "answer": 3,
+      "explanation": "The two accounts supply different kinds of information. Treating ownership as proof of driving erases a crucial distinction in the events.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 396
+        },
+        {
+          "chapter": 7,
+          "paragraph": 397
+        },
+        {
+          "chapter": 9,
+          "paragraph": 152
+        },
+        {
+          "chapter": 9,
+          "paragraph": 153
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "chapter": 0,
+      "skill": "characters",
+      "category": "Characters & relationships",
+      "question": "What contrast emerges between Nick and many people who enjoyed Gatsby’s hospitality?",
+      "hint": "Check who acts, speaks, or gives the information.",
+      "options": [
+        "Nick asks for tennis shoes, while Klipspringer organizes the funeral.",
+        "Nick has never entered Gatsby’s house.",
+        "Nick tries to secure company for Gatsby after his death, while many guests and associates stay away.",
+        "Nick refuses to contact anyone, while every guest attends."
+      ],
+      "answer": 2,
+      "explanation": "Nick’s efforts to find mourners stand against Wolfshiem’s refusal, Klipspringer’s shoe request, and the small attendance.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 8
+        },
+        {
+          "chapter": 9,
+          "paragraph": 11
+        },
+        {
+          "chapter": 9,
+          "paragraph": 69
+        },
+        {
+          "chapter": 9,
+          "paragraph": 95
+        },
+        {
+          "chapter": 9,
+          "paragraph": 123
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "chapter": 0,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "What connects Jordan’s driving argument with Nick’s final criticism of the Buchanans?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "Both prove that wealth prevents all accidents.",
+        "Both raise questions about relying on others to absorb the consequences of carelessness.",
+        "Both establish that careful driving guarantees moral virtue.",
+        "Both are unrelated technical lessons in car repair."
+      ],
+      "answer": 1,
+      "explanation": "Jordan expects others to keep out of her way. Nick later condemns Tom and Daisy for leaving other people to clean up their damage. The parallel is thematic.",
+      "evidence": [
+        {
+          "chapter": 3,
+          "paragraph": 165
+        },
+        {
+          "chapter": 3,
+          "paragraph": 167
+        },
+        {
+          "chapter": 9,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "chapter": 0,
+      "skill": "language",
+      "category": "Vocabulary & language",
+      "question": "How does the idea that Daisy’s voice is “full of money” develop Nick’s earlier description of it?",
+      "hint": "Use the surrounding sentence to work out the meaning.",
+      "options": [
+        "It links the voice’s attraction more explicitly to social privilege.",
+        "It denies that her voice ever affected listeners.",
+        "It changes an English-speaking character into a silent one.",
+        "It proves that every earlier description was a literal financial report."
+      ],
+      "answer": 0,
+      "explanation": "Chapter I emphasizes the voice’s alluring promise. Chapter VII connects that attraction with wealth and a protected social world.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 33
+        },
+        {
+          "chapter": 7,
+          "paragraph": 104
+        },
+        {
+          "chapter": 7,
+          "paragraph": 105
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "chapter": 0,
+      "skill": "setting",
+      "category": "Setting & chronology",
+      "question": "What does the shift from the summer’s heat toward autumn accompany?",
+      "hint": "Use the place, time, or sequence given in the text.",
+      "options": [
+        "The beginning of Gatsby and Daisy’s childhood.",
+        "Nick’s arrival before the story begins in spring.",
+        "An unchanged cycle of parties with no consequences.",
+        "The movement from romantic hopes and confrontation toward loss and departure."
+      ],
+      "answer": 3,
+      "explanation": "The hot confrontation gives way to the autumn air of Gatsby’s final day and the later departure. The seasonal pattern can reinforce the novel’s movement without causing it.",
+      "evidence": [
+        {
+          "chapter": 7,
+          "paragraph": 19
+        },
+        {
+          "chapter": 8,
+          "paragraph": 31
+        },
+        {
+          "chapter": 9,
+          "paragraph": 159
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "chapter": 0,
+      "skill": "themes",
+      "category": "Themes & symbolism",
+      "question": "Which view of the American dream is best supported by Gatsby’s trajectory and Nick’s ending?",
+      "hint": "Choose the interpretation best supported by the cited details.",
+      "options": [
+        "The novel argues that people never dream of changing their lives.",
+        "Gatsby is born into the social position he tries to reach, so no change is involved.",
+        "Self-invention and hope are powerful, but wealth and effort do not guarantee belonging or fulfillment.",
+        "Anyone who becomes wealthy automatically achieves a lasting happy ending."
+      ],
+      "answer": 2,
+      "explanation": "James Gatz invents a desired self and gains wealth, yet the social and emotional dream remains beyond him. Nick’s ending enlarges the tension between striving and receding possibility.",
+      "evidence": [
+        {
+          "chapter": 6,
+          "paragraph": 7
+        },
+        {
+          "chapter": 6,
+          "paragraph": 96
+        },
+        {
+          "chapter": 9,
+          "paragraph": 161
+        },
+        {
+          "chapter": 9,
+          "paragraph": 162
+        },
+        {
+          "chapter": 9,
+          "paragraph": 163
+        }
+      ]
+    }
+  ]
+}

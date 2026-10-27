@@ -23,8 +23,10 @@ jobs:
           python3 scripts/build.py
           node --check dist/app.js
           node --check dist/core.js
+          node --check dist/practice.js
+          node --check dist/practice-ui.js
           node --test tests/*.test.mjs
-          git diff --exit-code -- dist/content.js dist/chapter-one-original.html
+          git diff --exit-code -- dist/content.js dist/practice-content.js dist/chapter-one-original.html
       - name: Configure Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - name: Upload the verified site

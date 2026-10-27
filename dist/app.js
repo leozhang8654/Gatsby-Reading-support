@@ -10,7 +10,7 @@
   let saved;
   try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { saved = null; }
   const state = C.cleanState(saved, D);
-  let currentWord = null, observer = null, toastTimer = null, saveTimer = null, draft = null, vocabHidden = false;
+  let currentWord = null, observer = null, toastTimer = null, saveTimer = null, vocabHidden = false;
   let storageWarning = false;
   const revealed = new Set();
   let vocabTab = 'saved', glossaryQuery = '';
@@ -24,7 +24,7 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('visible'), 2600);
   }
   function evidence(ids) {
-    return ids.map(id => `<button class="evidence-link" data-evidence="${id}">View passage §${pad(id)} ↗</button>`).join('');
+    return ids.map(id => typeof id === 'number' ? `<button class="evidence-link" data-evidence="${id}">View passage §${pad(id)} ↗</button>` : `<button class="evidence-link" data-source-chapter="${id.chapter}" data-source-paragraph="${id.paragraph}">Chapter ${D.practice.chapters.find(c=>c.number===id.chapter).roman} · §${pad(id.paragraph)} ↗</button>`).join('');
   }
   function intro(eyebrow, title, subtitle) {
     return `<div class="view-intro"><p class="eyebrow">${eyebrow}</p><h1>${title}</h1><p class="view-subtitle">${subtitle}</p></div>`;
@@ -32,10 +32,23 @@
   function bookmarkIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg>'; }
   function renderSidebar() {
     $('#scene-nav').innerHTML = D.sections.map((s, i) => `<button class="scene-button ${state.view === 'read' && state.section === i ? 'active' : ''}" data-section="${i}" ${state.view === 'read' && state.section === i ? 'aria-current="location"' : ''}><span class="scene-number">${String(i+1).padStart(2,'0')}</span><span class="scene-name">${escape(s.title)}</span><span class="scene-status" aria-label="${state.completed.includes(i) ? 'Read' : 'Not marked as read'}">${state.completed.includes(i) ? '✓' : '·'}</span></button>`).join('');
-    const read = C.completedParagraphs(state.completed, D.sections);
-    $('#reading-progress').value = read;
-    $('#progress-label').textContent = `${Math.round(read/D.paragraphs.length*100)}%`;
-    $('#progress-detail').textContent = read ? `${read} of ${D.paragraphs.length} paragraphs marked read · Saved in this browser` : 'Finish a scene, then select “Mark read & continue.”';
+    const isPractice=state.view==='quiz';
+    $('#scene-nav').hidden=isPractice;
+    $('#practice-nav').hidden=!isPractice;
+    $('#sidebar-scope').textContent=isPractice?'PRACTICE · ALL CHAPTERS':'CHAPTER 01';
+    $('#sidebar-scope-count').textContent=isPractice?'126 questions':'8 scenes';
+    if(isPractice){
+      const current=practice.activeSetId();
+      $('#practice-nav').innerHTML=D.practice.chapters.map(c=>`<button class="scene-button ${current===`chapter-${c.number}`?'active':''}" data-practice-open="chapter-${c.number}" ${current===`chapter-${c.number}`?'aria-current="location"':''}><span class="scene-number">${String(c.number).padStart(2,'0')}</span><span class="scene-name">Chapter ${c.roman}</span><span class="scene-status">${D.practice.questions.filter(q=>q.chapter===c.number).length}</span></button>`).join('');
+    }
+    const read=isPractice?practice.answeredCount():C.completedParagraphs(state.completed,D.sections);
+    const total=isPractice?D.practice.questions.length:D.paragraphs.length;
+    $('#reading-progress').max=total;
+    $('#reading-progress').value=read;
+    $('#reading-progress').setAttribute('aria-label',isPractice?'Unique practice questions answered':'Paragraphs marked as read');
+    $('#progress-heading').textContent=isPractice?'Practice coverage':'Chapter progress';
+    $('#progress-label').textContent=`${Math.round(read/total*100)}%`;
+    $('#progress-detail').textContent=isPractice?`${read} of ${total} unique questions answered · Saved in this browser`:read?`${read} of ${total} paragraphs marked read · Saved in this browser`:'Finish a scene, then select “Mark read & continue.”';
     $('#bookmark-count').textContent = state.bookmarks.length;
     $('#reader-bookmark-count').textContent = state.bookmarks.length;
     $('#vocab-count').textContent = state.words.length;
@@ -110,19 +123,7 @@
     $('#review-view').innerHTML = intro('THE CAST & THE CLUES · CHAPTER 01','Keep the story straight.','Meet the people, follow the clues, and check every observation against the original text.')+
       `<div class="intro-banner"><span>Meet the characters before reading. Save the plot clues for after Chapter I.</span><span class="tiny-pill">Chapter I only</span></div><div class="card-grid">${D.characters.map((c,i) => `<article class="study-card"><span class="character-number">0${i+1} / THE CHARACTERS</span><h2 lang="en">${escape(c.name)}</h2><div class="character-role">${escape(c.role)}</div><p>${escape(c.description)}</p>${evidence(c.evidence)}</article>`).join('')}</div><section class="study-section"><h2>Five clues to bring to class</h2><div class="clue-list">${D.clues.map((c,i)=>`<article class="clue-card"><span class="clue-number">0${i+1}</span><div><h3>${escape(c.title)}</h3><p>${escape(c.text)}</p>${evidence(c.evidence)}</div></article>`).join('')}</div></section><section class="study-section"><h2>Practice a short written answer</h2><p class="muted" style="margin-bottom:16px">Think first, then expand a question for a sample answer. Your wording can differ; support it with evidence.</p>${D.shortAnswers.map(s=>`<details class="short-answer"><summary lang="en">${escape(s.question)}</summary><p class="sample" lang="en">${escape(s.sample)}</p><p>${escape(s.explanation)}</p>${evidence(s.evidence)}</details>`).join('')}</section>`;
   }
-  function renderQuiz() {
-    const qstate = state.quiz;
-    const result = C.score(D.quiz, qstate.answers, qstate.queue);
-    const head = intro('A LITTLE PRACTICE · CHAPTER 01','Read it. Recall it.','18 questions, clear explanations, and links to the evidence. Answer from memory, then check the text.');
-    if (qstate.index >= qstate.queue.length) {
-      const review = result.wrong.map(id=>D.quiz.find(q=>q.id===id));
-      $('#quiz-view').innerHTML = head + `<div class="quiz-shell"><section class="quiz-result"><p class="eyebrow">YOUR READING CHECK</p><div class="score-number">${result.correct}<small> / ${result.total}</small></div><h2>${result.correct===result.total ? 'You found every answer.' : 'Every answer is a chance to understand more.'}</h2><p>${result.wrong.length ? `Revisit ${result.wrong.length} missed question${result.wrong.length===1?'':'s'} with the original text.` : 'Try explaining this chapter in your own words next.'}</p><div class="result-actions">${result.wrong.length ? '<button class="primary-button" data-quiz-action="retry">Retry missed questions →</button>' : '<button class="primary-button" data-go="review">Try the written answers →</button>'}<button class="secondary-button" data-quiz-action="restart">Restart all ${D.quiz.length} questions</button></div>${review.length ? `<div class="result-recap"><p class="eyebrow">BACK TO THE TEXT</p>${review.map(q=>`<div class="result-item"><p lang="en">${escape(q.question)}</p><p class="muted">Correct answer: ${escape(q.options[q.answer])}</p><p class="muted">${escape(q.explanation)}</p>${evidence(q.evidence)}</div>`).join('')}</div>` : ''}</section></div>`;
-      return;
-    }
-    const id = qstate.queue[qstate.index], q = D.quiz.find(q=>q.id===id), checked = Object.hasOwn(qstate.answers,id), selected = checked ? qstate.answers[id] : draft;
-    const right = checked && selected===q.answer;
-    $('#quiz-view').innerHTML = head+`<div class="quiz-shell"><div class="quiz-meta"><span>QUESTION ${String(qstate.index+1).padStart(2,'0')} / ${String(qstate.queue.length).padStart(2,'0')}</span><span>${result.correct} correct so far</span></div><div class="quiz-progress" aria-label="Question ${qstate.index+1} of ${qstate.queue.length}">${qstate.queue.map((qid,i)=>`<span class="${Object.hasOwn(qstate.answers,qid) ? (qstate.answers[qid]===D.quiz.find(x=>x.id===qid).answer ? 'correct' : 'incorrect') : i===qstate.index ? 'current' : ''}"></span>`).join('')}</div><section class="question-card"><p class="question-category">${escape(q.category)}</p><h2 id="quiz-question" lang="en">${escape(q.question)}</h2><p class="question-hint">${escape(q.hint)}</p><fieldset class="quiz-options" aria-labelledby="quiz-question" ${checked?'disabled':''}>${q.options.map((option,i)=>`<label class="quiz-option ${checked&&i===q.answer?'correct-answer':''} ${checked&&i===selected&&!right?'wrong-answer':''}"><input type="radio" name="quiz-answer" value="${i}" ${selected===i?'checked':''}><span class="option-letter">${'ABCD'[i]}</span><span lang="en">${escape(option)}</span></label>`).join('')}</fieldset>${checked?`<div class="quiz-feedback ${right?'':'is-wrong'}" role="status"><strong>${right?'✓ Correct.':'Take another look. The correct answer is '+ 'ABCD'[q.answer]+'.'}</strong><p>${escape(q.explanation)}</p>${evidence(q.evidence)}</div>`:''}<div class="quiz-controls"><p>${checked?'Use “View passage” to check the evidence. Your quiz is saved.':'Choose an answer, then check it for an English explanation.'}</p><button class="primary-button" data-quiz-action="${checked?'next':'check'}" ${!checked&&selected===null?'disabled':''}>${checked?(qstate.index===qstate.queue.length-1?'See your results →':'Next question →'):'Check answer →'}</button></div></section><button class="text-button" data-quiz-action="restart" style="margin-top:20px">Restart from question 1</button></div>`;
-  }
+  function renderQuiz() { practice.render(); }
   function wordFromKey(key) {
     const divider = key.indexOf('|'), id = Number(key.slice(0,divider)), term = key.slice(divider+1);
     const paragraph = D.paragraphs.find(p=>p.id===id);
@@ -160,11 +161,13 @@
     $$('.main-tabs [data-view]').forEach(b=>{const active=b.dataset.view===state.view;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
     if(state.view==='read')renderReader();else if(state.view==='review')renderReview();else if(state.view==='quiz')renderQuiz();else renderVocab();
     renderSidebar();syncSettings();
-    document.title = `${{read:'Read',review:'Characters & clues',quiz:'Practice quiz',vocab:'Vocabulary'}[state.view]} · Gatsby, clearer.`;
+    document.title = `${{read:'Read',review:'Characters & clues',quiz:'Practice library',vocab:'Vocabulary'}[state.view]} · Gatsby, clearer.`;
   }
+  const practice = window.GatsbyPracticeUI.create({data:D.practice,legacy:saved?.quiz,escape,evidence,toast,onChange:renderSidebar});
   function closeMenu() { $('.sidebar').classList.remove('open');$('#menu-button').setAttribute('aria-expanded','false'); }
   function go(view, section = state.section, paragraph = null, overview = false) {
     state.view=view;state.section=section;
+    if(view==='quiz')practice.showHub();
     if(paragraph)state.lastParagraph=paragraph;
     clearTimeout(saveTimer);save();
     history.replaceState(null,'',view==='read'?`#read/${section+1}${paragraph?'/'+paragraph:''}`:`#${view}`);
@@ -205,11 +208,14 @@
   function applyHash(){
     const hash=location.hash.slice(1);const match=hash.match(/^read(?:\/(\d+))?(?:\/(\d+))?$/);
     if(match){const section=Number(match[1]||1)-1;if(section>=0&&section<D.sections.length)state.section=section;state.view='read';const id=Number(match[2]);if(D.paragraphs.some(p=>p.id===id)){state.section=C.locateSection(id,D.sections);return id;}}
-    else if(['review','quiz','vocab'].includes(hash))state.view=hash;
+    else if(hash.startsWith('quiz/')){state.view='quiz';practice.openLink(hash.slice(5));}
+    else if(['review','quiz','vocab'].includes(hash)){state.view=hash;if(hash==='quiz')practice.showHub();}
     return null;
   }
   document.addEventListener('click',event=>{
     const el=event.target.closest('button,a');if(!el)return;
+    if(practice.onClick(el)){closeMenu();return;}
+    if(el.matches('[data-source-chapter]')){practice.openEvidence(Number(el.dataset.sourceChapter),Number(el.dataset.sourceParagraph));return;}
     if(el.matches('[data-vocab-tab]')){vocabTab=el.dataset.vocabTab;renderVocab();return;}
     if(el.matches('[data-glossary]')){vocabTab='all';go('vocab');return;}
     if(el.matches('[data-open-bookmarks]')){openBookmarks();return;}
@@ -224,14 +230,6 @@
     if(el.matches('[data-remove-word]')){state.words=state.words.filter(key=>key!==el.dataset.removeWord);renderVocab();renderSidebar();save();toast('Word removed from your vocabulary');return;}
     if(el.matches('[data-reveal-word]')){revealed.add(el.dataset.revealWord);renderVocab();return;}
     if(el.matches('.close-dialog')){el.closest('dialog').close();return;}
-    if(el.matches('[data-quiz-action]')){
-      const action=el.dataset.quizAction,q=state.quiz;
-      if(action==='check'&&draft!==null){q.answers[q.queue[q.index]]=draft;draft=null;}
-      else if(action==='next'){q.index++;draft=null;}
-      else if(action==='restart'){state.quiz={queue:D.quiz.map(q=>q.id),answers:{},index:0};draft=null;}
-      else if(action==='retry'){state.quiz={queue:C.score(D.quiz,q.answers,q.queue).wrong,answers:{},index:0};draft=null;}
-      save();renderQuiz();if(action!=='check'){$('#quiz-view').scrollIntoView({block:'start'});$('#main').focus({preventScroll:true});}return;
-    }
     if(el.id==='hide-meanings'){vocabHidden=!vocabHidden;revealed.clear();renderVocab();return;}
     if(el.id==='source-button'||el.id==='about-footer'){event.preventDefault();$('#about-dialog').showModal();return;}
     if(el.closest('.brand')){event.preventDefault();go('read',0,null,true);}
@@ -249,11 +247,11 @@
   $('#view-saved-words').addEventListener('click',()=>{$('#word-dialog').close();vocabTab='saved';go('vocab');});
   $('#save-word').addEventListener('click',()=>{if(!currentWord)return;const has=state.words.includes(currentWord.key);state.words=has?state.words.filter(k=>k!==currentWord.key):[...state.words,currentWord.key];syncWordButton();renderSidebar();if(state.view==='vocab')renderVocab();save();toast(has?'Word removed from your vocabulary':'Word saved to your vocabulary');});
   document.addEventListener('input',e=>{if(e.target.id==='glossary-search'){glossaryQuery=e.target.value;renderGlossaryResults();}});
-  document.addEventListener('change',e=>{if(e.target.matches('input[name=quiz-answer]')){draft=Number(e.target.value);const button=$('[data-quiz-action=check]');if(button)button.disabled=false;}});
+  document.addEventListener('change',e=>{if(e.target.matches('input[name=practice-answer]'))practice.selectAnswer(Number(e.target.value));});
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.target.matches('input,textarea,[contenteditable]')&&!$('dialog[open]')){e.preventDefault();openSearch();}if(e.key==='Escape')closeMenu();});
   $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}));
   window.addEventListener('hashchange',()=>{const id=applyHash();renderView();if(id)requestAnimationFrame(()=>focusParagraph(id));});
-  window.addEventListener('pagehide',()=>{clearTimeout(saveTimer);save();});
+  window.addEventListener('pagehide',()=>{clearTimeout(saveTimer);save();practice.save();});
   const initialId=applyHash();renderView();
   if(initialId)requestAnimationFrame(()=>focusParagraph(initialId));
   else if(!location.hash&&state.view==='read'&&state.lastParagraph&&C.locateSection(state.lastParagraph,D.sections)===state.section&&state.lastParagraph>D.sections[state.section].start)requestAnimationFrame(()=>focusParagraph(state.lastParagraph));

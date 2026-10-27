@@ -129,3 +129,63 @@ main{padding:0 32px 25px}
 @media(max-width:600px){.topbar{padding:0 15px;height:119px;gap:0}.main-tabs{gap:8px;justify-content:space-between;height:65px}.main-tabs>button{font-size:11px;line-height:1.4;white-space:normal;padding:7px 2px;max-width:110px;flex:1}.main-tabs small{font-size:9px;line-height:1.4;margin-top:3px}.main-tabs .count-badge{display:none}.header-actions{gap:6px}.header-actions .utility-button{min-height:34px;padding:6px 8px;font-size:11px}.header-actions svg{width:14px;height:14px}.mobile-menu{font-size:11px;min-height:34px;height:34px;padding:6px 8px}.sidebar{top:119px}main{padding:0 16px 20px}.book-hero{padding:28px 0 24px;position:relative;gap:0}.hero-copy{max-width:100%}.hero-copy .eyebrow{font-size:8px;letter-spacing:1.1px}.book-hero h1{font-size:48px;margin:12px 0 9px;letter-spacing:-1.5px;max-width:100%}.hero-subtitle{font-size:14px;max-width:270px;line-height:1.6}.hero-description{font-size:12px;max-width:300px;padding-right:20px;line-height:1.8}.hero-actions{gap:8px;margin-top:17px}.hero-actions .primary-button,.hero-actions .secondary-button{font-size:12px;padding:10px 13px}.hero-meta{font-size:9px;gap:7px;max-width:330px;line-height:1.9;margin-top:14px}.bay-art{position:absolute;right:0;top:101px;width:48px;height:80px;opacity:.65;margin:0}.art-stars{top:12px;left:10px;font-size:7px;letter-spacing:8px}.art-horizon{top:51px}.art-light{top:35px;right:13px;width:3px;height:3px}.art-beam{top:51px;right:-5px}.w1{top:59px}.w2{top:67px;left:5px}.w3{top:75px}.tools-heading{display:block;margin-bottom:12px}.tools-heading h2{font-size:16px}.tools-heading>span{display:block;margin-top:2px;font-size:11px}.feature-grid{gap:9px}.feature-card{display:flex;padding:14px 12px;gap:6px}.feature-icon{display:none}.feature-card strong{font-size:13px;line-height:1.5}.feature-card>span:not(.feature-icon){font-size:11px;line-height:1.7}.feature-card>span.feature-cta{font-size:10px;padding-top:6px}.study-tools{margin-bottom:19px}.reading-tip{flex-wrap:wrap;padding:13px;gap:9px;margin-bottom:19px}.reading-tip p{font-size:11px;flex:1}.reading-tip p span{font-size:11px;line-height:1.8}.tip-icon{align-self:flex-start}.tip-example{margin-left:29px;font-size:11px;min-height:34px}.reader-toolbar{padding:14px 12px;gap:14px}.reading-control{width:100%}.mode-switch{width:100%;justify-content:space-between}.mode-switch button{font-size:11px;padding:7px;flex:1;min-height:38px}.reader-options{gap:7px;width:100%;margin:0}.reader-options .setting-button{font-size:11px;min-height:36px;padding:6px 8px;flex:1}.reader-options .setting-button:last-child{flex-basis:100%}#font-button{font-size:11px}#font-button span{display:inline;font-size:11px}.section-heading{padding:23px 18px}.section-heading .eyebrow{font-size:9px}.section-heading h2{font-size:22px}.section-heading p:last-child{font-size:12px;max-width:265px}.section-folio{font-size:34px;margin-left:8px}.passage{padding:14px 18px 21px}.passage-heading{min-height:30px;margin-bottom:11px}.passage-original .passage-heading{justify-content:flex-start;gap:10px}.passage-original .original-bookmark{margin-left:auto}.passage-modern .passage-heading{flex-wrap:wrap;gap:5px}.passage-modern .passage-heading:before{font-size:9px;letter-spacing:.7px}.bookmark-button{font-size:10px;padding:5px 7px;min-height:30px}.bookmark-button svg{width:12px;height:12px}.para-ref{font-size:10px}.mobile-column-label{font-size:9px}.reading-note{font-size:12px}.note-kind{font-size:10px}.section-end{padding:20px 16px}.section-end p{font-size:12px}.section-end>div{gap:8px;flex-wrap:wrap}.section-end>div>button{font-size:11px;padding:10px 12px}.view-intro .view-subtitle{font-size:13px}.intro-banner{font-size:12px}.intro-banner .tiny-pill{white-space:normal;line-height:1.5;min-width:75px}.study-card p,.clue-card p,.short-answer p,.quiz-feedback p,.about-dialog>p{font-size:13px}.study-card .character-role{font-size:12px}.clue-card h3{font-size:14px}.question-hint{font-size:12px}.question-category{font-size:10px}.quiz-controls{flex-wrap:wrap;gap:12px}.quiz-controls p{font-size:12px;max-width:100%}.quiz-controls .primary-button{width:100%}.quiz-meta{font-size:11px}.result-actions{gap:10px}.result-actions .primary-button,.result-actions .secondary-button{font-size:12px}.glossary-grid{grid-template-columns:1fr}.glossary-word{padding:18px}.vocab-tabs{gap:8px}.vocab-tabs .secondary-button{font-size:12px;flex:1;padding:10px}.vocab-toolbar{align-items:flex-start;gap:12px}.vocab-card p{font-size:13px}.empty-state p{font-size:13px}.short-answer summary{font-size:13px}.search-field input{font-size:13px}.search-status{font-size:12px}.page-footer,.page-footer .text-button{font-size:10px}.toast{white-space:normal;width:max-content;text-align:center;font-size:12px}html{scroll-padding-top:133px}.paragraph-pair{scroll-margin-top:133px}}
 @media(max-width:370px){.book-hero h1{font-size:43px}.bay-art{display:none}.hero-description{padding-right:0}.main-tabs{gap:4px}.main-tabs>button{font-size:10px}.main-tabs small{font-size:8px}.header-actions .utility-button{padding:6px;font-size:10px}.header-actions svg{display:none}.feature-card{padding:12px 10px}}
 @media print{.study-tools,.hero-actions,.tip-example,.feature-grid{display:none!important}.word-button{background:none}}
+
+/* Practice library: chapters, whole-book review, skills, and personal mistakes. */
+.practice-intro{padding-bottom:23px}
+.practice-stats{display:flex;flex-wrap:wrap;gap:12px 25px;margin-top:22px;color:var(--muted);font-size:12px}
+.practice-stats strong{color:var(--green);font-size:19px;margin-right:3px;font-weight:550}
+.practice-featured{display:flex;align-items:center;justify-content:space-between;gap:28px;background:var(--green-soft);border:1px solid var(--line);border-radius:8px;padding:26px;margin-bottom:18px}
+.practice-featured h2{font:33px/1.2 var(--serif);margin:8px 0 10px}
+.practice-featured p:not(.eyebrow){font-size:13px;color:var(--muted);max-width:580px;line-height:1.8}
+.practice-featured>.primary-button{flex-shrink:0;display:flex;flex-direction:column;gap:3px;min-width:165px;padding:14px 18px}
+.practice-featured>.primary-button span{font-size:11px;font-weight:400;opacity:.85}
+.practice-resume{display:flex;justify-content:space-between;align-items:center;gap:15px;border:1px solid var(--line);background:var(--panel);padding:16px 20px;border-radius:6px;margin-bottom:22px}
+.practice-resume>div{display:grid;gap:3px}
+.practice-resume strong{font-size:13px;color:var(--green)}
+.practice-resume span{font-size:12px;color:var(--muted)}
+.practice-filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0;border-bottom:1px solid var(--line);padding-bottom:17px}
+.practice-filters button{padding:9px 14px;border:1px solid var(--line);background:var(--panel);border-radius:5px;font-size:12px;min-height:39px;color:var(--muted)}
+.practice-filters button[aria-pressed=true]{background:var(--green);color:var(--paper);border-color:var(--green)}
+.practice-filters button:hover{border-color:var(--green)}
+.practice-group-heading{margin-bottom:18px}
+.practice-group-heading h2{font-size:20px;font-weight:550;margin-bottom:6px}
+.practice-group-heading p{color:var(--muted);font-size:13px;line-height:1.8}
+.practice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.practice-set{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:7px;background:var(--panel);padding:23px;transition:border-color .15s}
+.practice-set:hover{border-color:var(--green)}
+.practice-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px;gap:12px}
+.practice-number{font:29px/1 var(--serif);color:var(--green)}
+.practice-set h3{font-size:20px;font-weight:550;line-height:1.4}
+.practice-set .practice-subtitle{font-size:13px;color:var(--green);margin:5px 0 10px;font-weight:500}
+.practice-set .practice-description{font-size:12px;color:var(--muted);line-height:1.8;margin:0 0 20px}
+.practice-card-bottom{margin-top:auto}
+.practice-card-bottom .practice-progress-copy{font-size:11px;color:var(--muted)}
+.practice-card-bottom progress{height:4px;margin:9px 0 16px}
+.practice-card-bottom>button{width:100%;font-size:12px}
+.practice-scope{font-size:11px;color:var(--muted);padding:22px 0;line-height:1.9}
+.practice-session-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:25px 0 28px;flex-wrap:wrap}
+.practice-session-heading>span{font-size:13px;color:var(--muted)}
+.practice-session-heading>.text-button{font-size:12px;text-decoration:underline}
+.practice-question-label{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 22px}
+.practice-question-label>span{padding:5px 9px;border:1px solid var(--line);color:var(--green);background:var(--green-soft);border-radius:4px;font-size:11px}
+.practice-session-progress{height:5px;margin-bottom:24px}
+.practice-question-title{font:26px/1.5 Georgia,serif;letter-spacing:0;margin:0 0 13px}
+.practice-result-title{font:30px/1.3 var(--serif);letter-spacing:0;margin:0 0 15px}
+.practice-evidence{display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center;margin-top:15px}
+.practice-evidence>span{width:100%;font-size:11px;color:var(--muted)}
+.practice-evidence>.evidence-link{margin-top:0}
+.source-evidence-dialog{max-width:750px}
+.source-evidence-dialog h2{font-size:20px;margin-bottom:20px}
+#evidence-passage{font:18px/1.95 Georgia,serif;white-space:pre-line;margin-bottom:20px}
+.source-evidence-dialog>.muted{font-size:11px;margin-bottom:17px}
+.source-evidence-dialog>.secondary-button{font-size:12px}
+@media(max-width:1250px){.practice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.practice-featured{padding:23px;gap:20px}.practice-featured h2{font-size:30px}.practice-set{padding:21px}}
+@media(max-width:600px){.practice-intro h1{font-size:43px}.practice-intro{padding-top:28px}.practice-stats{gap:10px 18px;margin-top:18px;font-size:11px}.practice-stats strong{font-size:18px}.practice-featured{display:block;padding:21px}.practice-featured h2{font-size:30px}.practice-featured p:not(.eyebrow){font-size:12px}.practice-featured>.primary-button{margin-top:18px;flex-direction:row;justify-content:space-between;width:100%;gap:10px;padding:12px;font-size:12px;min-width:0}.practice-featured>.primary-button span{font-size:11px}.practice-resume{flex-wrap:wrap;padding:16px}.practice-resume>.secondary-button{width:100%;font-size:12px}.practice-filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:23px 0}.practice-filters button{font-size:12px;padding:10px 8px}.practice-grid{grid-template-columns:1fr;gap:13px}.practice-group-heading h2{font-size:20px}.practice-group-heading p{font-size:12px}.practice-set{padding:21px}.practice-card-top{margin-bottom:13px}.practice-set h3{font-size:21px}.practice-set .practice-description{font-size:13px}.practice-set .practice-subtitle{font-size:14px}.practice-card-bottom .practice-progress-copy{font-size:12px}.practice-card-bottom>button{font-size:13px}.practice-session-heading{gap:12px;padding:20px 0}.practice-session-heading>span{font-size:12px;order:3;width:100%}.practice-session-heading>.secondary-button{font-size:12px;padding:9px 11px}.practice-session-heading>.text-button{font-size:11px}.practice-question-label{margin:4px 0 18px;gap:6px}.practice-question-label>span{font-size:10px}.practice-question-title{font-size:22px;line-height:1.5}.practice-result-title{font-size:27px}.practice-scope{font-size:11px}#evidence-passage{font-size:17px}.source-evidence-dialog>.secondary-button{font-size:11px}.source-evidence-dialog h2{font-size:18px}}
+#evidence-passage{white-space:normal}
+#evidence-passage>p{font:17px/1.9 Georgia,serif;margin:0;padding:15px 17px;border-left:2px solid var(--line)}
+#evidence-passage .source-context{color:var(--muted);font-size:15px}
+#evidence-passage .source-selected{border-color:var(--green);background:var(--green-soft);color:var(--ink)}
+#evidence-passage small{display:block;font:10px/1.8 var(--body);letter-spacing:.6px;color:var(--green);margin-bottom:7px}
+@media(max-width:600px){#evidence-passage>p{padding:12px;font-size:16px}#evidence-passage .source-context{font-size:14px}}
+.practice-intro+.practice-filters{margin-top:0}
+@media(max-width:600px){.practice-intro{padding-top:24px;padding-bottom:20px}.practice-intro h1{font-size:38px}.practice-stats{gap:7px 18px;margin-top:15px;font-size:11px}.practice-stats strong{font-size:17px}.practice-featured{padding:18px}.practice-featured h2{font-size:27px}.practice-featured>.primary-button{margin-top:14px}.practice-intro+.practice-filters{margin-top:0;margin-bottom:18px}}
