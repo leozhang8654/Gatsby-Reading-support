@@ -1,10 +1,50 @@
 [
-  {"title":"认识叙述者 Nick","description":"父亲的忠告，一次搬家，一个新开始。","start":1,"end":12},
-  {"title":"海湾两岸","description":"West Egg 与 East Egg；Nick 到 Tom 家做客。","start":13,"end":25},
-  {"title":"走进 Buchanan 家","description":"风吹过客厅，Daisy 和 Miss Baker 出场。","start":26,"end":50},
-  {"title":"晚餐前后","description":"Gatsby 的名字被提起，轻松谈话里浮出不快。","start":51,"end":73},
-  {"title":"打断晚餐的电话","description":"从 Tom 的言论，到餐桌上无法忽视的电话。","start":74,"end":108},
-  {"title":"门廊上的谈话","description":"Daisy 讲起女儿；Nick 开始怀疑她的真诚。","start":109,"end":120},
-  {"title":"临别时的闲谈","description":"Jordan 的身份、婚约传闻，以及离开时的感受。","start":121,"end":150},
-  {"title":"水边的一点绿光","description":"回到 West Egg，Nick 在夜色中望向邻居。","start":151,"end":152}
+  {
+    "title": "Meet Nick, our narrator",
+    "description": "A father's advice, a move East, and a new beginning.",
+    "start": 1,
+    "end": 12
+  },
+  {
+    "title": "Across the bay",
+    "description": "West Egg and East Egg; Nick visits Tom and Daisy.",
+    "start": 13,
+    "end": 25
+  },
+  {
+    "title": "Inside the Buchanan home",
+    "description": "A breeze through the room; Daisy and Miss Baker appear.",
+    "start": 26,
+    "end": 50
+  },
+  {
+    "title": "Before dinner",
+    "description": "A familiar name surfaces, and easy conversation turns uneasy.",
+    "start": 51,
+    "end": 73
+  },
+  {
+    "title": "The interrupted dinner",
+    "description": "Tom shares his views, and a telephone disrupts the table.",
+    "start": 74,
+    "end": 108
+  },
+  {
+    "title": "A conversation on the porch",
+    "description": "Daisy talks about her daughter; Nick questions her sincerity.",
+    "start": 109,
+    "end": 120
+  },
+  {
+    "title": "Before saying goodnight",
+    "description": "Jordan, an engagement rumor, and Nick’s thoughts as he leaves.",
+    "start": 121,
+    "end": 150
+  },
+  {
+    "title": "A green light across the water",
+    "description": "Back in West Egg, Nick notices his neighbor in the darkness.",
+    "start": 151,
+    "end": 152
+  }
 ]

@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f3ec">
-  <meta name="description" content="《了不起的盖茨比》第一章：完整原文、逐段现代英语对照、中文注释与有原文依据的 reading quiz。">
-  <title>Gatsby, clearer. · 第一章对照阅读</title>
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Read The Great Gatsby, Chapter I, with the complete original text, plain-English paragraphs, English notes, vocabulary, bookmarks, and an 18-question practice quiz.">
+  <title>Gatsby, clearer. · Chapter I reading companion</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <script src="./content.js" defer></script>
@@ -13,57 +13,69 @@
   <script src="./app.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文</a>
-  <aside class="sidebar" aria-label="阅读目录">
-    <a class="brand" href="#read" aria-label="Gatsby, clearer. 首页"><span class="brand-mark">g<span>·</span></span><span>Gatsby, clearer.<small>A LITTLE HELP BETWEEN THE LINES</small></span></a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar" aria-label="Chapter navigation">
+    <a class="brand" href="#read" aria-label="Gatsby, clearer. home"><span class="brand-mark">g<span>·</span></span><span>Gatsby, clearer.<small>A LITTLE HELP BETWEEN THE LINES</small></span></a>
     <div class="book-label"><span class="eyebrow">YOUR READING COMPANION</span><h2>The Great Gatsby</h2><p>F. Scott Fitzgerald · 1925</p></div>
-    <div class="chapter-label"><span>CHAPTER 01</span><span class="tiny-pill">完整第一章</span></div>
-    <nav id="scene-nav" class="scene-nav" aria-label="第一章场景"></nav>
+    <div class="chapter-label"><span>CHAPTER 01</span><span class="tiny-pill">8 scenes</span></div>
+    <nav id="scene-nav" class="scene-nav" aria-label="Chapter I scenes"></nav>
     <div class="sidebar-bottom">
-      <button class="bookmark-link" id="bookmarks-button"><span aria-hidden="true">♧</span> 我的书签 <span id="bookmark-count">0</span></button>
-      <div class="progress-label"><span>本章阅读进度</span><strong id="progress-label">0%</strong></div>
-      <progress id="reading-progress" max="152" value="0" aria-label="已读段落"></progress>
-      <p id="progress-detail">每读完一节，点一下「标记读完」。</p>
-      <a class="source-link" href="#about" id="source-button">版本与原文来源 <span aria-hidden="true">↗</span></a>
+      <button class="bookmark-link" id="bookmarks-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg> My bookmarks <span id="bookmark-count">0</span></button>
+      <div class="progress-label"><span>Chapter progress</span><strong id="progress-label">0%</strong></div>
+      <progress id="reading-progress" max="152" value="0" aria-label="Paragraphs marked as read"></progress>
+      <p id="progress-detail">Finish a scene, then select “Mark read & continue.”</p>
+      <a class="source-link" href="#about" id="source-button">About this edition <span aria-hidden="true">↗</span></a>
     </div>
   </aside>
   <div class="workspace">
     <header class="topbar">
-      <button class="icon-button mobile-menu" id="menu-button" aria-label="展开阅读目录" aria-expanded="false">☰</button>
-      <nav class="main-tabs" aria-label="学习模式">
-        <button data-view="read" class="active" aria-current="page">对照阅读</button>
-        <button data-view="review">人物与线索</button>
-        <button data-view="quiz">自测练习 <span class="tab-dot"></span></button>
-        <button data-view="vocab">生词本 <span id="vocab-count" class="count-badge">0</span></button>
+      <button class="utility-button mobile-menu" id="menu-button" aria-label="Open chapter contents" aria-expanded="false" aria-controls="scene-nav"><span aria-hidden="true">☰</span> Contents</button>
+      <nav class="main-tabs" aria-label="Study tools">
+        <button data-view="read" class="active" aria-current="page">Read <small>Original + plain English</small></button>
+        <button data-view="review">Characters & clues <small>People, themes & evidence</small></button>
+        <button data-view="quiz">Practice quiz <span class="count-badge">18</span><small>Check your understanding</small></button>
+        <button data-view="vocab">Vocabulary <span id="vocab-count" class="count-badge">0</span><small>Explore & save words</small></button>
       </nav>
-      <div class="header-actions"><button class="icon-button" id="search-button" aria-label="搜索第一章" title="搜索第一章（/）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></button><button class="icon-button" id="theme-button" aria-label="切换深色模式" title="切换深色模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14A8 8 0 0 1 10 5a8 8 0 1 0 9 9Z"/></svg></button></div>
+      <div class="header-actions">
+        <button class="utility-button" id="search-button" title="Search the full chapter (/)" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="utility-button" id="theme-button" title="Switch color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14A8 8 0 0 1 10 5a8 8 0 1 0 9 9Z"/></svg><span id="theme-label">Dark mode</span></button>
+      </div>
     </header>
     <main id="main" tabindex="-1">
       <div id="read-view" class="view">
         <section class="book-hero" aria-labelledby="book-title">
-          <div class="hero-copy"><p class="eyebrow"><span class="green-dot"></span> READ THE CLASSIC. FIND YOUR WAY IN.</p><h1 id="book-title">The Great <em>Gatsby</em><span class="title-period">.</span></h1><p class="hero-subtitle">读懂《了不起的盖茨比》，从第一章开始。</p><div class="hero-meta"><span>原文 × 简单英语</span><i></i><span>中文随读注释</span><i></i><span>只讲第一章</span></div></div>
+          <div class="hero-copy"><p class="eyebrow"><span class="green-dot"></span> CHAPTER I · YOUR GUIDE BETWEEN THE LINES</p><h1 id="book-title">The Great <em>Gatsby</em><span class="title-period">.</span></h1><p class="hero-subtitle">The original story. A little easier to understand.</p><p class="hero-description">Read every paragraph alongside plain English. Explore the characters, collect new words, and put your understanding to the test.</p><div class="hero-actions"><button class="primary-button" id="resume-reading">Start reading <span aria-hidden="true">→</span></button><button class="secondary-button" data-go="quiz">Take the quiz <span aria-hidden="true">↗</span></button></div><div class="hero-meta"><span>152 paired paragraphs</span><i></i><span>English notes & definitions</span><i></i><span>No account needed</span></div></div>
           <div class="bay-art" aria-hidden="true"><div class="art-stars">·<span>✦</span>·</div><div class="art-light"></div><div class="art-beam"></div><div class="art-horizon"></div><div class="art-wave w1"></div><div class="art-wave w2"></div><div class="art-wave w3"></div><small>A LIGHT ACROSS THE BAY</small></div>
         </section>
-        <div class="reading-tip"><span class="tip-icon" aria-hidden="true">↔</span><p>先读左边，卡住了就看右边。<span>点划线词看词义，点段落右上角保存书签。</span></p><span class="tiny-pill">逐段对应</span></div>
-        <section class="reader" aria-label="原文与现代英语对照">
-          <div class="reader-toolbar"><div class="mode-switch" role="group" aria-label="对照显示方式"><button data-mode="parallel" class="active" aria-pressed="true">双栏对照</button><button data-mode="original" aria-pressed="false">只看原文</button><button data-mode="modern" aria-pressed="false">只看简化</button></div><div class="reader-options"><button id="notes-toggle" class="text-button" aria-pressed="true"><span class="toggle-track"><span></span></span>中文注释</button><button id="font-button" class="text-button" aria-label="调整字号，目前标准">Aa <span>字号</span></button></div></div>
+        <section class="study-tools" aria-labelledby="tools-title">
+          <div class="tools-heading"><h2 id="tools-title">Make more of every page.</h2><span>Everything you need for Chapter I</span></div>
+          <div class="feature-grid">
+            <button class="feature-card" data-go="review"><span class="feature-icon" aria-hidden="true">01</span><strong>Characters & clues <span aria-hidden="true">↗</span></strong><span>Meet 5 characters, follow 5 key clues, and try 3 short answers.</span><span class="feature-cta">Explore the study guide →</span></button>
+            <button class="feature-card" data-go="quiz"><span class="feature-icon" aria-hidden="true">02</span><strong>18-question quiz <span aria-hidden="true">↗</span></strong><span>Get an explanation and source evidence after every answer.</span><span class="feature-cta">Test your understanding →</span></button>
+            <button class="feature-card" data-glossary><span class="feature-icon" aria-hidden="true">03</span><strong>Vocabulary builder <span aria-hidden="true">↗</span></strong><span>Browse 284 definitions, save words, and hide meanings to practice.</span><span class="feature-cta">Explore the word list →</span></button>
+            <button class="feature-card" data-open-bookmarks><span class="feature-icon" aria-hidden="true">04</span><strong>Bookmarks & progress <span aria-hidden="true">↗</span></strong><span>Save any paragraph. Your place and reading progress stay here.</span><span class="feature-cta">Open your bookmarks →</span></button>
+          </div>
+        </section>
+        <div class="reading-tip"><span class="tip-icon" aria-hidden="true">↔</span><p><strong>Read the original. Compare when you need a hand.</strong><span>Tap a highlighted word for its English meaning. Use “Save paragraph” to bookmark a passage.</span></p><button class="tip-example" data-word="vulnerable" data-paragraph="1">Try “vulnerable” ↗</button></div>
+        <section class="reader" aria-label="Original text and plain-English reading">
+          <div class="reader-toolbar"><div class="reading-control"><span class="control-label">READING LAYOUT</span><div class="mode-switch" role="group" aria-label="Reading layout"><button data-mode="parallel" class="active" aria-pressed="true">Side by side</button><button data-mode="original" aria-pressed="false">Original only</button><button data-mode="modern" aria-pressed="false">Plain English only</button></div></div><div class="reader-options"><button id="notes-toggle" class="setting-button" aria-pressed="true"><span class="toggle-track"><span></span></span><span id="notes-label">Notes on</span></button><button id="font-button" class="setting-button" aria-label="Change text size, currently standard"><span aria-hidden="true">Aa</span><span id="font-label">Text size: standard</span></button><button class="setting-button" data-open-bookmarks>My bookmarks <span id="reader-bookmark-count">0</span></button></div></div>
           <div class="section-heading"><div><p class="eyebrow" id="section-eyebrow"></p><h2 id="section-title"></h2><p id="section-description"></p></div><span class="section-folio" id="section-folio"></span></div>
-          <div class="column-headings"><span><span class="column-dot"></span> ORIGINAL <small>Fitzgerald 原文</small></span><span><span class="column-dot modern-dot"></span> IN PLAIN ENGLISH <small>简单现代英语</small></span></div>
+          <div class="column-headings"><span><span class="column-dot"></span> ORIGINAL TEXT <small>Fitzgerald, 1925</small></span><span><span class="column-dot modern-dot"></span> IN PLAIN ENGLISH <small>Paragraph by paragraph</small></span></div>
           <div id="paragraphs" class="paragraphs"></div>
-          <div class="section-end"><p id="section-end-copy"></p><div><button id="prev-section" class="secondary-button">← 上一节</button><button id="complete-section" class="primary-button">标记读完，继续 →</button></div></div>
+          <div class="section-end"><p id="section-end-copy"></p><div><button id="prev-section" class="secondary-button">← Previous scene</button><button id="complete-section" class="primary-button">Mark read & continue →</button></div></div>
         </section>
       </div>
       <div id="review-view" class="view" hidden></div>
       <div id="quiz-view" class="view" hidden></div>
       <div id="vocab-view" class="view" hidden></div>
-      <footer class="page-footer"><span>Gatsby, clearer. <span class="footer-dot">·</span> One chapter, a little clearer.</span><button class="text-button" id="about-footer">来源与改写说明 ↗</button></footer>
+      <footer class="page-footer"><span>Gatsby, clearer. <span class="footer-dot">·</span> One chapter, a little clearer.</span><button class="text-button" id="about-footer">Sources & adaptation notes ↗</button></footer>
     </main>
   </div>
-  <dialog id="search-dialog" class="search-dialog"><div class="dialog-title"><h2>在第一章里找一找</h2><button class="icon-button close-dialog" aria-label="关闭搜索">×</button></div><label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search-input" type="search" placeholder="搜索原文、简化英语或中文注释…" autocomplete="off"></label><div id="search-results" aria-live="polite"></div></dialog>
-  <dialog id="word-dialog" class="word-dialog"><div class="dialog-title"><span class="eyebrow">A WORD, MADE CLEARER</span><button class="icon-button close-dialog" aria-label="关闭词义">×</button></div><h2 id="word-term" lang="en"></h2><p id="word-meaning"></p><p class="muted" id="word-context"></p><button class="primary-button" id="save-word">＋ 收进生词本</button></dialog>
-  <dialog id="about-dialog" class="about-dialog"><div class="dialog-title"><span class="eyebrow">ABOUT THIS EDITION</span><button class="icon-button close-dialog" aria-label="关闭说明">×</button></div><h2>原文不跳段，理解慢慢来。</h2><p>本网站收录 F. Scott Fitzgerald 的 <em>The Great Gatsby</em>（1925）第一章，按原文顺序完整保留 152 个段落。编号是本站的定位工具，不是纸质书的页码。</p><p>原文来源：<a href="https://www.gutenberg.org/ebooks/64317" target="_blank" rel="noopener noreferrer">Project Gutenberg，eBook #64317 ↗</a>。这一版本的原作在美国属于公有领域；不同课堂版本可能有拼写、标点和分段差异。<a href="./source-license.txt" target="_blank" rel="noopener noreferrer">来源许可文本 ↗</a></p><p>右栏由 AI 辅助逐段改写为较简单的现代英语，保留情节、人物态度和原文的不确定性。它是阅读辅助，并非原著引用，也不是逐句直译。中文注释将字面解释与阅读解读区分开来。</p><p>人物卡、注释与练习只使用第一章信息。练习题是自编复习题，不代表老师的实际 quiz；文学解读题提供有文本依据的一种读法。</p><p>进度、书签和生词保存在当前浏览器。无需登录，不上传学习记录；换浏览器不会自动同步。</p><a class="secondary-button" id="repo-link" href="https://github.com/leozhang8654/gatsby-chapter-one" target="_blank" rel="noopener noreferrer">在 GitHub 查看源码 ↗</a></dialog>
-  <dialog id="bookmarks-dialog"><div class="dialog-title"><h2>留个书签，下次再读</h2><button class="icon-button close-dialog" aria-label="关闭书签">×</button></div><div id="bookmark-list"></div></dialog>
+  <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title"><div class="dialog-title"><h2 id="search-title">Find a passage in Chapter I</h2><button class="icon-button close-dialog" aria-label="Close search">×</button></div><label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search-input" aria-label="Search chapter text, notes and definitions" type="search" placeholder="Search original text, plain English, or notes…" autocomplete="off"></label><div id="search-results" aria-live="polite"></div></dialog>
+  <dialog id="word-dialog" class="word-dialog" aria-labelledby="word-term"><div class="dialog-title"><span class="eyebrow">A WORD, MADE CLEARER</span><button class="icon-button close-dialog" aria-label="Close definition">×</button></div><h2 id="word-term"></h2><p id="word-meaning"></p><p class="muted" id="word-context"></p><button class="primary-button" id="save-word">＋ Save to my vocabulary</button><button class="secondary-button" id="view-saved-words">Open my vocabulary →</button></dialog>
+  <dialog id="about-dialog" class="about-dialog" aria-labelledby="about-title"><div class="dialog-title"><span class="eyebrow">ABOUT THIS EDITION</span><button class="icon-button close-dialog" aria-label="Close edition notes">×</button></div><h2 id="about-title">Every paragraph. A clearer way in.</h2><p>This site includes all 152 paragraphs of Chapter I of F. Scott Fitzgerald’s <em>The Great Gatsby</em> (1925), in their original order. Paragraph numbers help you find passages; they are not printed page numbers.</p><p>Original text: <a href="https://www.gutenberg.org/ebooks/64317" target="_blank" rel="noopener noreferrer">Project Gutenberg, eBook #64317 ↗</a>. The original novel is in the public domain in the USA. Classroom editions may differ in spelling, punctuation, and paragraph breaks. <a href="./source-license.txt" target="_blank" rel="noopener noreferrer">Read the source license ↗</a></p><p>The AI-assisted plain-English adaptation follows the original paragraph by paragraph, preserving events, attitudes, and uncertainty. It is a reading aid, not an original quotation or a word-for-word translation. English notes distinguish language explanations, context, and interpretations.</p><p>Character cards, notes, and exercises use Chapter I only. The original practice questions are study aids, not your teacher’s actual quiz. Literary interpretations offer a reading supported by the text.</p><p>Progress, bookmarks, saved words, and quiz answers are stored in this browser. No account is required, and study records are not uploaded or automatically synced between browsers.</p><a class="secondary-button" id="repo-link" href="https://github.com/leozhang8654/gatsby-chapter-one" target="_blank" rel="noopener noreferrer">View the source on GitHub ↗</a></dialog>
+  <dialog id="bookmarks-dialog" aria-labelledby="bookmarks-title"><div class="dialog-title"><h2 id="bookmarks-title">Your saved passages</h2><button class="icon-button close-dialog" aria-label="Close bookmarks">×</button></div><div id="bookmark-list"></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <noscript><div class="noscript-note">对照阅读需要开启 JavaScript。你也可以先读 <a href="./chapter-one-original.html">本地第一章原文</a>。</div></noscript>
+  <noscript><div class="noscript-note">Enable JavaScript for the reading companion, or read the <a href="./chapter-one-original.html">complete original Chapter I</a>.</div></noscript>
 </body>
 </html>

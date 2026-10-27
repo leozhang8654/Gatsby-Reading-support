@@ -1,36 +1,53 @@
 # Gatsby, clearer.
 
-**读懂《了不起的盖茨比》，从第一章开始。**
+The original story. A little easier to understand.
 
-[打开阅读网站](https://leozhang8654.github.io/gatsby-chapter-one/)
+[Open the reading companion](https://leozhang8654.github.io/gatsby-chapter-one/)
 
-完整的第一章原文，逐段对照简单现代英语，配中文随读注释和有原文依据的 reading quiz。适合读原著时卡在长句、旧式表达和人物话外之意的学习者。
+![The all-English reading companion with visible study tools](docs/screenshots/reading-tools.png)
 
-## 怎么用
+An all-English companion to **Chapter I of *The Great Gatsby***: the complete original text alongside a paragraph-by-paragraph plain-English adaptation, English reading notes, vocabulary, and evidence-based practice.
 
-1. 从「对照阅读」开始，左边读原文，遇到难点看右边的现代英语；手机上同一段上下排列。
-2. 点击原文的划线词查看中文释义，可收进生词本。点击书签保存段落。
-3. 每读完一个场景，点击「标记读完，继续」。阅读位置、完成进度、字号、显示方式、深浅模式、书签、生词和练习进度保存在当前浏览器。
-4. 「人物与线索」整理本章关系、重点细节和 3 道简答练习。建议读完本章再看具体情节分析。
-5. 「自测练习」包含 18 道英文选择题，提交后显示中文解析和原文定位，支持错题重练。
+## Find your way around
 
-支持整章搜索（也可以按 `/`）、原文／简化英语单栏阅读、三档字号、中文注释开关、深色模式、生词遮义自测、直接段落链接。所有功能无需账户或 API 密钥。
+The main navigation and four tool cards on the reading page make the study tools visible from the start. Search and the color theme have text labels, and every paragraph has a visible **Save paragraph** button.
 
-## 内容范围与来源
+| Tool | What you can do |
+| --- | --- |
+| **Read** | Compare all 152 original paragraphs with plain English across 8 scenes. Switch to either text on its own. |
+| **Characters & clues** | Meet 5 characters, explore 5 clues, and try 3 written responses with sample answers. |
+| **Practice quiz** | Answer 18 questions, read English explanations, jump to source passages, and retry missed questions. |
+| **Vocabulary** | Browse and search all 284 word entries. Open a definition in context, save it, and hide meanings to practice recall. |
+| **Bookmarks & progress** | Save passages, reopen them from My bookmarks, and mark each finished scene as read. |
+| **Search** | Search the entire original, adaptation, notes, and definitions. Select Search or press `/`. |
+| **Reading settings** | Toggle English notes, choose one of three text sizes, and switch between light and dark themes. |
 
-- **仅第一章**，8 个阅读场景，152 个完整原文段落，152 段一一对应的现代英语改写，284 个词语释义条目。
-- 原著：F. Scott Fitzgerald, *The Great Gatsby* (1925)。来源：[Project Gutenberg eBook #64317](https://www.gutenberg.org/ebooks/64317)，2025-01-26 更新版，2026-10-24 获取。
-- 转录由 Alex Cabal 为 Standard Ebooks 制作，基于 Project Gutenberg Australia 转录。原作在美国属于公有领域，来源许可随网站提供于 `dist/source-license.txt`。
-- **简化英语是 AI 辅助改写，不是原文引用、逐句翻译或情节摘要。** 改写保留段落顺序、情节细节、说话人和不确定语气；中文注释区分词句解释、背景和文学读法。
-- 原文保留来源版本的措辞、标点及斜体；只规范 HTML 段内空白。书中的段落分隔线不计为段落。本站段落编号不是纸质书页码，课堂版本可能有拼写、标点及分段差异。
-- 注释和复习内容不使用后续章节揭示的信息。例如第一章不会解释绿灯的主人、Tom 的情人的姓名或 Jordan 传闻的具体内容。
-- 练习为自编，包含 15 道事实理解题和 3 道明确标示的证据解读题，**不代表老师实际考题**。解读题给出文本支持的一种读法。
+## Start reading
 
-## 本地打开与维护
+1. Select **Start reading**, or **Continue reading** if you already have a saved place.
+2. Read the original and compare it with the plain-English paragraph when needed. On phones, each original paragraph appears above its adaptation.
+3. Select a highlighted word to see its English definition and original sentence. Choose **Save to my vocabulary** to practice it later. The **Try “vulnerable”** button demonstrates word lookup.
+4. Use **Save paragraph** to bookmark a passage. Open **My bookmarks** from the chapter sidebar, the reading toolbar, or the tool card.
+5. At the end of a scene, select **Mark read & continue**. Use **Contents** on smaller screens to navigate the eight scenes.
+6. After reading, explore the study guide and take the quiz. Evidence links return directly to the original paragraph, and your quiz remains available when you return.
 
-这是无前端框架、无第三方运行时依赖的静态网站。直接打开 `dist/index.html` 即可阅读；本地网页服务更适合稳定保存进度。
+Reading position, finished scenes, layout, notes, text size, theme, bookmarks, vocabulary, and quiz answers are saved in the current browser. Existing records from the previous edition remain compatible.
 
-需要 Python 3 和 Node.js 20 或以上。无须安装 npm 依赖。
+## Content and sources
+
+- Chapter I only: 8 continuous scenes, 152 complete original paragraphs, 152 aligned adaptations, and 284 vocabulary entries.
+- Original: F. Scott Fitzgerald, *The Great Gatsby* (1925), from [Project Gutenberg eBook #64317](https://www.gutenberg.org/ebooks/64317), source update dated 2025-01-26, retrieved 2026-10-24.
+- Transcription by Alex Cabal for Standard Ebooks, based on Project Gutenberg Australia's transcription. The source notice is included in `dist/source-license.txt`.
+- The AI-assisted plain-English adaptation is a reading aid, not an original quotation, a word-for-word translation, or a plot summary. It preserves paragraph order, events, speakers, and uncertainty.
+- English notes distinguish language explanations, background context, and literary interpretations. Character cards, notes, and review material do not reveal information from later chapters.
+- Original wording, punctuation, and italics are preserved. HTML whitespace is normalized, and decorative section breaks are not counted as paragraphs. Site paragraph numbers are not printed page numbers.
+- The original practice quiz includes 15 comprehension questions and 3 clearly labeled evidence-and-interpretation questions. It does not reproduce a teacher's actual test. Interpretations give a reading supported by the chapter.
+
+## Run locally
+
+This is a static website without a front-end framework or third-party runtime dependencies. Open `dist/index.html` directly, or use the local server for consistent browser storage.
+
+Requires Python 3 and Node.js 20 or later. No npm dependency installation is needed.
 
 ```sh
 npm run build
@@ -38,27 +55,29 @@ npm test
 npm start
 ```
 
-打开 `http://127.0.0.1:4173/`。
+Open [the local reader](http://127.0.0.1:4173/).
 
-内容维护：
+| File | Purpose |
+| --- | --- |
+| `data/chapter-one.json` | Original text, adaptations, English notes, and definitions |
+| `data/sections.json` | The eight scenes and their continuous paragraph ranges |
+| `data/study.json` | Characters, clues, short answers, and quiz questions with evidence |
+| `data/source.json` | Source edition, version, and original-text SHA-256 |
+| `scripts/build.py` | Validate content and generate the content bundle and script-free original page |
+| `dist/` | The complete site, ready for static hosting |
 
-- `data/chapter-one.json`：原文、现代英语、中文注释、词语释义。
-- `data/sections.json`：8 个阅读场景的连续段落范围。
-- `data/study.json`：人物、线索、简答和选择题，均带原文段落依据。
-- `data/source.json`：版本来源和原文 SHA-256 校验值。
-- `scripts/build.py`：验证内容并生成 `dist/content.js` 和无需脚本的原文页。
-- `dist/`：可直接托管的完整网页。
+After editing content, rebuild and commit both source data and generated files. If deliberately changing the source edition, review every original-text difference before updating the checksum.
 
-改写和注释修改后重新构建，并将更新后的内容文件与生成文件一同提交。若主动更换原文版本，应人工审核原文差异后更新来源校验值。
+## Publish and verify
 
-## 发布与核验
+Pushing `main` triggers GitHub Actions to rebuild, verify content and scoring, compare generated files with the committed versions, and deploy that exact commit's `dist/` to GitHub Pages. Pages must use GitHub Actions as its publishing source.
 
-推送 `main` 后，GitHub Actions 构建、检查完整性及练习计分，再将 **该次提交的 `dist/`** 发布到 GitHub Pages。工作流还检查生成结果与已提交文件一致。Pages 的发布源需设为 **GitHub Actions**。
+Automated checks cover original-text integrity, continuous scenes, vocabulary locations, evidence references, quiz scoring, missed-question rounds, malformed saved records, full-chapter search, the English-only interface and content, and compatibility with existing saved progress.
 
-自动检查覆盖原文完整性、连续分段、词汇定位、证据段号、计分、错题范围、异常本地记录及整章搜索。浏览器验收包括段落跳转、书签、生词、模式切换、答题解析、刷新续答和手机布局。
+Browser checks cover visible tool cards, all study views, word lookup, glossary search, vocabulary practice, bookmarks, reading layouts, settings, quiz feedback, evidence links, refresh persistence, and phone layouts.
 
-## 数据与许可
+## Privacy and license
 
-学习记录仅存于浏览器 localStorage，不上传，不跨浏览器同步。站点没有分析追踪、后台账户或联网 AI 调用。Google Fonts 用于字体，失败时自动使用系统字体；托管平台仍会处理正常的网页请求。
+Study records stay in browser localStorage. They are not uploaded or synchronized across browsers. There are no accounts, analytics, or online AI calls. Google Fonts supplies the typefaces, with system-font fallbacks. The hosting platform processes normal web requests.
 
-网站代码和本项目新创作的辅助内容采用 MIT 许可。原作及来源转录的说明见上述来源和随附许可；MIT 声明不主张对公有领域原作的专有权利。
+Website code and newly created supporting content use the MIT license. See the source notice for the original novel and transcription. The MIT license does not claim exclusive rights to the public-domain original.
