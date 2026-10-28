@@ -26,6 +26,7 @@ jobs:
           node --check dist/practice.js
           node --check dist/practice-ui.js
           node --check dist/relationships.js
+          node --check dist/reading-guide.js
           node --check dist/narration-core.js
           node --check dist/narration.js
           node --check dist/audiobook-core.js

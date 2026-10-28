@@ -1,6 +1,6 @@
 {
   "name": "gatsby-reading-support",
-  "version": "1.5.3",
+  "version": "1.6.0",
   "private": true,
   "description": "A complete, paragraph-aligned English reading companion for The Great Gatsby.",
   "scripts": {

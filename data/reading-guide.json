@@ -1,0 +1,950 @@
+{
+  "chapters": [
+    {
+      "chapter": 1,
+      "focus": "Listen to how Nick introduces himself. Notice the gap between what he observes, what others tell him, and the judgments he makes.",
+      "questions": [
+        {
+          "title": "A narrator with a point of view",
+          "question": "Compare Nick’s promise to suspend judgment with his response to Daisy’s story. Where does observation become interpretation?",
+          "note": "Nick presents himself as receptive to other people, but he calls Daisy’s account insincere. That contrast gives us a reason to examine his judgments alongside the behavior he describes. It does not prove that every event he reports is false.",
+          "evidence": [
+            {
+              "chapter": 1,
+              "paragraph": 3
+            },
+            {
+              "chapter": 1,
+              "paragraph": 120
+            }
+          ]
+        },
+        {
+          "title": "Geography and social power",
+          "question": "How do the houses on either side of the bay help establish differences in status? Connect a physical detail with a social judgment.",
+          "note": "The Eggs resemble one another geographically, yet Nick describes West Egg as less fashionable. Gatsby’s elaborate house and the Buchanans’ established setting make wealth visible in different ways. At this point, treat the social labels as Nick’s account, rather than a complete explanation of every resident.",
+          "evidence": [
+            {
+              "chapter": 1,
+              "paragraph": 13
+            },
+            {
+              "chapter": 1,
+              "paragraph": 14
+            },
+            {
+              "chapter": 1,
+              "paragraph": 15
+            }
+          ]
+        },
+        {
+          "title": "A gesture across the water",
+          "question": "Describe the closing image using only what Nick can see. What remains uncertain?",
+          "note": "A distant man stretches his arms toward the water, and Nick notices a small green light. His uncertainty about the trembling and the dock matters. Distance and the reaching gesture support a reading of longing, while the precise object of that longing is still withheld.",
+          "evidence": [
+            {
+              "chapter": 1,
+              "paragraph": 151
+            },
+            {
+              "chapter": 1,
+              "paragraph": 152
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "The Great War",
+          "match": "Great War",
+          "meaning": "World War I, fought from 1914 to 1918.",
+          "context": "Nick is recalling wartime service before the novel’s summer of 1922; the passage looks back to World War I.",
+          "paragraph": 6,
+          "source": "war"
+        },
+        {
+          "term": "Bond business",
+          "match": "bond business",
+          "meaning": "Work involving securities that represent borrowed money and a promise of repayment.",
+          "context": "Nick’s move into finance connects his fresh start with the pursuit of money in the East.",
+          "paragraph": 6
+        },
+        {
+          "term": "Midas",
+          "match": "Midas",
+          "meaning": "A mythical king whose wish made whatever he touched turn to gold.",
+          "context": "Nick’s comparison turns business books into imagined guides to enormous wealth; the myth also invites questions about the value of riches.",
+          "paragraph": 12,
+          "source": "midas"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "focus": "Watch how a change of setting changes the characters’ performances. Compare the labor and dust outside New York with the apartment’s display of comfort.",
+      "questions": [
+        {
+          "title": "The cost behind the display",
+          "question": "Which details make the valley of ashes feel different from the wealthy houses in Chapter I?",
+          "note": "Dust, industrial waste, and the worn garage place labor and deprivation beside the routes used by wealthier travelers. The contrast can suggest the neglected costs of prosperity. The valley is a setting with material conditions before it becomes a symbol.",
+          "evidence": [
+            {
+              "chapter": 2,
+              "paragraph": 1
+            },
+            {
+              "chapter": 2,
+              "paragraph": 2
+            },
+            {
+              "chapter": 2,
+              "paragraph": 3
+            },
+            {
+              "chapter": 2,
+              "paragraph": 8
+            }
+          ]
+        },
+        {
+          "title": "A borrowed social role",
+          "question": "Track Myrtle’s behavior as she changes clothes and hosts visitors. What does the apartment allow her to perform?",
+          "note": "The apartment gives Myrtle a temporary stage for adopting grander manners and exercising authority over others. Her performance exposes a desire for status, while Tom’s continuing control shows the limits of that temporary escape.",
+          "evidence": [
+            {
+              "chapter": 2,
+              "paragraph": 49
+            },
+            {
+              "chapter": 2,
+              "paragraph": 56
+            }
+          ]
+        },
+        {
+          "title": "Power without accountability",
+          "question": "How does Tom’s response when Myrtle names Daisy complicate the impression of the party as an escape?",
+          "note": "Tom strikes Myrtle and breaks her nose. The abrupt violence shows that money, hospitality, and intimacy have not made their relationship equal. Her attempt to speak about Daisy meets a boundary that Tom enforces through force.",
+          "evidence": [
+            {
+              "chapter": 2,
+              "paragraph": 126
+            },
+            {
+              "chapter": 2,
+              "paragraph": 127
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "Oculist",
+          "match": "oculist",
+          "meaning": "An older word for an eye doctor.",
+          "context": "The enormous eyes belong to an advertisement. Distinguish the sign’s commercial purpose from the meanings readers or characters later attach to it.",
+          "paragraph": 2
+        },
+        {
+          "term": "Crêpe-de-chine",
+          "match": "crêpe-de-chine",
+          "meaning": "A lightweight fabric with a slightly crinkled surface.",
+          "context": "Myrtle’s clothing is described closely when she first appears; compare it with her later costume in the apartment.",
+          "paragraph": 15
+        },
+        {
+          "term": "John D. Rockefeller",
+          "match": "John D. Rockefeller",
+          "meaning": "An industrialist closely associated with the rise of Standard Oil.",
+          "context": "Nick’s comparison between the dog seller and a famous wealthy man adds an ironic contrast to this street transaction.",
+          "paragraph": 31,
+          "source": "rockefeller"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "focus": "Separate a guest’s rumor from something Nick actually witnesses. Pay attention to the party’s host as well as the crowd.",
+      "questions": [
+        {
+          "title": "A reputation assembled by strangers",
+          "question": "What can the guests’ stories establish about Gatsby, and what can they establish only about the people telling them?",
+          "note": "The competing stories make Gatsby mysterious, but repetition does not verify them. The rumors also reveal the guests’ appetite for an exciting explanation of the wealth around them. Nick’s actual conversation with Gatsby provides a different kind of evidence.",
+          "evidence": [
+            {
+              "chapter": 3,
+              "paragraph": 30
+            },
+            {
+              "chapter": 3,
+              "paragraph": 32
+            },
+            {
+              "chapter": 3,
+              "paragraph": 35
+            },
+            {
+              "chapter": 3,
+              "paragraph": 73
+            },
+            {
+              "chapter": 3,
+              "paragraph": 75
+            }
+          ]
+        },
+        {
+          "title": "Authenticity as a performance",
+          "question": "Why do the library’s real books and unopened pages belong in the same observation?",
+          "note": "The books are genuine objects, but their uncut pages suggest that they have not been read. Owl Eyes admires the convincing display even as he notices its limit. Real possessions can therefore help construct an appearance without proving the life that appearance implies.",
+          "evidence": [
+            {
+              "chapter": 3,
+              "paragraph": 49
+            },
+            {
+              "chapter": 3,
+              "paragraph": 50
+            }
+          ]
+        },
+        {
+          "title": "Judging honesty",
+          "question": "Put Nick’s final claim about himself beside his account of Jordan. What questions should a careful reader keep open?",
+          "note": "Nick sharply judges Jordan’s dishonesty while excusing it in ways he would not necessarily excuse in others. His confident claim to honesty is a self-description to test against his choices. It is useful evidence about his values, rather than an independent guarantee of reliability.",
+          "evidence": [
+            {
+              "chapter": 3,
+              "paragraph": 160
+            },
+            {
+              "chapter": 3,
+              "paragraph": 161
+            },
+            {
+              "chapter": 3,
+              "paragraph": 171
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "Belasco",
+          "match": "Belasco",
+          "meaning": "David Belasco, a theater producer and director known for realistic stage settings.",
+          "context": "Owl Eyes compares Gatsby’s convincing library to carefully produced scenery. This is an allusion about the effect of realism.",
+          "paragraph": 50,
+          "source": "belasco"
+        },
+        {
+          "term": "Uncut pages",
+          "match": "cut the pages",
+          "meaning": "Pages in a bound book whose folded edges have not yet been slit open for reading.",
+          "context": "The library can look authentic while its books remain unread. This concerns opening folded sheets, not censoring or removing pages.",
+          "paragraph": 50
+        },
+        {
+          "term": "Chauffeur",
+          "match": "chauffeur",
+          "meaning": "A driver employed to transport someone in a car.",
+          "context": "The uniformed driver delivering an invitation makes Gatsby’s wealth visible before Nick meets him.",
+          "paragraph": 8
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "focus": "Ask who is telling each part of Gatsby’s history. A souvenir, a personal claim, and Jordan’s recollection do not all establish the same things.",
+      "questions": [
+        {
+          "title": "Evidence with limits",
+          "question": "What do Gatsby’s medal and photograph make more plausible, and what parts of his story do they leave unverified?",
+          "note": "The objects support particular claims about service and time at Oxford. They do not independently confirm the whole account of inherited wealth or explain his current business. Nick’s shifting belief shows how persuasive a small piece of evidence can become.",
+          "evidence": [
+            {
+              "chapter": 4,
+              "paragraph": 24
+            },
+            {
+              "chapter": 4,
+              "paragraph": 37
+            },
+            {
+              "chapter": 4,
+              "paragraph": 39
+            },
+            {
+              "chapter": 4,
+              "paragraph": 40
+            },
+            {
+              "chapter": 4,
+              "paragraph": 41
+            }
+          ]
+        },
+        {
+          "title": "A past told through someone else",
+          "question": "How does Jordan’s account change the meaning of the mansion across the bay?",
+          "note": "Jordan connects Gatsby’s choice of house with Daisy and recounts an earlier relationship. The mansion’s location now appears purposeful rather than incidental. Keep in view that Nick receives this history through Jordan, whose recollection shapes what we learn.",
+          "evidence": [
+            {
+              "chapter": 4,
+              "paragraph": 132
+            },
+            {
+              "chapter": 4,
+              "paragraph": 135
+            },
+            {
+              "chapter": 4,
+              "paragraph": 153
+            }
+          ]
+        },
+        {
+          "title": "Romance and transactions",
+          "question": "Read the pearls, Daisy’s letter, and the coming wedding together. What tensions does the scene expose without settling her private motives?",
+          "note": "The expensive pearls and Daisy’s distress put material security beside an attachment to the past. She goes through with the wedding, but her distress complicates any simple account of that decision. The scene does not give readers direct access to every thought she has.",
+          "evidence": [
+            {
+              "chapter": 4,
+              "paragraph": 138
+            },
+            {
+              "chapter": 4,
+              "paragraph": 142
+            },
+            {
+              "chapter": 4,
+              "paragraph": 143
+            },
+            {
+              "chapter": 4,
+              "paragraph": 144
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "Bootlegger",
+          "match": "bootlegger",
+          "meaning": "Someone involved in the illegal supply or sale of alcohol.",
+          "context": "National Prohibition restricted alcohol production, sale, and transportation. Here the word first appears in a guest’s allegation about Gatsby; it is not yet proof.",
+          "paragraph": 2,
+          "source": "prohibition"
+        },
+        {
+          "term": "1919 World Series",
+          "match": "1919",
+          "meaning": "The baseball championship associated with the Black Sox game-fixing scandal.",
+          "context": "Gatsby’s statement about Wolfshiem draws on a real scandal. Wolfshiem is a fictional character; the novel’s claim should not be substituted for a historical account of who organized the fix.",
+          "paragraph": 113,
+          "source": "baseball"
+        },
+        {
+          "term": "Oxford",
+          "match": "Oxford",
+          "meaning": "A university in England whose name carries educational and social prestige.",
+          "context": "Gatsby invokes Oxford as part of his life story. A photograph can support his presence there without establishing every implication of his account.",
+          "paragraph": 24,
+          "source": "oxford"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "focus": "Notice small physical details: rain, a clock, shirts, and the view across the water. Watch for moments when anticipation and the actual reunion differ.",
+      "questions": [
+        {
+          "title": "An awkward reunion",
+          "question": "How do Gatsby’s gestures and the clock interrupt his attempt to appear composed?",
+          "note": "His stiff pose and the unstable clock make the effort to seem relaxed visible. One possible reading links the clock to his desire to recover time, but the immediate scene also works as an awkward social encounter. The object supports interpretation without proving a fixed symbolic code.",
+          "evidence": [
+            {
+              "chapter": 5,
+              "paragraph": 63
+            },
+            {
+              "chapter": 5,
+              "paragraph": 64
+            },
+            {
+              "chapter": 5,
+              "paragraph": 65
+            }
+          ]
+        },
+        {
+          "title": "Objects under a new gaze",
+          "question": "Why does Gatsby keep looking at Daisy as he shows the house? How might this affect a reading of the shirts?",
+          "note": "Nick describes Gatsby measuring his possessions through Daisy’s reactions. The shirts can therefore become evidence of what he hopes his wealth will achieve. Daisy’s tears are explicit, but a single, certain explanation of all her feelings would go beyond what Nick can know.",
+          "evidence": [
+            {
+              "chapter": 5,
+              "paragraph": 111
+            },
+            {
+              "chapter": 5,
+              "paragraph": 117
+            },
+            {
+              "chapter": 5,
+              "paragraph": 118
+            }
+          ]
+        },
+        {
+          "title": "When a distant sign becomes ordinary",
+          "question": "What changes about the green light after Daisy is physically present?",
+          "note": "The light no longer has the same extraordinary distance and significance. The reunion brings Gatsby nearer to the person he has imagined, while raising the possibility that a real person cannot match an ideal built up over years.",
+          "evidence": [
+            {
+              "chapter": 5,
+              "paragraph": 120
+            },
+            {
+              "chapter": 5,
+              "paragraph": 121
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "Mantelpiece",
+          "match": "mantelpiece",
+          "meaning": "The shelf or ledge above a fireplace.",
+          "context": "It gives Gatsby a place to lean while trying to appear at ease; the clock above it makes the pose precarious.",
+          "paragraph": 63
+        },
+        {
+          "term": "Castle Rackrent",
+          "match": "Castle Rackrent",
+          "meaning": "Maria Edgeworth’s 1800 novel about an Irish estate, narrated by a family servant.",
+          "context": "Nick’s literary reference gives the scene a playful air of household secrecy. Any larger parallel with estate life or partial narration is an interpretation to argue from the scene.",
+          "paragraph": 51,
+          "source": "rackrent"
+        },
+        {
+          "term": "Monograms",
+          "match": "monograms",
+          "meaning": "Decorative initials used to identify or personalize an object.",
+          "context": "The initials on Gatsby’s shirts make even ordinary clothing part of an elaborate display of wealth.",
+          "paragraph": 117
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "focus": "Compare James Gatz with the identity he invents. Notice how Nick places background information here, after readers have already encountered Gatsby’s public image.",
+      "questions": [
+        {
+          "title": "Making a self",
+          "question": "How does the account of James Gatz change your reading of Gatsby’s earlier claims?",
+          "note": "Nick now describes an invented identity shaped by ambition, rather than the effortless inheritance suggested by Gatsby’s earlier story. The delayed account lets readers first experience the performance and then reconsider the work behind it.",
+          "evidence": [
+            {
+              "chapter": 6,
+              "paragraph": 6
+            },
+            {
+              "chapter": 6,
+              "paragraph": 7
+            },
+            {
+              "chapter": 6,
+              "paragraph": 10
+            }
+          ]
+        },
+        {
+          "title": "An education outside college",
+          "question": "What does Gatsby learn from his work with Dan Cody, and how does this differ from simply inheriting a fortune?",
+          "note": "The yacht exposes him to expensive living and makes him useful in several practical roles. The account of the inheritance shows that proximity to wealth and an expectation of receiving money are not the same as actually receiving it.",
+          "evidence": [
+            {
+              "chapter": 6,
+              "paragraph": 12
+            },
+            {
+              "chapter": 6,
+              "paragraph": 13
+            },
+            {
+              "chapter": 6,
+              "paragraph": 15
+            }
+          ]
+        },
+        {
+          "title": "The past as a demand",
+          "question": "What does Gatsby’s response to Nick suggest he expects from Daisy beyond enjoying the present?",
+          "note": "Gatsby wants to recover a former relationship and the version of himself attached to it. His confidence that the past can be repeated turns a reunion into a demand that time and change be undone. Nick’s reservations provide a competing perspective.",
+          "evidence": [
+            {
+              "chapter": 6,
+              "paragraph": 126
+            },
+            {
+              "chapter": 6,
+              "paragraph": 128
+            },
+            {
+              "chapter": 6,
+              "paragraph": 129
+            },
+            {
+              "chapter": 6,
+              "paragraph": 130
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "Platonic conception",
+          "match": "Platonic conception",
+          "meaning": "Here, an ideal image of himself that Gatsby tries to make real.",
+          "context": "Nick’s philosophical metaphor contrasts the imagined Jay Gatsby with James Gatz’s circumstances. It is not a claim that Gatsby studied Plato.",
+          "paragraph": 7
+        },
+        {
+          "term": "St. Olaf",
+          "match": "St. Olaf",
+          "meaning": "A college in Northfield, Minnesota, with Lutheran origins.",
+          "context": "Gatsby’s brief attendance and dislike of the janitorial work needed to pay his way connect education with class and self-image.",
+          "paragraph": 10,
+          "source": "stolaf"
+        },
+        {
+          "term": "Tuolomee",
+          "match": "Tuolomee",
+          "meaning": "The name of Dan Cody’s yacht in the novel.",
+          "context": "The boat offers Gatsby a route away from his previous circumstances and an introduction to the habits of wealth.",
+          "paragraph": 6
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "focus": "Track who knows what about the marriages, the cars, and the afternoon’s events. Distinguish direct observation from an accusation or a later account.",
+      "questions": [
+        {
+          "title": "Money in a voice",
+          "question": "How does Gatsby’s description of Daisy’s voice change an image that has seemed mainly romantic?",
+          "note": "The remark connects her attraction with the ease and assurance of wealth. Nick’s response develops that connection. It suggests that Gatsby’s romantic ideal is entangled with class, rather than establishing that Daisy is only a symbol and has no feelings of her own.",
+          "evidence": [
+            {
+              "chapter": 7,
+              "paragraph": 103
+            },
+            {
+              "chapter": 7,
+              "paragraph": 104
+            },
+            {
+              "chapter": 7,
+              "paragraph": 105
+            }
+          ]
+        },
+        {
+          "title": "An impossible declaration",
+          "question": "What does Gatsby want Daisy to say about her marriage, and why does her response matter?",
+          "note": "He wants her to say that she never loved Tom. Her acknowledgment of having loved both men refuses the complete erasure of the past that Gatsby demands. The disagreement tests his ideal against a history that belongs to another person as well.",
+          "evidence": [
+            {
+              "chapter": 7,
+              "paragraph": 253
+            },
+            {
+              "chapter": 7,
+              "paragraph": 257
+            },
+            {
+              "chapter": 7,
+              "paragraph": 263
+            },
+            {
+              "chapter": 7,
+              "paragraph": 269
+            }
+          ]
+        },
+        {
+          "title": "Certainty and the kitchen window",
+          "question": "At the end of the chapter, what does Nick see between Tom and Daisy, and what can he only infer?",
+          "note": "Nick sees them seated together, talking and touching hands. His suggestion of an understanding between them is an interpretation of that scene. Their exact words are not reported, and the view alone does not prove precisely what Tom knows about the driver.",
+          "evidence": [
+            {
+              "chapter": 7,
+              "paragraph": 397
+            },
+            {
+              "chapter": 7,
+              "paragraph": 408
+            },
+            {
+              "chapter": 7,
+              "paragraph": 409
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "Trimalchio",
+          "match": "Trimalchio",
+          "meaning": "A wealthy freedman who stages an extravagant banquet in Petronius’s Satyricon.",
+          "context": "The allusion connects Gatsby’s hosting with conspicuous display and an audience of guests.",
+          "paragraph": 1,
+          "source": "trimalchio"
+        },
+        {
+          "term": "Caravansary",
+          "match": "caravansary",
+          "meaning": "An inn for travelers; here, a metaphor for the busy house and its passing crowd.",
+          "context": "Its collapse in Nick’s description marks the ending of Gatsby’s public spectacle.",
+          "paragraph": 15
+        },
+        {
+          "term": "Coupé",
+          "match": "coupé",
+          "meaning": "A closed-body passenger car.",
+          "context": "Keep track of who travels in each car and when they change vehicles; the car labels matter to the later accounts of the journey.",
+          "paragraph": 307
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "focus": "Listen to the chapter’s sounds and notice the changing season. Separate Wilson’s beliefs from the evidence the narrative gives the reader.",
+      "questions": [
+        {
+          "title": "A season running out",
+          "question": "How do the foghorn and the plans to drain the pool shape the mood?",
+          "note": "The groaning sound makes Nick’s sleepless anxiety audible, while falling leaves suggest summer’s end. Gatsby’s wish to use the pool postpones that seasonal closing. These details can intensify a sense of vulnerability without being literal predictions by the characters.",
+          "evidence": [
+            {
+              "chapter": 8,
+              "paragraph": 1
+            },
+            {
+              "chapter": 8,
+              "paragraph": 32
+            },
+            {
+              "chapter": 8,
+              "paragraph": 33
+            }
+          ]
+        },
+        {
+          "title": "Approval with reservations",
+          "question": "How can Nick praise Gatsby while still disapproving of him?",
+          "note": "His farewell compares Gatsby with a corrupt social circle; it does not erase every judgment he has made about Gatsby’s conduct. Admiration for hope or loyalty can coexist with moral reservations. The surrounding narration keeps both responses in view.",
+          "evidence": [
+            {
+              "chapter": 8,
+              "paragraph": 45
+            },
+            {
+              "chapter": 8,
+              "paragraph": 46
+            }
+          ]
+        },
+        {
+          "title": "An advertisement made into a witness",
+          "question": "How do Wilson and Michaelis respond differently to the billboard’s eyes?",
+          "note": "Wilson connects the eyes with an all-seeing God, while Michaelis identifies them as an advertisement. That difference separates a grieving character’s belief from a statement the novel requires every reader to accept. The sign’s meaning is being made within the scene.",
+          "evidence": [
+            {
+              "chapter": 8,
+              "paragraph": 102
+            },
+            {
+              "chapter": 8,
+              "paragraph": 103
+            },
+            {
+              "chapter": 8,
+              "paragraph": 104
+            },
+            {
+              "chapter": 8,
+              "paragraph": 105
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "Foghorn",
+          "match": "foghorn",
+          "meaning": "A loud warning signal used on the water in poor visibility.",
+          "context": "Its repeated sound accompanies Nick’s anxiety and helps create the opening’s uneasy atmosphere.",
+          "paragraph": 1
+        },
+        {
+          "term": "Protégé",
+          "match": "protégés",
+          "meaning": "Someone whose prospects are supported by a more influential person.",
+          "context": "The chauffeur’s connection to Wolfshiem places a network of patronage at the edge of the scene.",
+          "paragraph": 111
+        },
+        {
+          "term": "Divot",
+          "match": "divot",
+          "meaning": "A piece of turf cut out by a golf stroke.",
+          "context": "The golf image brings the aftermath into contact with Jordan’s familiar world of sport.",
+          "paragraph": 49
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "focus": "Compare the crowd around Gatsby when he was alive with the people willing to take responsibility afterward. Notice how Nick turns a personal story toward a wider reflection.",
+      "questions": [
+        {
+          "title": "Presence and absence",
+          "question": "What does the funeral reveal that the parties could not?",
+          "note": "The small attendance contrasts with the earlier crowds. Nick’s efforts, Henry Gatz’s grief, and Owl Eyes’s arrival give different forms of attention a weight that popularity never guaranteed. Daisy’s absence and lack of a message deepen that contrast.",
+          "evidence": [
+            {
+              "chapter": 9,
+              "paragraph": 61
+            },
+            {
+              "chapter": 9,
+              "paragraph": 124
+            },
+            {
+              "chapter": 9,
+              "paragraph": 125
+            }
+          ]
+        },
+        {
+          "title": "A childhood plan and an adult dream",
+          "question": "How does the schedule extend, rather than simply explain away, the account of Gatsby’s self-invention?",
+          "note": "The plan shows habits of improvement and deliberate effort long before the mansion. It supports continuity in his ambition, but it cannot establish that every later choice was admirable or that success was inevitable. Read the practical timetable beside the larger dream.",
+          "evidence": [
+            {
+              "chapter": 9,
+              "paragraph": 108
+            },
+            {
+              "chapter": 9,
+              "paragraph": 110
+            },
+            {
+              "chapter": 9,
+              "paragraph": 111
+            },
+            {
+              "chapter": 9,
+              "paragraph": 112
+            }
+          ]
+        },
+        {
+          "title": "Who cleans up the damage?",
+          "question": "How does Nick’s description of Tom and Daisy connect wealth with responsibility? Then compare that judgment with the ending’s movement toward “we.”",
+          "note": "Nick sees their resources as a means of retreat from consequences that other people must face. The final movement to a collective pronoun broadens his reflection beyond a single rich household. Readers can test how far that wider claim follows from the story he has told.",
+          "evidence": [
+            {
+              "chapter": 9,
+              "paragraph": 155
+            },
+            {
+              "chapter": 9,
+              "paragraph": 162
+            },
+            {
+              "chapter": 9,
+              "paragraph": 163
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "Hopalong Cassidy",
+          "match": "Hopalong Cassidy",
+          "meaning": "A fictional cowboy associated with stories by Clarence E. Mulford.",
+          "context": "Gatsby’s childhood book becomes a container for his private program of self-improvement. The important evidence here is the writing inside the book.",
+          "paragraph": 108,
+          "source": "cassidy"
+        },
+        {
+          "term": "James J. Hill",
+          "match": "James J. Hill",
+          "meaning": "A railroad magnate associated with the Great Northern Railway.",
+          "context": "Henry Gatz invokes a celebrated builder of wealth when imagining what his son might have become. That comparison expresses the father’s hopes.",
+          "paragraph": 54,
+          "source": "hill"
+        },
+        {
+          "term": "Ulster",
+          "match": "ulster",
+          "meaning": "A long overcoat.",
+          "context": "The cheap coat worn by Gatsby’s grieving father creates a quiet contrast with his son’s expensive possessions.",
+          "paragraph": 35
+        }
+      ]
+    }
+  ],
+  "wholeBook": [
+    {
+      "title": "Wealth, status, and responsibility",
+      "question": "Compare the descriptions of the Eggs, the valley of ashes, and Nick’s final judgment of the Buchanans. Who receives the benefits, and who carries the costs?",
+      "note": "One supported reading separates having money from being accepted, and both from acting responsibly. Trace how settings and consequences complicate the idea that wealth is proof of merit. Different characters occupy different positions within that system.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 14
+        },
+        {
+          "chapter": 2,
+          "paragraph": 1
+        },
+        {
+          "chapter": 9,
+          "paragraph": 155
+        }
+      ]
+    },
+    {
+      "title": "An ideal tested by time",
+      "question": "Follow the green light from a distant observation to the reunion and the final pages. What changes, and what remains out of reach?",
+      "note": "The image moves from an unexplained light to a sign tied to Daisy, and finally into Nick’s reflection on desire and the future. Reading its appearances together is more persuasive than assigning it a single meaning before the story develops.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 152
+        },
+        {
+          "chapter": 5,
+          "paragraph": 120
+        },
+        {
+          "chapter": 9,
+          "paragraph": 162
+        }
+      ]
+    },
+    {
+      "title": "Nick as witness and storyteller",
+      "question": "Compare Nick’s early account of reserving judgment, his claim to honesty, and his praise of Gatsby. Which judgments do you find convincing, and why?",
+      "note": "A first-person narrator selects, orders, and evaluates. Nick’s self-portraits and changing responses give readers evidence to assess him. A careful argument identifies particular limits and strengths instead of treating “reliable” and “unreliable” as explanations by themselves.",
+      "evidence": [
+        {
+          "chapter": 1,
+          "paragraph": 3
+        },
+        {
+          "chapter": 3,
+          "paragraph": 171
+        },
+        {
+          "chapter": 8,
+          "paragraph": 45
+        }
+      ]
+    },
+    {
+      "title": "Eyes, cars, and carelessness",
+      "question": "Choose one recurring image and trace it through at least two chapters. How does the later scene revise the earlier one?",
+      "note": "The billboard begins as a damaged advertisement and later becomes a focus for Wilson’s belief. Driving begins as a subject of flirtation and judgment, then becomes bound up with fatal consequences. A motif earns its interpretation through recurrence and change.",
+      "evidence": [
+        {
+          "chapter": 2,
+          "paragraph": 2
+        },
+        {
+          "chapter": 3,
+          "paragraph": 165
+        },
+        {
+          "chapter": 7,
+          "paragraph": 397
+        },
+        {
+          "chapter": 8,
+          "paragraph": 103
+        },
+        {
+          "chapter": 9,
+          "paragraph": 143
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "war",
+      "title": "National Army Museum · First World War",
+      "url": "https://www.nam.ac.uk/explore/first-world-war"
+    },
+    {
+      "id": "midas",
+      "title": "Ovid · Metamorphoses, Book XI, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/26073/Met_VIII-XI.html"
+    },
+    {
+      "id": "rockefeller",
+      "title": "Rockefeller Archive Center · John D. Rockefeller",
+      "url": "https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/"
+    },
+    {
+      "id": "belasco",
+      "title": "UC Davis Library · David Belasco collection",
+      "url": "https://library.ucdavis.edu/archives-and-special-collections/collection/belasco-david-1859-1931-collection/"
+    },
+    {
+      "id": "prohibition",
+      "title": "Library of Congress · 18th Amendment primary documents",
+      "url": "https://guides.loc.gov/18th-amendment"
+    },
+    {
+      "id": "baseball",
+      "title": "National Baseball Hall of Fame · Black Sox records",
+      "url": "https://baseballhall.org/discover-more/digital-collection/ba-mss-16"
+    },
+    {
+      "id": "oxford",
+      "title": "University of Oxford · Our history",
+      "url": "https://www.ox.ac.uk/about/the-university/history"
+    },
+    {
+      "id": "rackrent",
+      "title": "Maria Edgeworth · Castle Rackrent, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1424/pg1424-images.html"
+    },
+    {
+      "id": "stolaf",
+      "title": "St. Olaf College · Campus history exhibit",
+      "url": "https://wp.stolaf.edu/virtualexhibits/home-page/evolution-of-the-hill/"
+    },
+    {
+      "id": "trimalchio",
+      "title": "Petronius · Banquet of Trimalchio, Fordham sourcebook",
+      "url": "https://sourcebooks.web.fordham.edu/ancient/petronius-satyricon-feast.asp"
+    },
+    {
+      "id": "cassidy",
+      "title": "Library of Congress · The Coming of Hopalong Cassidy",
+      "url": "https://www.loc.gov/item/95233584/"
+    },
+    {
+      "id": "hill",
+      "title": "Minnesota Historical Society · James J. Hill",
+      "url": "https://www.mnhs.org/hillhouse/learn/james-j-hill"
+    }
+  ]
+}

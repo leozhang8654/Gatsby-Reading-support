@@ -11,6 +11,7 @@
   let saved;
   try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { saved = null; }
   const state = C.cleanState(saved, D);
+  let guideChapter = D.sections[state.section].chapter;
   let currentWord = null, observer = null, toastTimer = null, saveTimer = null, vocabHidden = false;
   let storageWarning = false;
   const revealed = new Set();
@@ -33,8 +34,7 @@
   function bookmarkIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg>'; }
   function chapterOf(p) { return D.chapters[p.chapter-1]; }
   function refLabel(p) { return `Chapter ${chapterOf(p).roman} · §${pad(p.localId)}`; }
-  function renderChapters() {
-    const current=D.sections[state.section].chapter;
+  function renderChapters(current=D.sections[state.section].chapter) {
     $('#chapter-grid').innerHTML=D.chapters.map(c=>`<button class="chapter-card" data-chapter="${c.number}" aria-current="${c.number===current}"><b>${c.roman}</b><span>Chapter ${c.number}<small>${escape(c.title)}</small><small>${c.end-c.start+1} paragraphs · ${c.lastSection-c.firstSection+1} scenes →</small></span></button>`).join('');
     $('#sidebar-chapter-nav').innerHTML=D.chapters.map(c=>`<button class="sidebar-chapter-button" data-chapter="${c.number}" aria-current="${c.number===current?'page':'false'}" aria-label="Read Chapter ${c.number}: ${escape(c.title)}">Chapter ${c.number}</button>`).join('');
     $('#reader-chapter-name').textContent=`Chapter ${current} · ${D.chapters[current-1].title}`;
@@ -43,10 +43,10 @@
     $('#current-chapter-progress').textContent=`${read} / ${c.end-c.start+1} paragraphs marked read in Chapter ${c.roman}`;
   }
   function renderSidebar() {
-    const chapter=D.sections[state.section].chapter, chapterSections=D.sections.map((scene,i)=>({scene,i})).filter(({scene})=>scene.chapter===chapter);
+    const chapter=state.view==='guide'&&guideChapter?guideChapter:D.sections[state.section].chapter, chapterSections=D.sections.map((scene,i)=>({scene,i})).filter(({scene})=>scene.chapter===chapter);
     $('#scene-nav').innerHTML = chapterSections.map(({scene:s,i}) => `<button class="scene-button ${state.view === 'read' && state.section === i ? 'active' : ''}" data-section="${i}" ${state.view === 'read' && state.section === i ? 'aria-current="location"' : ''}><span class="scene-number">${String(s.scene).padStart(2,'0')}</span><span class="scene-name">${escape(s.title)}</span><span class="scene-status" aria-label="${state.completed.includes(i) ? 'Read' : 'Not marked as read'}">${state.completed.includes(i) ? '✓' : '·'}</span></button>`).join('');
     $('#scene-nav').setAttribute('aria-label',`Chapter ${D.chapters[chapter-1].roman} scenes`);
-    renderChapters();
+    renderChapters(chapter);
     const isPractice=state.view==='quiz';
     $('#scene-nav').hidden=isPractice;
     $('#practice-nav').hidden=!isPractice;
@@ -143,6 +143,7 @@
     $('#complete-section').textContent = state.section === D.sections.length-1 ? 'Mark read & take the quiz →' : `${done ? 'Continue to next scene' : 'Mark read & continue'} →`;
     $('#chapter-practice').dataset.chapterPractice=chapter.number;
     $('#chapter-practice').textContent=`Practice Chapter ${chapter.roman} →`;
+    $('#reader-guide').dataset.guideChapter=chapter.number;
     syncSettings();
     observer?.disconnect();
     if ('IntersectionObserver' in window) {
@@ -165,6 +166,10 @@
     $('#review-view').insertAdjacentHTML('beforeend',`<section class="study-section"><h2>More close-reading practice · Chapter I</h2><p class="muted world-method">Revisit the opening chapter’s clues and try a short response in your own words.</p><details class="short-answer"><summary>Five clues from Chapter I</summary><div class="clue-list">${D.clues.map((c,i)=>`<article class="clue-card"><span class="clue-number">0${i+1}</span><div><h3>${escape(c.title)}</h3><p>${escape(c.text)}</p>${evidence(c.evidence)}</div></article>`).join('')}</div></details>${D.shortAnswers.map(s=>`<details class="short-answer"><summary>${escape(s.question)}</summary><p class="sample">${escape(s.sample)}</p><p>${escape(s.explanation)}</p>${evidence(s.evidence)}</details>`).join('')}</section>`);
   }
   function renderQuiz() { practice.render(); }
+  function renderGuide() {
+    window.GatsbyGuide.render({element:$('#guide-view'),data:D.guide,chapters:D.chapters,chapter:guideChapter,escape,
+      evidence:refs=>evidence(refs.map(r=>D.chapters[r.chapter-1].start+r.paragraph-1))});
+  }
   function wordFromKey(key) {
     const divider = key.indexOf('|'), id = Number(key.slice(0,divider)), term = key.slice(divider+1);
     const paragraph = D.paragraphs.find(p=>p.id===id);
@@ -201,9 +206,9 @@
     observer?.disconnect();
     $$('.view').forEach(el=>el.hidden=el.id!==`${state.view}-view`);
     $$('.main-tabs [data-view]').forEach(b=>{const active=b.dataset.view===state.view;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
-    if(state.view==='read')renderReader();else if(state.view==='review')renderReview();else if(state.view==='quiz')renderQuiz();else renderVocab();
+    if(state.view==='read')renderReader();else if(state.view==='guide')renderGuide();else if(state.view==='review')renderReview();else if(state.view==='quiz')renderQuiz();else renderVocab();
     renderSidebar();syncSettings();narration.sync();
-    document.title = `${{read:'Read',review:'Character relationships',quiz:'Practice library',vocab:'Vocabulary'}[state.view]} · Gatsby, clearer.`;
+    document.title = `${{read:'Read',guide:'Reading guide',review:'Character relationships',quiz:'Practice library',vocab:'Vocabulary'}[state.view]} · Gatsby, clearer.`;
   }
   const practice = window.GatsbyPracticeUI.create({data:D.practice,legacy:saved?.quiz,escape,evidence,toast,onChange:renderSidebar});
   const world = window.GatsbyRelationships.create({data:D.world,escape,evidence});
@@ -213,7 +218,7 @@
     if(view==='quiz')practice.showHub();
     if(paragraph)state.lastParagraph=paragraph;
     clearTimeout(saveTimer);save();
-    history.replaceState(null,'',view==='read'?`#read/${section+1}${paragraph?'/'+paragraph:''}`:`#${view}`);
+    history.replaceState(null,'',view==='read'?`#read/${section+1}${paragraph?'/'+paragraph:''}`:view==='guide'?`#guide/${guideChapter||'book'}`:`#${view}`);
     closeMenu();renderView();
     requestAnimationFrame(()=>{
       if(overview)window.scrollTo({top:0,behavior:'instant'});
@@ -256,6 +261,8 @@
   function applyHash(){
     const hash=location.hash.slice(1);const match=hash.match(/^read(?:\/(\d+))?(?:\/(\d+))?$/);
     const chapterLink=hash.match(/^chapter\/(\d+)(?:\/(\d+))?$/);
+    const guideLink=hash.match(/^guide(?:\/(book|[1-9]))?$/);
+    if(guideLink){state.view='guide';guideChapter=window.GatsbyGuide.chapterNumber(guideLink[1],D.sections[state.section].chapter);return null;}
     if(chapterLink){const p=D.paragraphs.find(p=>p.chapter===Number(chapterLink[1])&&p.localId===Number(chapterLink[2]||1));if(p){state.view='read';state.section=C.locateSection(p.id,D.sections);return p.id;}}
     if(match){const section=Number(match[1]||1)-1;if(section>=0&&section<D.sections.length)state.section=section;state.view='read';const id=Number(match[2]);if(D.paragraphs.some(p=>p.id===id)){state.section=C.locateSection(id,D.sections);return id;}}
     else if(hash.startsWith('quiz/')){state.view='quiz';practice.openLink(hash.slice(5));}
@@ -266,6 +273,9 @@
     const el=event.target.closest('button,a');if(!el)return;
     if(narration.onClick(el)){el.closest('.turn-tools')?.removeAttribute('open');return;}
     if(world.onClick(el)){event.preventDefault();renderReview();return;}
+    if(el.matches('[data-guide-chapter]')){guideChapter=window.GatsbyGuide.chapterNumber(el.dataset.guideChapter);go('guide');return;}
+    if(el.matches('[data-guide-practice]')){go('quiz');practice.openLink(el.dataset.guidePractice);return;}
+    if(el.matches('[data-view="guide"],[data-go="guide"]')){guideChapter=D.sections[state.section].chapter;go('guide');return;}
     if(el.matches('[data-chapter]')){const c=D.chapters[Number(el.dataset.chapter)-1];go('read',c.firstSection,c.start);narration.chapterChanged(c.number);return;}
     if(el.matches('[data-chapter-practice]')){go('quiz');practice.openLink(`chapter-${el.dataset.chapterPractice}`);return;}
     if(practice.onClick(el)){closeMenu();return;}

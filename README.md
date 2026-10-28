@@ -52,6 +52,16 @@ The audio is AI-generated with a preset male voice. Source, model and voice chec
 
 ![Compact chapter playback and offline download options](docs/screenshots/audiobook-library.png)
 
+## Read with a chapter guide
+
+Open **Reading guide** in the main navigation, the home-page feature card, or **Chapter guide** beside the current chapter’s title. Chapters 1–9 are listed directly. Each chapter offers a reading focus, three original discussion prompts with optional interpretation notes, and three words or allusions explained in context: **27 prompts and 27 context entries** in total.
+
+Every prompt and context entry links to the exact original paragraph. The guides cite their own chapter only; discussion notes stay closed until opened. **Whole-book review** explicitly includes spoilers and brings together four questions about class, desire, narration, and recurring images, with a direct link to the existing whole-book practice set.
+
+Historical and literary background links are separate from suggested interpretations. The guide uses original wording and public references, and has no course schedule, due dates, grading requirements, private document links, or account dependency. See [reading-guide verification](docs/validation/reading-guide.md).
+
+![The chapter reading guide](docs/screenshots/reading-guide.png)
+
 ## Follow the whole-book relationships
 
 The **Relationships** tab covers 16 major and supporting characters and 23 connections. Select a name on the map, a main-character button, or the character menu. Explore everyone or filter by:
@@ -81,7 +91,7 @@ The **Practice** tab has four clearly labeled collections and a nine-chapter sid
 
 Mixed review selects two questions per chapter and two synthesis questions without repeats within the round. Every set saves its own answers and position. Starting a new round replaces only that set’s round. Checking an answer reveals an explanation and original evidence. Evidence can open in the parallel reader without changing the saved question.
 
-Chapter practice stays within its chapter; comprehensive and skill sets include later plot details. Questions are study aids, not a teacher’s actual test.
+Chapter practice stays within its chapter; comprehensive and skill sets include later plot details. Questions are self-study aids.
 
 ![The categorized practice library](docs/screenshots/practice-library.png)
 
@@ -91,7 +101,7 @@ The original novel is F. Scott Fitzgerald’s *The Great Gatsby* (1925), [Projec
 
 The AI-assisted plain-English text is a paragraph-level reading aid, not an original quotation or word-for-word translation. It simplifies difficult passages, retaining original short passages where already clear. English notes identify language, context, and interpretations. The adaptation is not a substitute for checking Fitzgerald’s wording.
 
-Paragraph numbers restart in each chapter and are not printed page numbers. Decorative separators do not receive paragraph numbers. The Chapter IX schedule is retained as a separate table after paragraph 110, preserving all existing question references. Original text is public domain in the USA; classroom editions can differ in punctuation and paragraph breaks.
+Paragraph numbers restart in each chapter and are not printed page numbers. Decorative separators do not receive paragraph numbers. The Chapter IX schedule is retained as a separate table after paragraph 110, preserving all existing question references. Original text is public domain in the USA; other editions can differ in punctuation and paragraph breaks.
 
 ## Run locally
 
@@ -150,7 +160,7 @@ An optional `--cache-host your-ssh-alias` runs the cache helper over SSH; copy `
 
 ## Publish and verify
 
-A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 35 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
+A push to `main` runs GitHub Actions: rebuild, check JavaScript syntax, run 39 automated tests, compare generated files, and publish that commit to GitHub Pages. Pages uses GitHub Actions as the publishing source.
 
 Tests cover dialogue grouping without lost or reordered paragraphs, verse/table boundaries, all 18 complete MP3 checksums, exact audio-to-text coverage, paragraph timelines, chapter progression, offline byte-range responses, continuous-listening defaults, safe playback speeds, complete source integrity, all chapter boundaries, adaptation coverage, original table/verse/letters, relationships and citations, old reading-record compatibility, distinct cross-chapter bookmarks, whole-book search, chapter-only practice, balanced mixed review, scoring, independent progress, and saved-answer migration.
 

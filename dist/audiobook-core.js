@@ -1,6 +1,6 @@
 (function(root){
   'use strict';
-  const RELEASE='1.5.3',CACHE='gatsby-audiobook-audio-v1';
+  const RELEASE='1.6.0',CACHE='gatsby-audiobook-audio-v1';
   function trackFor(manifest,chapter,kind='original'){return manifest.tracks.find(t=>t.chapter===Number(chapter)&&t.kind===kind)||null;}
   function nextTrack(manifest,track){return trackFor(manifest,track.chapter+1,track.kind);}
   function segmentAt(track,time){

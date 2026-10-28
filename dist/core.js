@@ -57,7 +57,7 @@
     const firstUnanswered = queue.findIndex(id => !Object.hasOwn(answers, id));
     if (firstUnanswered >= 0 && index > firstUnanswered) index = firstUnanswered;
     return {
-      view: ['read','review','quiz','vocab'].includes(s.view) ? s.view : 'read',
+      view: ['read','guide','review','quiz','vocab'].includes(s.view) ? s.view : 'read',
       section: Number.isInteger(s.section) && s.section >= 0 && s.section < data.sections.length ? s.section : 0,
       lastParagraph: ids.has(s.lastParagraph) ? s.lastParagraph : null,
       completed: safeArray(s.completed, x => Number.isInteger(x) && x >= 0 && x < data.sections.length),
