@@ -1,8 +1,8 @@
-# Gatsby Reading Companion
+# Gatsby Reading support
 
 Read closely. Connect the whole story.
 
-[Read the complete novel](https://leozhang8654.github.io/gatsby-reading-companion/) · [Explore character relationships](https://leozhang8654.github.io/gatsby-reading-companion/#review) · [Choose your practice](https://leozhang8654.github.io/gatsby-reading-companion/#quiz)
+[Read the complete novel](https://leozhang8654.github.io/Gatsby-Reading-support/) · [Explore character relationships](https://leozhang8654.github.io/Gatsby-Reading-support/#review) · [Choose your practice](https://leozhang8654.github.io/Gatsby-Reading-support/#quiz)
 
 An all-English companion to *The Great Gatsby*: **all nine chapters, 1,609 aligned original and plain-English paragraphs, a whole-book relationship map, a complete male audiobook in both text versions, and 126 practice questions**.
 
@@ -30,7 +30,7 @@ Search now covers the **whole book**, both English versions, notes, and vocabula
 
 The first chapter’s original text, adaptations, definitions, paragraph IDs, and eight scene positions remain compatible with the earlier edition. Existing bookmarks, saved words, reading settings, and progress remain valid. Other chapters have unique internal IDs, so identical local paragraph numbers never collide.
 
-A readable [complete original edition without JavaScript](https://leozhang8654.github.io/gatsby-reading-companion/book-original.html) is also included. Chapter links such as `#chapter/9/110` open a particular paragraph in the parallel reader; existing `#read/…` links still work.
+A readable [complete original edition without JavaScript](https://leozhang8654.github.io/Gatsby-Reading-support/book-original.html) is also included. Chapter links such as `#chapter/9/110` open a particular paragraph in the parallel reader; existing `#read/…` links still work.
 
 ![All nine chapters are available in the reader](docs/screenshots/reading-tools.png)
 
@@ -48,7 +48,7 @@ Use **Download MP3** for an ordinary chapter file, **Save this chapter offline**
 
 Complete MP3 downloads are checked against the manifest’s size and SHA-256. The audio cache has a 512 MiB budget: explicit offline saves are protected from automatic eviction, while older prefetched chapters can be replaced. A service worker saves the reader shell and serves byte ranges from downloaded audio, allowing offline reload and seeking. Browser quota restrictions, private browsing, or clearing site data can remove offline files. **Download MP3** keeps a copy outside browser storage.
 
-The audio is AI-generated with a preset male voice. Source, model and voice checksums, preparation settings, and paragraph timing information are recorded in [audio provenance](data/audiobook-source.json), the [audio manifest](dist/audiobook-manifest.json), and [voice credits](https://leozhang8654.github.io/gatsby-reading-companion/voice-credits.html). Paragraph timings come from the speech model’s token durations and are approximate; the MP3 itself is continuous. See [audiobook verification](docs/validation/narration.md).
+The audio is AI-generated with a preset male voice. Source, model and voice checksums, preparation settings, and paragraph timing information are recorded in [audio provenance](data/audiobook-source.json), the [audio manifest](dist/audiobook-manifest.json), and [voice credits](https://leozhang8654.github.io/Gatsby-Reading-support/voice-credits.html). Paragraph timings come from the speech model’s token durations and are approximate; the MP3 itself is continuous. See [audiobook verification](docs/validation/narration.md).
 
 ![Compact chapter playback and offline download options](docs/screenshots/audiobook-library.png)
 
