@@ -2,7 +2,7 @@
 
 Read and listen to all nine chapters of *The Great Gatsby*, with plain English and tools to help you understand the story.
 
-**[Open the website →](https://leozhang8654.github.io/Gatsby-Reading-support/)**
+**[Open the website →](https://leo-zhang-source.github.io/Gatsby-Reading-support/)**
 
 | Feature | What you can do |
 | --- | --- |
@@ -17,4 +17,4 @@ Read and listen to all nine chapters of *The Great Gatsby*, with plain English a
 
 All English · No sign-in · Progress saved in your browser. Whole-book tools include spoilers.
 
-[Reader guide](docs/reader-guide.md) · [Development](docs/development.md) · [Text source](https://www.gutenberg.org/ebooks/64317) · [Voice credits](https://leozhang8654.github.io/Gatsby-Reading-support/voice-credits.html) · [MIT license](LICENSE)
+[Reader guide](docs/reader-guide.md) · [Development](docs/development.md) · [Text source](https://www.gutenberg.org/ebooks/64317) · [Voice credits](https://leo-zhang-source.github.io/Gatsby-Reading-support/voice-credits.html) · [MIT license](LICENSE)
