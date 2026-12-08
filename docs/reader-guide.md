@@ -1,6 +1,6 @@
 # Reader guide
 
-[← Project overview](../README.md) · [Open the website](https://leo-zhang-source.github.io/Gatsby-Reading-support/)
+[← Project overview](../README.md) · [Open the website](https://leozhang8654.github.io/Gatsby-Reading-support/)
 
 Detailed help for reading, listening, and using the study tools.
 
@@ -26,7 +26,7 @@ Search now covers the **whole book**, both English versions, notes, and vocabula
 
 The first chapter’s original text, adaptations, definitions, paragraph IDs, and eight scene positions remain compatible with the earlier edition. Existing bookmarks, saved words, reading settings, and progress remain valid. Other chapters have unique internal IDs, so identical local paragraph numbers never collide.
 
-A readable [complete original edition without JavaScript](https://leo-zhang-source.github.io/Gatsby-Reading-support/book-original.html) is also included. Chapter links such as `#chapter/9/110` open a particular paragraph in the parallel reader; existing `#read/…` links still work.
+A readable [complete original edition without JavaScript](https://leozhang8654.github.io/Gatsby-Reading-support/book-original.html) is also included. Chapter links such as `#chapter/9/110` open a particular paragraph in the parallel reader; existing `#read/…` links still work.
 
 ![All nine chapters are available in the reader](screenshots/reading-tools.png)
 
@@ -44,7 +44,7 @@ Use **Download MP3** for an ordinary chapter file, **Save this chapter offline**
 
 Complete MP3 downloads are checked against the manifest’s size and SHA-256. The audio cache has a 512 MiB budget: explicit offline saves are protected from automatic eviction, while older prefetched chapters can be replaced. A service worker saves the reader shell and serves byte ranges from downloaded audio, allowing offline reload and seeking. Browser quota restrictions, private browsing, or clearing site data can remove offline files. **Download MP3** keeps a copy outside browser storage.
 
-The audio is AI-generated with a preset male voice. Source, model and voice checksums, preparation settings, and paragraph timing information are recorded in [audio provenance](../data/audiobook-source.json), the [audio manifest](../dist/audiobook-manifest.json), and [voice credits](https://leo-zhang-source.github.io/Gatsby-Reading-support/voice-credits.html). Paragraph timings come from the speech model’s token durations and are approximate; the MP3 itself is continuous. See [audiobook verification](validation/narration.md).
+The audio is AI-generated with a preset male voice. Source, model and voice checksums, preparation settings, and paragraph timing information are recorded in [audio provenance](../data/audiobook-source.json), the [audio manifest](../dist/audiobook-manifest.json), and [voice credits](https://leozhang8654.github.io/Gatsby-Reading-support/voice-credits.html). Paragraph timings come from the speech model’s token durations and are approximate; the MP3 itself is continuous. See [audiobook verification](validation/narration.md).
 
 ![Compact chapter playback and offline download options](screenshots/audiobook-library.png)
 
